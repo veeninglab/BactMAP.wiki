@@ -1,5 +1,5 @@
 
-[<img src= "https://github.com/veeninglab/BactMAP/blob/master/logo_bactmap_pink.png" width="110" height="110" />](https://github.com/veeninglab/BactMAP/wiki)
+[<img src= "https://raw.githubusercontent.com/veeninglab/BactMAP/master/man/figures/logo_bactmap_pink.png" width="110" height="110" />](https://github.com/veeninglab/BactMAP/wiki)
 ----------------------
 ### Getting Started
 1. [Download & Install](Download-&-Install-BactMAP)

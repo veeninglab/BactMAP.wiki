@@ -17,7 +17,7 @@ to install some other packages as well before you can install it.
 As soon as `devtools` is working, install my R package using the
 following line of code:
 
-    devtools::install_github("vrrenske/bactmap")
+    devtools::install_github("veeninglab/bactmap")
     library(bactMAP)
 
 BactMAP requires a few packages, it will ask to install these as well.

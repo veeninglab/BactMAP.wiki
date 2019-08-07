@@ -24,7 +24,7 @@ version directly from my github page.
 #install.packages("devtools")
 
 #otherwise, immediately run:
-devtools::install_github("vrrenske/bactmap")
+devtools::install_github("veeninglab/bactmap")
 
 library(bactMAP)
 ```

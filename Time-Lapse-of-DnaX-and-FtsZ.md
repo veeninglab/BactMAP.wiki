@@ -40,7 +40,7 @@ generally useful for R users anyway\!). For the others you can choose:
 <!-- end list -->
 
 ``` r
-devtools::install_github("vrrenske/bactmap", dependencies=TRUE)
+devtools::install_github("veeninglab/bactmap", dependencies=TRUE)
 ```
 
 2.  Alternatively, if you want to download only the obligatory
@@ -52,7 +52,7 @@ devtools::install_github("vrrenske/bactmap", dependencies=TRUE)
 <!-- end list -->
 
 ``` r
-devtools::install_github("vrrenske/bactmap")
+devtools::install_github("veeninglab/bactmap")
 ```
 
 Then, finally, load BactMAP into your environment so you can use it’s

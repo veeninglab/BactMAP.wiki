@@ -1,4 +1,4 @@
-## Data Visualization
+
 
 In short, the included data visualization functions of BactMAP can be grouped in 3 categories: 
 
@@ -6,9 +6,9 @@ In short, the included data visualization functions of BactMAP can be grouped in
 2. Functions for the visualization of subcellular localizations
 3. Functions specifically designed to visualize timelapse movies. 
 
-Below you see an overview of all plotting functions. 
 
-![](https://github.com/vrrenske/BactMAP/blob/master/vignettes/supfigfunctions.jpg)
+
+![](https://github.com/veeninglab/BactMAP/blob/master/vignettes/supfigfunctions.jpg)
 
 ### Plot the (raw) fluorescence
 

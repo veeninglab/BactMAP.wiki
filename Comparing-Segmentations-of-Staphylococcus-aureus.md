@@ -23,7 +23,7 @@ described in our [preprint]() (coming soon).
 
 ## Cell Segmentation
 
-Using [MicrobeJ](www.microbeJ.com), the cells were segmented using the
+Using [MicrobeJ](https://microbeJ.com), the cells were segmented using the
 following settings:
 
   - Method: *MaxEntropy*

@@ -161,7 +161,7 @@ cell genealogy combined with cell information, e.g. fluorescence
 intensity. This part of bactMAP is under development - plotting cell
 trees is possible, but is not (yet) as straight-forward. Check the
 tutorials [here on this wiki](Plotting-Genealogy) or on
-[veeninglab.com/bactmap](veeninglab.com/bactmap) to get more information
+[veeninglab.com/bactmap](https://veeninglab.com/bactmap) to get more information
 on how to use this function.
 
 ### Usage

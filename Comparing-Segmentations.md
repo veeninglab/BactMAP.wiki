@@ -135,7 +135,7 @@ the coordinates of each pixel and *values* is the grayscale value of
 that *TIFF*. Instead of a single image, you can also upload TIFF stacks
 using `extr_OriginalStack()`, but no multi-channel hyperstacks. To see
 if the *TIFF* made it into R the right way, we can use BactMAP’s
-[`plotRaw()`](https://github.com/vrrenske/BactMAP/wiki/Plots-using-TIFFs#plotraw)
+[`plotRaw()`](Plots-using-TIFFs#plotraw)
 to display the *TIFF* file.
 
 ``` r
@@ -145,7 +145,7 @@ plotRaw(tiffdata=pneumoTIFF)
 ![](comparing-segmentations_files/figure-gfm/tiff1-1.png)<!-- -->
 
 That looks good. I’ll get back to the
-[`plotRaw`](https://github.com/vrrenske/BactMAP/wiki/Plots-using-TIFFs#plotraw)
+[`plotRaw`](Plots-using-TIFFs#plotraw)
 [later](#43-checking-the-cell-outlines-using-plotraw), let’s first get
 all the segmentation datasets in R.
 
@@ -740,5 +740,5 @@ summarytools::view(descriptionMax_um)
 
 If you have any questions, requests or comments, please leave a message
 at the [issues page of the BactMAP development
-page](https::/github.com/vrrenske/BactMAP/issues) or send me a
+page](https://github.com/vrrenske/BactMAP/issues) or send me a
 [message](mailto:renske.vanraaphorst@unil.ch).

@@ -39,3 +39,7 @@
 2. [Time-Lapse Analysis](Time-Lapse-of-DnaX-and-FtsZ)
 3. [Comparing Segmentations](Comparing-Segmentations)
 4. [Plotting Genealogy](Plotting-Genealogy)
+----------------------
+### Contact us
+1. [Report an issue](https://github.com/vrrenske/BactMAP/issues)
+2. [email](mailto:renske.vanraaphorst@unil.ch)

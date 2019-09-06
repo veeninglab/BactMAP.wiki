@@ -188,7 +188,7 @@ junSeg <- extr_SuperSeggerCells("FigS2/SgmentationTest.Jun/SuperSegger", 1, mag=
 
 #### 3.2.2 Oufti
 
-Jun also used [`Oufti`](www.oufti.org) to segment the image, just as
+Jun also used [`Oufti`](https://www.oufti.org) to segment the image, just as
 Clement did. We can get both of their analyses into the environment
 using the function [`extr_Oufti`](extr_Oufti).
 
@@ -323,7 +323,7 @@ explained in more detail in the [`mesh` documentation](mesh).
 >   - `length`, `num`, `xy` and `steplength` are all Oufti-specific.
 >     These variables are used to create the cell mesh. For more
 >     information, check [`extr_Oufti()`](extr_Oufti)’s documentation
->     and [Oufti’s web page](www.oufti.org).
+>     and [Oufti’s web page](https://www.oufti.org).
 
 You see that the function `summary()` already gives you some insight in
 the distribution of cell sizes within the dataset. [Later]() I’ll plot

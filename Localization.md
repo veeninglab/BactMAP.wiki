@@ -38,7 +38,7 @@ tutorial [here](https://veeninglab.com/bactmap/download-localization).
 
 [If you want to do this tutorial using your own data, check BactMAP’s
 import functions
-here.](https://github.com/vrrenske/BactMAP/wiki/Importing-data-using-BactMAP)
+here.](Importing-data-using-BactMAP)
 
 ### *Bacillus subtilis*: objectJ
 

@@ -88,7 +88,7 @@ following data:
   - *TIF* files of the original time-lapse movie of the fluorescence
     channels with DnaX-GFP (*X.tif*) & FtsZ-RFP (*FTSZ.tif*).
   - the results of cell segmentation/tracking. I used
-    [Oufti](www.oufti.org) to segment the cells, the results are in
+    [Oufti](https://www.oufti.org) to segment the cells, the results are in
     *20stl.MAT*.
   - the results of fluorescence tracking (both channels). I tracked the
     fluorescence with

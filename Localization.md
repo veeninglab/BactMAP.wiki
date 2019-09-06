@@ -96,7 +96,7 @@ mesh_Pneumo <- extr_Morphometrics("s_pneumo/MK387_phase_18-Apr-2019_CONTOURS.mat
 cells are segmented using
 [SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki), so we’ll
 use
-[`extr_SuperSeggerCells()`](https://github.com/vrrenske/BactMAP/wiki/extr_SuperSeggerCells-and-extr_SuperSeggerClist#extr_superseggercells)
+[`extr_SuperSeggerCells()`](extr_SuperSeggerCells-and-extr_SuperSeggerClist#extr_superseggercells)
 to import the cell
 meshes:
 
@@ -147,7 +147,7 @@ stack_Staph <- extr_OriginalStack("s_aureus/Stack_parB_GFP.tif")
 ## A quick look at the segmentation
 
 We can quickly view the cells & spots by plotting them using
-[`plotRaw()`](https://github.com/vrrenske/BactMAP/wiki/Plots-using-TIFFs#plotraw).
+[`plotRaw()`](Plots-using-TIFFs#plotraw).
 Let’s do this for our three different bugs:
 
 ### TIFF projection of *Bacillus subtilis*
@@ -374,7 +374,7 @@ Now, if this is too much manual coding for you, it is also possible to
 change the colors of the plots *before* you plot them using the
 `colorpallete` option in `createPlotList()`. This is less work but
 slightly more limited\! Check out the
-[`colorpalette`](https://github.com/vrrenske/BactMAP/wiki/Color-Palettes#modify-and-view-createplotlist-palettes)
+[`colorpalette`](Color-Palettes#modify-and-view-createplotlist-palettes)
 documentation to see how to change the colors, add your own palettes and
 more.
 

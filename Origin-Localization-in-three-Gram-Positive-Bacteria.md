@@ -26,7 +26,7 @@ directly](mailto:renske.vanraaphorst@unil.ch).
 ## Growth conditions & Microscopy settings
 
 The growth conditions & microscopy settings are described in our
-[preprint]() (coming soon).
+[preprint](https://www.biorxiv.org/content/10.1101/728782v1).
 
 ## Segmentation & Spot detection
 

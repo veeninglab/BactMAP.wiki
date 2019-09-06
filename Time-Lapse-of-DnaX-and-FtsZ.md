@@ -113,7 +113,7 @@ DNAX <- extr_OriginalStack("Fig5A-C/X.TIF")
 
 #### The cell outlines
 
-To import the cell outlines I tracked using [`Oufti`](www.oufti.org),
+To import the cell outlines I tracked using [`Oufti`](https://www.oufti.org),
 use [`extr_Oufti()`](extr_Oufti). This function takes the matlab or csv
 output of `Oufti` and returns a list of dataframes, including the
 [`cellList`](cellList) (a clone of the csv oufti output) and the

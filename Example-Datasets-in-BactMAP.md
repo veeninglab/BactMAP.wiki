@@ -194,7 +194,7 @@ This short timelapse movie was taken for [van Raaphorst, Kjos &
 Veening, 2017](https://www.pnas.org/content/early/2017/06/30/1620608114).
 I recently re-analyzed this dataset and saved the cell meshes, tracked
 DnaX & FtsZ filaments separately. I also saved the output of
-[`extr_OriginalCells()`](https://github.com/vrrenske/BactMAP/wiki/extr_Original)
+[`extr_OriginalCells()`](extr_Original)
 of the TIFF data of the FtsZ channel combined with the cell meshes of
 cell 4. If you want to play with the original data (TIFF files, Oufti
 and ISBatch output), click
@@ -457,7 +457,7 @@ functions as [`plotObjects()`](Subcellular-localization#plotobjects) or
 contains 2 different cells: Wild Type (“WT”) *S. pneumoniae* and *S.
 pneumoniae* lacking the gene *mapZ* (“DM”). These cells where treated
 with fluorescent vancomycin and imaged. The septa were detected as
-objects, the cells as meshes using [`Oufti`](www.oufti.org).
+objects, the cells as meshes using [`Oufti`](https://www.oufti.org).
 
 ## The WT-subset
 

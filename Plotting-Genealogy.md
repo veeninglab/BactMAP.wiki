@@ -3,7 +3,7 @@ Use BactMAP & ggtree to plot SuperSegger data
 
 **In this short tutorial I’ll show how to use BactMAP to convert your**
 **[SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki) or**
-**[Oufti](www.oufti.org) genealogy data into tree plots. While all other**
+**[Oufti](https://www.oufti.org) genealogy data into tree plots. While all other**
 **parts of BactMAP contain fully automated plots, the tree plotting is a**
 **little different. While I plan to automate the plots further in the**
 **future, now this requires a little more coding on the user side. This**
@@ -281,7 +281,7 @@ plot(myTreeNetwork)
 
 To get you started with a tree plot of your cells in a time-lapse,
 `bactMAP` contains the
-[`plotTreeBasic()`](https://github.com/vrrenske/BactMAP/wiki/Time-Lapse-Analysis#plottreebasic)
+[`plotTreeBasic()`](Time-Lapse-Analysis#plottreebasic)
 function. This function uses
 [`ggtree`](https://yulab-smu.github.io/treedata-book/) &
 [`ggplot2`](https://ggplot2.tidyverse.org) to build a basic ggplot of a
@@ -300,7 +300,7 @@ of how to build & pimp your plots:
 ### 4.1 Basic Tree
 
 To build a basic tree, just use
-[`plotTreeBasic()`](https://github.com/vrrenske/BactMAP/wiki/Time-Lapse-Analysis#plottreebasic)
+[`plotTreeBasic()`](Time-Lapse-Analysis#plottreebasic)
 as below. Note that when I make a plot, I assign a name to it (in the
 example below that’s `tree1`). The plot won’t show in your Rstudio, it
 will just assign it. Only when you call your plot, like in the second

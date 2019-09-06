@@ -47,7 +47,7 @@ paper.
 #### Segmentation using Oufti
 
 For the 20s-interval time-lapse, the cells were segmented using
-[Oufti](www.oufti.org). The specific settings can be found in the matlab
+[Oufti](https://www.oufti.org). The specific settings can be found in the matlab
 file *20stl.mat*. The cells were manually adjusted during the time-lapse
 to make sure all cells were segmented.
 

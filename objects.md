@@ -47,5 +47,5 @@ added:
 
 ## Details & Examples
 
-Find an example of an object dataframe including a detailed description [here](https://github.com/vrrenske/BactMAP/wiki/Example-Datasets-in-bactMAP#the-Van-FL-dataset).
+Find an example of an object dataframe including a detailed description [here](Example-Datasets-in-bactMAP#the-Van-FL-dataset).
 

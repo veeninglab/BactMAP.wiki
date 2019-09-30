@@ -1,4 +1,4 @@
-In the tabs above you will find the [**Issues](https://github.com/veeninglab/bactmap/issues) page of our BactMAP project. This page is meant as a forum for for reporting bugs, asking questions & giving suggestions for improvement of BactMAP. This is also the place where we will keep you posted on the status of the suggested improvements & bugs and to let you know when a new version of BactMAP is available.
+In the tabs above you will find the [**Issues**](https://github.com/veeninglab/bactmap/issues) page of our BactMAP project. This page is meant as a forum for for reporting bugs, asking questions & giving suggestions for improvement of BactMAP. This is also the place where we will keep you posted on the status of the suggested improvements & bugs and to let you know when a new version of BactMAP is available.
 
 There are two ways to add a new issue:
 

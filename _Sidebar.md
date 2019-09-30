@@ -41,5 +41,5 @@
 4. [Plotting Genealogy](Plotting-Genealogy)
 ----------------------
 ### Contact us
-1. [Report an issue](https://github.com/vrrenske/BactMAP/issues)
-2. [email](mailto:renske.vanraaphorst@unil.ch)
+1. [Report an issue](Report-an-issue)
+2. [email](mailto:veeninglab@gmail.com?subject=BactMAP-new-issue)

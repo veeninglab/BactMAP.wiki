@@ -1,6 +1,3 @@
-Example Datasets in BactMAP
-================
-
 *For beginning users to be able to play around with the plotting
 functions of BactMAP, I saved three example datasets in in a folder
 you can download [here](https://veeninglab.com/f/example_datasets.zip). 

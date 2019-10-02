@@ -78,6 +78,6 @@ Paintdakhi A, et al. (2016) Oufti: an integrated software package for high-accur
 
 `ggplot2::ggplot(spots[spots$frame==1,], ggplot2::aes(x=x, y=y, color=as.factor(cell))) + ggplot2::geom_point() + ggplot2::theme_minimal()`
 
-======================
+------------------------------
 
 Back to [overview of import functions](Importing-Data-using-BactMAP)

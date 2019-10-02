@@ -4,7 +4,7 @@ Depending on the input program and the type of analysis done, the output of the 
 
 program                       | detects                                                                        | function                                                      |                     
 ----------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------ 
-[Oufti](www.oufti.org)        | <ul><li>cell meshes</li><li>spots</li><li>objects</li><li>genealogy</li></ul>| [extr_Oufti()](wiki/extr_Oufti) |
+[Oufti](www.oufti.org)        | <ul><li>cell meshes</li><li>spots</li><li>objects</li><li>genealogy</li></ul>| [extr_Oufti()](extr_Oufti) |
 [SuperSegger](SuperSegger/wiki) | <ul><li>cell meshes</li><li>spots</li><li>genealogy</li></ul> | [extr_SuperSeggerClist and extr_SuperSeggerCells](extr_SuperSeggerCells-and-extr_SuperSeggerClist) |
 [ObjectJ](https://sils.fnwi.uva.nl/bcb/objectj/)         | <ul><li>cell bounding box</li></ul>  | [extr_ObjectJ()](extr_ObjectJ) |
 [Morphometrics](https://simtk.org/projects/morphometrics)  | <ul><li>cell meshes</li><li>objects</li></ul> | [extr_Morphometrics()](extr_Morphometrics) |

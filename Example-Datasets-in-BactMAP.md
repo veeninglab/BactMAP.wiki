@@ -17,7 +17,7 @@ Competence is induced with CSP, leading to expression of *ssbB-GFP*. The
 timing between cells differs slightly. I used
 [SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki) to track
 the cells in the original movie. After this, I used BactMAP to extract
-the [phylogeny](data). See the [tutorial on
+the [phylogeny](Phylogeny). See the [tutorial on
 genealogy](Plotting-Genealogy) to see the `ssbB-set` in action.
 
 ## ssbB\_meanfluo

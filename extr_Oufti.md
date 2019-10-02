@@ -62,21 +62,23 @@ www.oufti.org
 Paintdakhi A, et al. (2016) Oufti: an integrated software package for high-accuracy, high-throughput quantitative microscopy analysis. Molecular Microbiology 99(4):767-777.
 
 ## Examples
-`##upload matlab oufti file`
 
-`matfile <- file.choose()`
+```r ##upload matlab oufti file
 
-`##extract data using extr.Oufti()`
+matfile <- file.choose()
 
-`output <- extr_Oufti(matfile)`
+##extract data using extr.Oufti()
 
-`##get spot dataframe`
+output <- extr_Oufti(matfile)
 
-`spots <- output$spotframe`
+##get spot dataframe
 
-`##plot spots of frame no.1`
+spots <- output$spotframe
 
-`ggplot2::ggplot(spots[spots$frame==1,], ggplot2::aes(x=x, y=y, color=as.factor(cell))) + ggplot2::geom_point() + ggplot2::theme_minimal()`
+##plot spots of frame no.1
+
+ggplot2::ggplot(spots[spots$frame==1,], ggplot2::aes(x=x, y=y, color=as.factor(cell))) + ggplot2::geom_point() + ggplot2::theme_minimal()
+```
 
 ------------------------------
 

@@ -1,6 +1,3 @@
-Phylogeny
-================
-
 When the cell ancestry is tracked by Oufti or SuperSegger, BactMAP
 creates a set of data types describing this. Since the way of describing
 ancestry (through “nodes”, “clades” and “edges”) comes from phylogenetic

@@ -1,6 +1,6 @@
 Welcome to the *BactMAP* wiki.
 
-This is the maintained version 0.1.0.0 of BactMAP. For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
+This is version 0.1.0.0 of BactMAP. For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
 
 This package is made to make it easier for microbiologists to combine and analyse segmentation & fluorescence data derived from custom softwares like Oufti, Morphometrics, MicrobeJ or Supersegger. There are standard functions for importing several popular programs, but also options for importing CSVs or Matlab files with a specific structure. If your favorite segmentation or spot detection program is missing, let me know by opening an issue/request on this page.
 

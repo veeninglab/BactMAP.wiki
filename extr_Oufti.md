@@ -80,4 +80,4 @@ Paintdakhi A, et al. (2016) Oufti: an integrated software package for high-accur
 
 ======================
 
-Back to [overview of import functions](Data-Import)
+Back to [overview of import functions](Importing-Data-using-BactMAP)

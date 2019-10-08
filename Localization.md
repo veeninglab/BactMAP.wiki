@@ -1,13 +1,11 @@
 ## Goal of the tutorial
 
-**In this tutorial, I will show you how to use BactMAP to get a quick,
-global view of the localization of intercellular proteins.**
+In this tutorial, we will recreate figure 3 from our [preprint](https://www.biorxiv.org/content/10.1101/728782v1) on BactMAP. In this figure, we show the localization of the origin of replication in three different gram-positive bacteria. On the way, you will learn:
 
-In this tutorial, we will recreate figure 3 from our preprint on BactMAP
-(https://www.biorxiv.org/content/10.1101/728782v1). For this, we use data generated with
-[Morphometrics](https://simtk.org/projects/morphometrics),
-[ObjectJ](https://sils.fnwi.uva.nl/bcb/objectj/) and
-[SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki).
+1. How to import data originating from different segmentation programs.
+2. How to plot the segmentations over the TIFF images using R and BactMAP.
+3. How to use `createPlotList()` to produce a set of plots summarizing the localization of your protein.
+4. How to edit plots using `ggplot2`.
 
 -----
 

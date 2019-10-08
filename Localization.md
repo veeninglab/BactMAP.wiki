@@ -1,44 +1,31 @@
-**In this tutorial, I will show you how to use `BactMAP` to get a quick,
+## Goal of the tutorial
+
+**In this tutorial, I will show you how to use BactMAP to get a quick,
 global view of the localization of intercellular proteins.**
+
+In this tutorial, we will recreate figure 3 from our preprint on BactMAP
+(https://www.biorxiv.org/content/10.1101/728782v1). For this, we use data generated with
+[Morphometrics](https://simtk.org/projects/morphometrics),
+[ObjectJ](https://sils.fnwi.uva.nl/bcb/objectj/) and
+[SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki).
+
+
+
 
 -----
 
-## Install BactMAP
+## Before you get started
 
-If you didn’t already, install BactMAP from my github page using the R
-package
-[`devtools`](https://www.rdocumentation.org/packages/devtools/versions/1.13.6/topics/install_github)
-as shown below. Note that, if you’re new to `devtools`, R might ask you
-to install some other packages as well before you can install it.
+1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Install-BactMAP).
+2. Get the datasets needed for the tutorial [through this link](https://veeninglab.com/f/localization.zip). Download the zip file and extract & save it on your computer. *[If you want to do this tutorial using your own data, check BactMAP’s
+import functions here.](Importing-data-using-BactMAP)*
+3. Set the working directory of your R session to the extracted folder "Localization". Specify the path using the command `setwd()`, for example:
 
-    #if you don't have devtools yet, run the following line:
-    #install.packages("devtools")
+``` r
+setwd("C:/the/path/to/Localization")
+```
 
-As soon as `devtools` is working, install my R package using the
-following line of code:
 
-    devtools::install_github("veeninglab/bactmap")
-    library(bactMAP)
-
-BactMAP requires a few packages, it will ask to install these as well.
-For specific functions, some other packages are necessary. This will be
-prompted when you use these specific functions.
-
-## Data Import
-
-In this tutorial, we will recreate figure 3 from our preprint on BactMAP
-(link will follow). For this, we use data generated with
-[`Morphometrics`](https://simtk.org/projects/morphometrics),
-[`ObjectJ`](https://sils.fnwi.uva.nl/bcb/objectj/) and
-[`SuperSegger`](https://github.com/wiggins-lab/SuperSegger/wiki).
-
-All data you need is available on our [web
-page](https://veeninglab.com/bactmap). Download the datasets you need for this
-tutorial [here](https://veeninglab.com/bactmap/download-localization).
-
-[If you want to do this tutorial using your own data, check BactMAP’s
-import functions
-here.](Importing-data-using-BactMAP)
 
 ### *Bacillus subtilis*: objectJ
 
@@ -58,12 +45,7 @@ to segment the cells based on the membrane stain. As output, I used the
 settings saved in the *.ojj*-file in the dataset you downloaded.
 
 Now, let’s import the output *bsubtilis\_box.txt*-file containing the
-objectJ cell bounding boxes. First, unzip the dataset you downloaded,
-save it where you want and put the R directory to that folder:
-
-``` r
-setwd("C:/path/to/your/folder")
-```
+objectJ cell bounding boxes. 
 
 Now we can start importing the
 *.txt*-output:

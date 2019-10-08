@@ -9,9 +9,6 @@ In this tutorial, we will recreate figure 3 from our preprint on BactMAP
 [ObjectJ](https://sils.fnwi.uva.nl/bcb/objectj/) and
 [SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki).
 
-
-
-
 -----
 
 ## Before you get started
@@ -25,7 +22,7 @@ import functions here.](Importing-data-using-BactMAP)*
 setwd("C:/the/path/to/Localization")
 ```
 
-
+## Data Import
 
 ### *Bacillus subtilis*: objectJ
 

@@ -27,6 +27,7 @@ following parts of the documentation:
 8.  [Documentation of the *B. subtilis*, *S. aureus* and *S.pneumoniae* datasets](Origin-localization-in-three-gram-positive-bacteria)
 
 
+-------------
 
-|Previous: [Localization Tutorial#5: Editing Plots](Localization-5)| | | | | | | | | | | | | | | | | | | |Next: [Tutorials Overview](Tutorials)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|Previous: [Localization Tutorial#5: Editing Plots](Localization-5)|  | |  | | | | | | | |Next: [Tutorials Overview](Tutorials)|
+|-------|------|----|----|----|----|----|--------|----|----|----|---|

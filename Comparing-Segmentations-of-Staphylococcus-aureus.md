@@ -19,11 +19,11 @@ segmentation analysis outputs*. The microscopy images are saved as
 
 The images were taken by Morten Kjos on a DeltaVision Wide Field
 microscope. Specific growth conditions & microscopy settings are
-described in our [preprint]() (coming soon).
+described in our [preprint](https://www.biorxiv.org/content/10.1101/728782v1).
 
 ## Cell Segmentation
 
-Using [MicrobeJ](www.microbeJ.com), the cells were segmented using the
+Using [MicrobeJ](https://microbeJ.com), the cells were segmented using the
 following settings:
 
   - Method: *MaxEntropy*

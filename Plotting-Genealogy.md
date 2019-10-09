@@ -3,7 +3,7 @@ Use BactMAP & ggtree to plot SuperSegger data
 
 **In this short tutorial I’ll show how to use BactMAP to convert your**
 **[SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki) or**
-**[Oufti](www.oufti.org) genealogy data into tree plots. While all other**
+**[Oufti](https://www.oufti.org) genealogy data into tree plots. While all other**
 **parts of BactMAP contain fully automated plots, the tree plotting is a**
 **little different. While I plan to automate the plots further in the**
 **future, now this requires a little more coding on the user side. This**
@@ -24,7 +24,7 @@ version directly from my github page.
 #install.packages("devtools")
 
 #otherwise, immediately run:
-devtools::install_github("vrrenske/shinyspots")
+devtools::install_github("veeninglab/bactmap")
 
 library(bactMAP)
 ```
@@ -32,17 +32,23 @@ library(bactMAP)
 ## 2.1 Get the tutorial data
 
 If you want to run this tutorial using example data, you can load the
-[“ssbB”-datasets](treedata) which are saved inside BactMAP. To get
-more information on the biological meaning of the dataset, check the
-[documentation](treedata) or type `?bactMAP::ssbB_meanfluo` and
-`?bactMAP::ssbB_phylos` in the Rstudio console.
+[“ssbB”-datasets](treedata) which are saved [here](https://veeninglab.com/f/example_datasets.zip). 
+To get more information on the biological meaning of the dataset, check the
+[documentation](Example-Datasets-in-BactMAP).
 
-To load the datasets, type the following in the console:
+To load the datasets, download and unzip ["example_datasets.zip"](https://veeninglab.com/f/example_datasets.zip).
+Set your path to the folder where you saved your downloaded files (for instance, using `setwd("Path/to/your/folder")`).
+
+Now, open the following files:
 
 ``` r
+load("ssbB_meanfluo.RDA")
+load("ssbB_phylos.RDA")
+load("ssbB_network.RDA")
+
 myTreeDF <- ssbB_meanfluo
-myTreePhylo <- ssbB_phylos
 myTreeNetwork <- ssbB_network
+myTreePhylo <- ssbB_phylos
 ```
 
 ## 2.2 Import your own data from SuperSegger
@@ -255,7 +261,15 @@ contains the connections between the daughter and mother cells, but then
 in a different format, more commonly used to plot network data (for
 instance social networks, or protein cascades). We’ll look into how we
 can use this [later in the tutorial](#5.1-Other-Network-Plots), but for
-now you can already have a quick look by plotting the network:
+now you can already have a quick look by plotting the network. For this, first
+install and load `igraph`:
+
+```r
+install.packages("igraph")
+library("igraph")
+```
+
+Now, you can plot the network:
 
 ``` r
 plot(myTreeNetwork)
@@ -267,7 +281,7 @@ plot(myTreeNetwork)
 
 To get you started with a tree plot of your cells in a time-lapse,
 `bactMAP` contains the
-[`plotTreeBasic()`](https://github.com/vrrenske/BactMAP/wiki/Time-Lapse-Analysis#plottreebasic)
+[`plotTreeBasic()`](Time-Lapse-Analysis#plottreebasic)
 function. This function uses
 [`ggtree`](https://yulab-smu.github.io/treedata-book/) &
 [`ggplot2`](https://ggplot2.tidyverse.org) to build a basic ggplot of a
@@ -286,7 +300,7 @@ of how to build & pimp your plots:
 ### 4.1 Basic Tree
 
 To build a basic tree, just use
-[`plotTreeBasic()`](https://github.com/vrrenske/BactMAP/wiki/Time-Lapse-Analysis#plottreebasic)
+[`plotTreeBasic()`](Time-Lapse-Analysis#plottreebasic)
 as below. Note that when I make a plot, I assign a name to it (in the
 example below that’s `tree1`). The plot won’t show in your Rstudio, it
 will just assign it. Only when you call your plot, like in the second
@@ -666,7 +680,7 @@ ggplotly(yplot_clade_animate)
 
 What you probably are still waiting for (at least I would\!) is plots
 where the intermediate states of the cell cycle are also put inside the
-phylogenetic tree. This is still in the making\! Another thing which I
+phylogenetic tree. This is still in the making. Another thing which I
 would really like to add is single cell images.
 
 If you have other ideas, suggestions, questions or remarks, please let
@@ -675,7 +689,7 @@ me know.
 ## 7\. References
 
 Wickham, Hadley. 2009. Ggplot2: Elegant Graphics for Data Analysis. 1st
-ed. Springer.
+ed. Springer.
 
 Yu, Guangchuang, David K. Smith, Huachen Zhu, Yi Guan, and Tommy
 Tsan-Yuk Lam. 2017. “Ggtree: An R Package for Visualization and

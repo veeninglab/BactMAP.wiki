@@ -37,7 +37,7 @@ generally useful for R users anyway\!). For the others you can choose:
 <!-- end list -->
 
 ``` r
-devtools::install_github("vrrenske/bactmap", dependencies=TRUE)
+devtools::install_github("veeninglab/bactmap", dependencies=TRUE)
 ```
 
 2.  Alternatively, if you want to download only the obligatory
@@ -49,7 +49,7 @@ devtools::install_github("vrrenske/bactmap", dependencies=TRUE)
 <!-- end list -->
 
 ``` r
-devtools::install_github("vrrenske/bactmap")
+devtools::install_github("veeninglab/bactmap")
 ```
 
 Then, finally, load the package into your environment so you can use
@@ -135,7 +135,7 @@ the coordinates of each pixel and *values* is the grayscale value of
 that *TIFF*. Instead of a single image, you can also upload TIFF stacks
 using `extr_OriginalStack()`, but no multi-channel hyperstacks. To see
 if the *TIFF* made it into R the right way, we can use BactMAP’s
-[`plotRaw()`](https://github.com/vrrenske/BactMAP/wiki/Plots-using-TIFFs#plotraw)
+[`plotRaw()`](Plots-using-TIFFs#plotraw)
 to display the *TIFF* file.
 
 ``` r
@@ -145,7 +145,7 @@ plotRaw(tiffdata=pneumoTIFF)
 ![](comparing-segmentations_files/figure-gfm/tiff1-1.png)<!-- -->
 
 That looks good. I’ll get back to the
-[`plotRaw`](https://github.com/vrrenske/BactMAP/wiki/Plots-using-TIFFs#plotraw)
+[`plotRaw`](Plots-using-TIFFs#plotraw)
 [later](#43-checking-the-cell-outlines-using-plotraw), let’s first get
 all the segmentation datasets in R.
 
@@ -188,7 +188,7 @@ junSeg <- extr_SuperSeggerCells("FigS2/SgmentationTest.Jun/SuperSegger", 1, mag=
 
 #### 3.2.2 Oufti
 
-Jun also used [`Oufti`](www.oufti.org) to segment the image, just as
+Jun also used [`Oufti`](https://www.oufti.org) to segment the image, just as
 Clement did. We can get both of their analyses into the environment
 using the function [`extr_Oufti`](extr_Oufti).
 
@@ -323,7 +323,7 @@ explained in more detail in the [`mesh` documentation](mesh).
 >   - `length`, `num`, `xy` and `steplength` are all Oufti-specific.
 >     These variables are used to create the cell mesh. For more
 >     information, check [`extr_Oufti()`](extr_Oufti)’s documentation
->     and [Oufti’s web page](www.oufti.org).
+>     and [Oufti’s web page](https://www.oufti.org).
 
 You see that the function `summary()` already gives you some insight in
 the distribution of cell sizes within the dataset. [Later]() I’ll plot
@@ -740,5 +740,5 @@ summarytools::view(descriptionMax_um)
 
 If you have any questions, requests or comments, please leave a message
 at the [issues page of the BactMAP development
-page](https::/github.com/vrrenske/BactMAP/issues) or send me a
+page](https://github.com/vrrenske/BactMAP/issues) or send me a
 [message](mailto:renske.vanraaphorst@unil.ch).

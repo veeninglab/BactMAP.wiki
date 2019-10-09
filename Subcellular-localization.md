@@ -21,7 +21,7 @@ demographs, projections, histograms and a data summary in one go. These
 functions are all combined because they need similar data preparation.
 The idea is that after using this function, you have a good overview of
 the localization of your protein inside the cells. Sometimes this
-analysis can be enough to show where a protein localizes, but in other
+analysis can be sufficient to show where a protein localizes, but in other
 cases (when proteins are very mobile or localize heterogeneously, for
 instance), this may rather serve as a starting point for more detailed
 analysis. Therefore, the data generated to make these plots is also
@@ -48,8 +48,8 @@ createPlotList <- function(spotdata,
 | `spotdata`     | Data frame containing -at least- column with spot x-localizations (`x`), y-localizations (`y`) and frame number (`frame`). When the variable `meshdata` is not given, additional required columns are `cell ID`, relative x-localization (`l` or `Lmid`) and relative y-localization (`d` or `Dum`).    |
 | `meshdata`     | Data frame containing -at least- the x and y coordinates of the cell meshes (`X` and `Y` unless indicated otherwise), the maximum cell width `max.width`, maximum cell length `max.length`, `cell ID` and `frame`. Optional.                                                                            |
 | `groups`       | Number of groups the data will be divided in. Default = `4`.                                                                                                                                                                                                                                            |
-| `colorpalette` | Color palette the heatmap plots will be plotted in. Default is `"GreenYellow"`. Check which palettes are loaded by [`showColorPalletes()`](Color-Palettes) and add your own palette using [addPallete()](Color-Palettes).                                                                               |
-| `mag`          | The name of the conversion factor for pixel to micrometer. Default is `"No_PixelCorrection"` which is `1`. Check `getPixels2um()` for the loaded conversionfactors and use `addPixels2um("ConversionName", conversionfactor)` to add a conversion factor to the list.                                   |
+| `colorpalette` | Color palette the heatmap plots will be plotted in. Default is `"GreenYellow"`. Check which palettes are loaded by [`showColorPalletes()`](Color-Palettes) and add your own palette using [`addPallete()`](Color-Palettes).                                                                               |
+| `mag`          | The name of the conversion factor for pixel to micrometer. Default is `"No_PixelCorrection"` which is `1`. Check [`getPixels2um()`](Pixels2um) for the loaded conversionfactors and use `addPixels2um("ConversionName", conversionfactor)` to add a conversion factor to the list.                                   |
 | `AllPlot`      | When `TRUE`, the output x/y plots will have sideplots with histograms of the spot localization. When `FALSE`, only the x/y plots will be plotted.                                                                                                                                                       |
 | `Xm` and `Ym`  | By default, the column names of the x/y coordinates in the MESH data frames are `"X"` and `"Y"`. When this is not the case, one can tell the function by using `Xm` and `Ym`. Enter a character string with the name of the x-coordinate column for Xm, and the name of the y-coordinate column for Ym. |
 | `viridis`      | when `viridis==TRUE`, the colorpalette needs to be one of the [viridis color palettes](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html) (“A”, “B”, “C”, “D”, “E”, “magma”, “cividis”, “viridis”, “plasma” or “inferno”).                                                |
@@ -91,15 +91,18 @@ E5959-E5968.](\(https://www.pnas.org/content/early/2017/06/30/1620608114\))
 ### Examples
 
 ``` r
-##use data from example dataset
+##use data from example dataset: https://veeninglab.com/f/example_datasets.zip
 library(bactMAP)
 
+load("DnaX_tracks.rda")
+load("DnaX_mesh.rda")
+
 ##1. detected peaks:
-peaks <- bactMAP::DnaX_tracks
+peaks <- DnaX_tracks
 
 
 ##2. mesh outlines:
-mesh <- bactMAP::DnaX_mesh
+mesh <- DnaX_mesh
 
 
 ##create list of plots, ordered by length, grouped in 6 groups.
@@ -169,7 +172,7 @@ plotObjects(obdat,
 | Argument       | Description                                                                                                                                                 |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `obdat`        | Object dataset `object_relative` as it is extracted using one of the [`extr_`-functions](Importing-data-using-BactMAP).                                     |
-| `meshdat`      | A [mesh](mesh) dataset as it is extracted using one of the [`extr_`-functions](Importing-data-using-BactMAP) (optional).                                    |
+| `meshdat`      | A [`mesh`](mesh) dataset as it is extracted using one of the [`extr_`-functions](Importing-data-using-BactMAP) (optional).                                    |
 | `groups`       | The amount of groups to devide the cell projections in (by cell length). Default = `1`.                                                                     |
 | `cellcolor`    | The color of the cells in the cell projections. Default = `"black"`.                                                                                        |
 | `objectcolor`  | The color of the objects in the projections. Default = `"green"`.                                                                                           |
@@ -178,7 +181,7 @@ plotObjects(obdat,
 
 ## Value
 
-A [ggplot](http://r4ds.had.co.nz/) of cell and object projections
+A [`ggplot`](http://r4ds.had.co.nz/) of cell and object projections
 showing the relative localization of the intracellular objects, grouped
 by cell
 length.
@@ -187,8 +190,13 @@ length.
 
 ``` r
 #get objects & meshes from WT D39 cells stained with Van-FL, analyzed with oufti.
+#downlaod example dataset from https://veeninglab.com/f/example_datasets.zip
 
 library(bactMAP)
+
+load("VanFL_objWT.rda")
+load("VanFL_meshWT.rda")
+
 objects <- VanFL_objWT
 meshes <- VanFL_meshWT
 
@@ -262,7 +270,14 @@ plots:
 ### Examples
 
 ``` r
-##get data from BactMAP package
+
+##get data from BactMAP examples: https://veeninglab.com/f/example_datasets.zip
+
+load("VanFL_objWT.rda")
+load("VanFL_objDM.rda")
+load("VanFL_meshWT.rda")
+load("VanFL_meshDM.rda")
+
 #condition one: wild type
 WT_objects <- VanFL_objWT
 WT_mesh <- VanFL_meshWT
@@ -320,8 +335,8 @@ plotTracks( meshdata,
 | `timepalette_fill`  | A [viridis](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html) palette for the fill of the objects, where color indicates the time in frames. Default = `"magma"`.                                                                                                                                         |
 | `dimension`         | Either `"length"`, `"width"`, or `c("length", "width")`(default). Indicates the dimensions which will be plotted next to time (frames).                                                                                                                                                                                                  |
 | `turn_cells`        | When cell projections are plotted (both cell length & width), it is possible to plot cells with their original x/y coordinates, or turn them so their length axis is parallel to the x-axis with mid-cell at 0. When plotting only one cell dimension, this command is ignored and cells are turned by default.                          |
-| `mag`               | The magnification converter (see [pixels2um](Pixels2um)).                                                                                                                                                                                                                                                                                |
-| `cell`              | The cell number or numbers as a numeric vector (e.g. `c(1,2,10)`), or (default) `"all"`. When more then one cell are indicated, the function returns a plot faceted by cell number.                                                                                                                                                      |
+| `mag`               | The magnification converter (see [`pixels2um`](Pixels2um)).                                                                                                                                                                                                                                                                                |
+| `cell`              | The cell number or numbers as a numeric vector (e.g. `c(1,2,10)`), or (default) `"all"`. When more then one cell are indicated, the function returns a plot faceted by cell number.                                                                                                                                                      |
 | `transparency`      | Transparency of both the objects as the cell polygons. The cell polygons are set to be 5 times more transparent than the object polygons.                                                                                                                                                                                                |
 
 ### Value
@@ -335,13 +350,16 @@ location and shape over time.
 ### Examples
 
 ``` r
-  ##Get example data from bactMAP package
+  ##Get example data: https://veeninglab.com/f/example_datasets.zip
+  
+  load("FtsZ_tracks.rda")
+  load("DnaX_mesh.rda")
 
   ##tracked FtsZ
-  FtsZ <- bactMAP::FtsZ_tracks
+  FtsZ <- FtsZ_tracks
 
   ##and corresponding meshes
-  meshes <- bactMAP::DnaX_mesh
+  meshes <- DnaX_mesh
 
   #plot FtsZ on length axis/time
   plotTracks(meshdata=meshes, spotdata=FtsZ_tracks, dimension="length", mag="100x_DVMolgen", tracks=TRUE, cell=4)

@@ -70,9 +70,9 @@ a list of phylo-objects (compatible with [ggtree](https://yulab-smu.github.io/tr
 
 **cellList_trimmed**: the Clist, where the orphans are excluded.
 
-
-## Author(s)
-Renske van Raaphorst
-
 ## References
 Stylianidou, Stella, et al. "SuperSegger: robust image segmentation, analysis and lineage tracking of bacterial cells." Molecular microbiology 102.4 (2016): 690-700.
+
+---------------------
+
+Back to [overview of import functions](Importing-Data-using-BactMAP)

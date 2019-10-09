@@ -20,7 +20,7 @@ segmentation outputs.
 This image is the first image of the [*S. pneumoniae* dataset described
 here](Origin-Localization-in-three-Gram-Positive-Bacteria) and was
 chosen because the cells are chainy and abundant. The growth conditions
-& microscopy settings are described in our [prepring]() (coming soon).
+& microscopy settings are described in our [preprint]() (coming soon).
 
 ## Segmentation
 

@@ -68,5 +68,5 @@ as for the other two image stacks\!
 
 -----
 
-|Previous: [Localization Tutorial#2: Data Import](Localization-2)| | | | | | | | | | | | | | | | | | | |Next: [Localization Tutorial#4: Using createPlotList](Localization-4)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|Previous: [Localization Tutorial#2: Data Import](Localization-2)| | |   | | | | | | | | |Next: [Localization Tutorial#4: Using createPlotList](Localization-4)|
+|-------|------|----|----|----|----|----|----|----|----|------|----|---|

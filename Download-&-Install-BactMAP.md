@@ -29,3 +29,12 @@ To use BactMAP's functions, you need to load the package. Do this using the comm
 ```r
 library(bactMAP)
 ```
+
+---------------------------------------
+
+|Previous: [Home](Home)| | | | | | | | | | | | | | | | | | | |Next: [Tutorials](Tutorials)|
+|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+
+
+
+

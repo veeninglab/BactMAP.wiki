@@ -18,7 +18,7 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 5. [Editing Plots](Localization-5)
 6. [Resources](Localization-6)
 
-
+---------------
 
 |Previous: [Tutorials Overview](Tutorials)| | | | | | | |  | | | | |Next: [Localization Tutorial#1: Before getting started](Localization-1)|
 |-------|------|----|----|----|----|----|----|--------|----|----|----|----|---|

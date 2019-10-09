@@ -20,5 +20,5 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 
 
 
-|Previous: [Tutorials Overview](Tutorials)| | | | | | | | | | | | | | | | | | | |Next: [Localization Tutorial#1: Before getting started](Localization-1)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|Previous: [Tutorials Overview](Tutorials)| | | | | | | | | |  | | | | | |Next: [Localization Tutorial#1: Before getting started](Localization-1)|
+|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|

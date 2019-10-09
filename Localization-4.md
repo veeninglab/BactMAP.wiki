@@ -72,5 +72,5 @@ different outputs of the PlotList.
 
 -------------
 
-|Previous: [Localization Tutorial#3: Checking the Segmentation](Localization-3)| | | | | | | | | | | | | | | | | | | |Next: [Localization Tutorial#5: Editing Plots](Localization-5)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|Previous: [Localization Tutorial#3: Checking the Segmentation](Localization-3)| | | |  | | | | | | | |Next: [Localization Tutorial#5: Editing Plots](Localization-5)|
+|-------|------|----|----|----|----|----|----|----|----|------|----|---|

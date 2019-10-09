@@ -135,5 +135,5 @@ stack_Staph <- extr_OriginalStack("s_aureus/Stack_parB_GFP.tif")
 
 ------
 
-|Previous: [Localization Tutorial#1: Before Getting Started](Localization-1)| | | | | | | | | | | | | | | | | | | |Next: [Localization Tutorial#3: Checking the Segmentation](Localization-3)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|Previous: [Localization Tutorial#1: Before Getting Started](Localization-1)| |  |  | | | | | | | | |Next: [Localization Tutorial#3: Checking the Segmentation](Localization-3)|
+|-------|------|--------|--------|----|----|----|----|----|----|----|----|---|

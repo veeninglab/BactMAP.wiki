@@ -26,7 +26,7 @@ Follow the full tutorial below or skip through to one or more of the sections be
 ![Phase](cutout_tiff_phase2.jpg) ![Mitotracker Far
 Red](cutout_tiff_mito.jpg)![OriC-RFP](cutout_tiff_orange.jpg)
 
-####Background
+#### Background
 
 Above you see a cutout of the original `tiff` stack that was used to
 segment the *Bacillus subtilis* cells. These cells carry *tetR-mCherry,
@@ -135,5 +135,5 @@ stack_Staph <- extr_OriginalStack("s_aureus/Stack_parB_GFP.tif")
 
 ------
 
-|Previous: [Localization Tutorial#1: Before Getting Started](Localization-1)| |  |  | | | | | | | | |Next: [Localization Tutorial#3: Checking the Segmentation](Localization-3)|
-|-------|------|--------|--------|----|----|----|----|----|----|----|----|---|
+|Previous: [Localization Tutorial#1: Before Getting Started](Localization-1)|   | | | | | | | | |Next: [Localization Tutorial#3: Checking the Segmentation](Localization-3)|
+|-------|------|--------|--------|-------|----|----|----|----|----|---|

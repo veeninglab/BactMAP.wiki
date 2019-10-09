@@ -9,6 +9,8 @@ If you want to plot all
 output of a plot function in a new color, you can [re-do the plotting](#setting-the-color-before-plotting), indicating the new color palette. However, in
 most cases you can also [modify your plots afterwards](#modify-your-plots) instead.
 
+----
+
 ### Setting the color before plotting
 
 `createPLotList()` has a `colorpalette` option. Here, you can choose from a set of [colorblind friendly palettes](Color-Palettes) and the [viridis](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html) color palettes.
@@ -39,6 +41,8 @@ plots_Bacillus <- createPlotList(spotdata=spots_Bacillus$spotframe,
                                  viridis=TRUE
 )
 ```
+
+----
 
 ### Modify your plots
 
@@ -103,6 +107,7 @@ plot(plots_Bacillus_adapted)
 
 ![](Localization_files/figure-gfm/qplotsviridisgoeswell-1.png)<!-- -->
 
+----
 
 ### Remove the axis text
 
@@ -138,5 +143,5 @@ plot(plots_Bacillus_adapted_2)
 
 --------------
 
-|Previous: [Localization Tutorial#4: Using createPlotList](Localization-3)| | | | | | | | | | | | | | | | | | | |Next: [Localization Tutorial#6: Resources](Localization-6)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|Previous: [Localization Tutorial#4: Using createPlotList](Localization-3)|   | | |  | | | | | | |Next: [Localization Tutorial#6: Resources](Localization-6)|
+|-------|------|----|----|----|----|----|----|---------|----|----|---|

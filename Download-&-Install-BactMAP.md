@@ -30,12 +30,11 @@ To use BactMAP's functions, you need to load the package. Do this using the comm
 library(bactMAP)
 ```
 
+---------------------------------------
+
+|Previous: [Home](Home)|Next: [Tutorials](Tutorials)|
+|-------|------|
 
 
-<p style="text-align:left;">
-    <a href="https://github.com/veeninglab/BactMAP/wiki/Home">Home</a>
-    <span style="float:right;">
-    <a href="https://github.com/veeninglab/BactMAP/wiki/Tutorials">Tutorials</a>
-    </span>
-</p>
+
 

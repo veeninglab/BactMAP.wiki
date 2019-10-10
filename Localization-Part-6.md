@@ -24,7 +24,7 @@ following parts of the documentation:
 7.  [Introduction to data visualization using
     ggplot2](https://r4ds.had.co.nz/data-visualisation.html#aesthetic-mappings)
 
-8.  [Documentation of the *B. subtilis*, *S. aureus* and *S.pneumoniae* datasets](Origin-localization-in-three-gram-positive-bacteria)
+8.  [Documentation of the *B. subtilis*, *S. aureus* and *S. pneumoniae* datasets](Origin-localization-in-three-gram-positive-bacteria)
 
 
 -------------

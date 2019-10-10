@@ -21,5 +21,5 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 ---------------
 
 
-| :arrow_left: [Tutorials Overview](Tutorials) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Localization part 1: Before Getting Started](Localization-part-1) :arrow_right:|
+| :arrow_left: [Tutorials Overview](Tutorials)  :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square:  [Localization part 1: Before Getting Started](Localization-part-1) :arrow_right:|
 |-------|

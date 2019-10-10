@@ -56,5 +56,5 @@ start of a proper and more thorough benchmarking\!
 
 ------------
 
-| :arrow_left: [Tutorials Overview](Tutorials) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 1: Before getting Started](Segmentation-Tutorial-part-1) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Tutorials Overview](Tutorials) |  [Segmentation Tutorial part 1: Before getting Started](Segmentation-Tutorial-part-1) :arrow_right:|
+|-|---|

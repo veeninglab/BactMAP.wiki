@@ -1,4 +1,4 @@
-\
+
 ## Plotting the localization
 
 Now it’s time to project the global spot localization. We can do this
@@ -73,5 +73,5 @@ different outputs of the PlotList.
 
 -------------
 
-| :arrow_left: [Localization part 3: Checking Segmentation](Localization-part-3) |  [Localization part 5: Customize Plots](Localization-part-4) :arrow_right:|
+| :arrow_left: [Localization part 3: Checking Segmentation](Localization-part-3) |  [Localization part 5: Customize Plots](Localization-part-5) :arrow_right:|
 |-|---|

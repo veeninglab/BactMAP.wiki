@@ -173,4 +173,4 @@ time to combine all datasets together to compare them.
 ------------
 
 | :arrow_left: [Segmentation Tutorial part 2: Data Import](Segmentation-Tutorial-part-2) |  [Segmentation Tutorial part 4: Combine Datasets](Segmentation-Tutorial-part-4) :arrow_right:|
-|-|---|--|
+|-|---|

@@ -7,7 +7,7 @@
 5. Data documentation of the [*S. pneumoniae* dataset](Comparing-Segmentations-of-Streptococcus-pneumoniae).
 6. Data documentation of the [*S. aureus* dataset](Comparing-Segmentations-of-Staphylococcus-aureus).
 7. Plotting distributions click-by-click using [PlotsOfData](https://huygens.science.uva.nl/PlotsOfData/).
-
+8. Introduction to [summarytools](https://cran.r-project.org/web/packages/summarytools/vignettes/Introduction.html)
 
 ------------
 

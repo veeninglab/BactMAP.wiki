@@ -19,8 +19,8 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 6. [Resources](Localization-6)
 
 ---------------
+![](cell10.jpg) ![](cell11.jpg) ![](cell12.jpg) ![](cell13.jpg) ![](cell14.jpg) ![](cell15.jpg)
 
 
-
-| :arrow_left: [Tutorials Overview](Tutorials)|![](cell10.jpg) ![](cell11.jpg) ![](cell12.jpg)|[Localization part 1: Before Getting Started](Localization-part-1) :arrow_right:|
+| :arrow_left: [Tutorials Overview](Tutorials)| :black_small_square: :black_small_square: :black_small_square: |[Localization part 1: Before Getting Started](Localization-part-1) :arrow_right:|
 |---|------|----|

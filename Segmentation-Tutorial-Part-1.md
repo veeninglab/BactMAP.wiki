@@ -27,5 +27,5 @@ setwd(choose.dir()) #directory picker GUI, doesn't work in MAC!
 
 ------------
 
-| :arrow_left: [Comparing Segmentation: Overview](Comparing-Segmentation) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 2: Data Import](Segmentation-Tutorial-part-2) :arrow_right:|
+| :arrow_left: [Comparing Segmentation: Overview](Comparing-Segmentation) | :black_small_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 2: Data Import](Segmentation-Tutorial-part-2) :arrow_right:|
 |-|---|--|

@@ -22,5 +22,5 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 
 
 
-|Previous: [Tutorials Overview](Tutorials)|![](cell1.gif) |Next: [Localization part 1: Before Getting Started](Localization-part-1)|
+| :arrow_left: [Tutorials Overview](Tutorials)||[Localization part 1: Before Getting Started](Localization-part-1) :arrow_right:|
 |---|------|----|

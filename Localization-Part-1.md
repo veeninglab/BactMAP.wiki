@@ -12,5 +12,6 @@ setwd("C:/the/path/to/Localization")
 
 ------
 
-|Previous: [Localization Tutorial: Overview](Home)| | | | | | | | | |Next: [Localization Tutorial#2: Data Import](Localization-2)|
-|-------|------|----|----|----|----|----|------|----|----|---|
+
+| :arrow_left: [Localization Overview](Localization-Overview) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Localization part 2: Data Import](Localization-part-2) :arrow_right:|
+|-|---|--|

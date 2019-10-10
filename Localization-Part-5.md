@@ -143,5 +143,6 @@ plot(plots_Bacillus_adapted_2)
 
 --------------
 
-|Previous: [Localization Tutorial#4: Using createPlotList](Localization-3)|   | | |  | | | | | | |Next: [Localization Tutorial#6: Resources](Localization-6)|
-|-------|------|----|----|----|----|----|----|---------|----|----|---|
+
+| :arrow_left: [Localization part 4: Using CreatePlotList](Localization-part-4) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Localization part 3: Resources](Localization-part-6) :arrow_right:|
+|-|---|--|

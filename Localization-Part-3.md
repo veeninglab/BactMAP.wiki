@@ -68,5 +68,6 @@ as for the other two image stacks\!
 
 -----
 
-|Previous: [Localization Tutorial#2: Data Import](Localization-2)| | |   | | | | | | | | |Next: [Localization Tutorial#4: Using createPlotList](Localization-4)|
-|-------|------|----|----|----|----|----|----|----|----|------|----|---|
+
+| :arrow_left: [Localization Part 2: Data Import](Localization-part-3) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Localization part 4: Using CreatePlotList](Localization-part-4) :arrow_right:|
+|-|---|--|

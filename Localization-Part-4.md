@@ -1,3 +1,4 @@
+\
 ## Plotting the localization
 
 Now it’s time to project the global spot localization. We can do this
@@ -72,5 +73,5 @@ different outputs of the PlotList.
 
 -------------
 
-|Previous: [Localization Tutorial#3: Checking the Segmentation](Localization-3)| | | |  | | | | | | | |Next: [Localization Tutorial#5: Editing Plots](Localization-5)|
-|-------|------|----|----|----|----|----|----|----|----|------|----|---|
+| :arrow_left: [Localization part 3: Checking Segmentation](Localization-part-3) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Localization part 5: Customize Plots](Localization-part-4) :arrow_right:|
+|-|---|--|

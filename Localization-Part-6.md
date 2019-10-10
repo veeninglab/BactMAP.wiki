@@ -29,5 +29,5 @@ following parts of the documentation:
 
 -------------
 
-|Previous: [Localization Tutorial#5: Editing Plots](Localization-5)|  | |  | | | | | | | |Next: [Tutorials Overview](Tutorials)|
-|-------|------|----|----|----|----|----|--------|----|----|----|---|
+| :arrow_left: [Localization part 5: Customize Plots](Localization-part-5) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Back to Tutorials](Tutorials) :arrow_right:|
+|-|---|--|

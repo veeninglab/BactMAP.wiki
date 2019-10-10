@@ -73,5 +73,5 @@ different outputs of the PlotList.
 
 -------------
 
-| :arrow_left: [Localization part 3: Checking Segmentation](Localization-part-3) | :black_small_square: :black_medium_small_square:  :black_small_square: | [Localization part 5: Customize Plots](Localization-part-4) :arrow_right:|
+| :arrow_left: [Localization part 3: Checking Segmentation](Localization-part-3) | :black_small_square:  | [Localization part 5: Customize Plots](Localization-part-4) :arrow_right:|
 |-|---|--|

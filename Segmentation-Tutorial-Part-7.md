@@ -54,5 +54,5 @@ same program.
 
 ------------
 
-| :arrow_left: [Segmentation Tutorial part 6: Compare segmentations visually](Segmentation-Tutorial-part-6) |  [Segmentation Tutorial part 7: Extra's](Segmentation-Tutorial-part-7) :arrow_right:|
+| :arrow_left: [Segmentation Tutorial part 6: Compare segmentations visually](Segmentation-Tutorial-part-6) |  [Segmentation Tutorial part 8: Extra's](Segmentation-Tutorial-part-8) :arrow_right:|
 |-|---|

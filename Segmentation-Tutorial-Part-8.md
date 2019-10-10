@@ -94,5 +94,5 @@ summarytools::view(descriptionMax_um)
 
 ------------
 
-| :arrow_left: [Segmentation Tutorial part 7: Statistical Tests](Segmentation-Tutorial-part-7) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 9: Resources](Segmentation-Tutorial-part-9) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Segmentation Tutorial part 7: Statistical Tests](Segmentation-Tutorial-part-7) |  [Segmentation Tutorial part 9: Resources](Segmentation-Tutorial-part-9) :arrow_right:|
+|-|---|

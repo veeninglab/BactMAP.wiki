@@ -20,5 +20,5 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 
 ---------------
 
-|Previous: [Tutorials Overview](Tutorials)| | | | | | | |  | | | | |Next: [Localization Tutorial#1: Before getting started](Localization-1)|
-|-------|------|----|----|----|----|----|----|--------|----|----|----|----|---|
+|[Tutorials Overview](Tutorials)|*Localization 1: Goal & Contents* | [Localization 2: Before Getting Started]() | [Localization 3: Data Import]() | [Localization 4: Checking Segmentation]() | [Localization 5: Using CreatePlotList()]() | [Localization 6: Editing Plots]() | [Localization 7: Resources]() |
+|--|--|--|--|--|--|--|--|

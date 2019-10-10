@@ -1,6 +1,6 @@
 ## Goal of the tutorial
 
-In this tutorial, we will recreate figure 3 from our [preprint](https://www.biorxiv.org/content/10.1101/728782v1) on BactMAP. In this figure, we show the localization of the origin of replication in three different gram-positive bacteria. On the way, you will learn:
+In this tutorial, we will recreate figure 3 from our [preprint](https://www.biorxiv.org/content/10.1101/728782v1) on BactMAP. In this figure, we show the localization of the origin of replication in three different Gram-positive bacteria. On the way, you will learn:
 
 1. How to import data originating from different segmentation programs.
 2. How to plot the segmentations over the TIFF images using R and BactMAP.

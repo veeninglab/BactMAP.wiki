@@ -69,5 +69,5 @@ as for the other two image stacks\!
 -----
 
 
-| :arrow_left: [Localization Part 2: Data Import](Localization-part-3) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Localization part 4: Using CreatePlotList](Localization-part-4) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Localization Part 2: Data Import](Localization-part-3) |  [Localization part 4: Using CreatePlotList](Localization-part-4) :arrow_right:|
+|-|---|

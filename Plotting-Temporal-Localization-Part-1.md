@@ -13,5 +13,5 @@ setwd("C:/the/path/to/Time-Lapse-Analysis")
 ------
 
 
-| :arrow_left: [Plotting Temporal Localization: Overview](Localization-Overview) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Plotting Temporal Localization Part 2: Data Import](Plotting-Temporal-Localization-part-2) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Plotting Temporal Localization: Overview](Localization-Overview) | [Plotting Temporal Localization Part 2: Data Import](Plotting-Temporal-Localization-part-2) :arrow_right:|
+|-|---|

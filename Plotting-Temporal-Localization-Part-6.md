@@ -55,5 +55,5 @@ myTrackPlot + ggplot2::scale_color_manual(values=c("DnaX"=greenish, "FtsZ"=reddi
 
 -----
 
-| :arrow_left: [Plotting Temporal Localization Part 5: Plotting Fluorescence Trajectories: Preparation](Plotting-Temporal-Localization-Part-5) | :black_small_square: :black_medium_small_square: :black_small_square: | [Plotting Temporal Localization Part 7: Plotting Fluorescence Trajectories: Two dimensions](Plotting-Temporal-Localization-part-7) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Plotting Temporal Localization Part 5: Plotting Fluorescence Trajectories: Preparation](Plotting-Temporal-Localization-Part-5) | [Plotting Temporal Localization Part 7: Plotting Fluorescence Trajectories: Two dimensions](Plotting-Temporal-Localization-part-7) :arrow_right:|
+|-|---|

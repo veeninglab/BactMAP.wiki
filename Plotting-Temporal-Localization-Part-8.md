@@ -22,5 +22,5 @@
 2. [Overview of all tutorials](Tutorials)
 
 
-| :arrow_left: [Plotting Temporal Localization Part 7: Plotting Fluorescence Trajectories: Two dimensions](Plotting-Temporal-Localization-Part-7) | :black_small_square: :black_medium_small_square: :black_small_square: | [Tutorials Overview](Tutorials) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Plotting Temporal Localization Part 7: Plotting Fluorescence Trajectories: Two dimensions](Plotting-Temporal-Localization-Part-7) | [Tutorials Overview](Tutorials) :arrow_right:|
+|-|---|

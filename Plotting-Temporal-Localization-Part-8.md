@@ -14,7 +14,7 @@
 1. [The ggplot2 book by Hadley Wickham](https://ggplot2-book.org/)
 2. [ggplot2 cheatsheet](https://rstudio.com/wp-content/uploads/2015/12/ggplot2-cheatsheet-2.0.pdf)
 3. [Getting started with R](https://education.rstudio.com/learn/beginner/)
-4. [Saving Data](Saving Data)
+4. [Saving Data](Saving-Data)
 
 ### More tutorials
 

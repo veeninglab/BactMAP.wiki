@@ -132,5 +132,5 @@ allKymosFtsZ$cell4 + ggplot2::scale_x_reverse() + ggplot2::coord_flip() + ggplot
 
 -----
 
-| :arrow_left: [Plotting Temporal Localization Part 2: Data Import](Plotting-Temporal-Localization-Part-2) | :black_small_square: :black_medium_small_square: :black_small_square: | [Plotting Temporal Localization Part 4: Making Cell Towers](Plotting-Temporal-Localization-part-4) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Plotting Temporal Localization Part 2: Data Import](Plotting-Temporal-Localization-Part-2) |[Plotting Temporal Localization Part 4: Making Cell Towers](Plotting-Temporal-Localization-part-4) :arrow_right:|
+|-|---|

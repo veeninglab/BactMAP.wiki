@@ -6,7 +6,7 @@ movement of the replication fork during cell division and compare it’s
 localization to the localization of septum-protein FtsZ.  We look at this using kymographs, cell towers and plotting the fluorescence trajectories over one or two spatial dimensions. To do this, we use a movie with DnaX-GFP & FtsZ-RFP in
 pneumococcus, imaged every 20 seconds.
 
-In the follow-up of this tutorial, [Custom Analysis](Tutorial-Custom-Analysis-of-Time-Lapses) we’ll investigate the general movement of DnaX over time in a larger
+In the follow-up of this tutorial, [Custom Analysis](Tutorial-Custom-Analysis), we’ll investigate the general movement of DnaX over time in a larger
 time-lapse analysis.
 
 ## Note

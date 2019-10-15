@@ -27,5 +27,5 @@ speculating on why, I’ll do some simple statistical tests.
 
 ------------
 
-| :arrow_left: [Segmentation Tutorial part 5: Compare segmentations using ggplot2](Segmentation-Tutorial-part-5) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 7: Statistical tests](Segmentation-Tutorial-part-7) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Segmentation Tutorial part 5: Compare segmentations using ggplot2](Segmentation-Tutorial-part-5) | [Segmentation Tutorial part 7: Statistical tests](Segmentation-Tutorial-part-7) :arrow_right:|
+|-|---|

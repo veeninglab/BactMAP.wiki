@@ -43,18 +43,18 @@ start of a proper and more thorough benchmarking\!
 
 ## Contents
 
-1. Before Getting Started
-2. Data Import
-3. A Closer look
-4. Combine all Datasets with combineDataframes
-5. Using ggplot2 to compare segmentations_files
-6. Using plotRaw to compare segmentations visually
-7. Statistical Tests
-8. Extra's
-9. Resources
+1. [Before Getting Started](Segmentation-Tutorial-Part-1)
+2. [Data Import](Segmentation-Tutorial-Part-2)
+3. [A Closer look](Segmentation-Tutorial-Part-3)
+4. [Combine all Datasets with combineDataframes](Segmentation-Tutorial-Part-4)
+5. [Using ggplot2 to compare segmentations_files](Segmentation-Tutorial-Part-5)
+6. [Using plotRaw to compare segmentations visually](Segmentation-Tutorial-Part-6)
+7. [Statistical Tests](Segmentation-Tutorial-Part-7)
+8. [Extra's](Segmentation-Tutorial-Part-8)
+9. [Resources](Segmentation-Tutorial-Part-9)
 
 
 ------------
 
-| :arrow_left: [Tutorials Overview](Tutorials) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 1: Before getting Started](Segmentation-Tutorial-part-1) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Tutorials Overview](Tutorials) |  [Segmentation Tutorial part 1: Before getting Started](Segmentation-Tutorial-part-1) :arrow_right:|
+|-|---|

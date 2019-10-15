@@ -51,5 +51,5 @@ look at the data.
 
 ------------
 
-| :arrow_left: [Segmentation Tutorial part 3: A Closer Look](Segmentation-Tutorial-part-3) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 5: Using ggplot2 to compare Segmentations](Segmentation-Tutorial-part-5) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Segmentation Tutorial part 3: A Closer Look](Segmentation-Tutorial-part-3) |[Segmentation Tutorial part 5: Using ggplot2 to compare Segmentations](Segmentation-Tutorial-part-5) :arrow_right:|
+|-|---|

@@ -125,5 +125,5 @@ renMorph <- extr_Morphometrics("FigS2/Morphometrics_Renske/PHASE_17-Jan-2019_CON
 
 ------------
 
-| :arrow_left: [Segmentation Tutorial part 1: Before Getting Started](Segmentation-Tutorial-part-1) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 3: A Closer Look](Segmentation-Tutorial-part-3) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Segmentation Tutorial part 1: Before Getting Started](Segmentation-Tutorial-part-1) |  [Segmentation Tutorial part 3: A Closer Look](Segmentation-Tutorial-part-3) :arrow_right:|
+|-|---|

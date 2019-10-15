@@ -1,7 +1,5 @@
 ## Data from segmentation programs
 
-Depending on the input program and the type of analysis done, the output of the `extr_`-functions is a list of datasets. The programs along with the names of their detection features imported into BactMAP and the functions to import the data are listed below:
-
 program                       | detects                                                                        | function                                                      |                     
 ----------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------ 
 [Oufti](www.oufti.org)        | <ul><li>cell meshes</li><li>spots</li><li>objects</li><li>genealogy</li></ul>| [extr_Oufti()](extr_Oufti) |

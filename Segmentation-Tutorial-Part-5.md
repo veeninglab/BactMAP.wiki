@@ -99,5 +99,5 @@ dimensions, as width or area. I will show these [in the end of the tutorial]().
 
 ------------
 
-| :arrow_left: [Segmentation Tutorial part 4: Using combineDataframes](Segmentation-Tutorial-part-4) | :black_small_square: :black_medium_small_square: :black_medium_square: :black_medium_small_square: :black_small_square: | [Segmentation Tutorial part 6: Compare segmentations visually](Segmentation-Tutorial-part-6) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Segmentation Tutorial part 4: Using combineDataframes](Segmentation-Tutorial-part-4) | [Segmentation Tutorial part 6: Compare segmentations visually](Segmentation-Tutorial-part-6) :arrow_right:|
+|-|---|

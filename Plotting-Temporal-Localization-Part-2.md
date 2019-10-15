@@ -82,5 +82,5 @@ lists`](Raw-Images).**
 
 -----
 
-| :arrow_left: [Plotting Temporal Localization Part 1: Before Getting Started](Plotting-Temporal-Localization-Part-1) | :black_small_square: :black_medium_small_square: :black_small_square: | [Plotting Temporal Localization Part 3: Making Kymographs](Plotting-Temporal-Localization-part-3) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Plotting Temporal Localization Part 1: Before Getting Started](Plotting-Temporal-Localization-Part-1) | [Plotting Temporal Localization Part 3: Making Kymographs](Plotting-Temporal-Localization-part-3) :arrow_right:|
+|-|---|

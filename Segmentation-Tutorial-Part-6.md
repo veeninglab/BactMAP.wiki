@@ -18,7 +18,7 @@ plotRaw(tiffdata =pneumoTIFF, meshdata= allFrames$finalframe, xrange=c(800,1000)
         facet_wrap(~condition)
 ```
 
-![](comparing-segmentations_files/figure-gfm/gridextra-1.png)<!-- -->
+![](comparing-segmentations_files/figure-gfm/subsetted_plots.png)<!-- -->
 
 I think we cannot escape the fact that there is a big difference in the
 segmentations of the different programs (and people\!). Before

@@ -41,5 +41,5 @@ plotCellsTime( myCells_FtsZ$rawdata_turned[myCells_FtsZ$rawdata_turned$frame%%4=
 
 -----
 
-| :arrow_left: [Plotting Temporal Localization Part 3: Making Kymographs](Plotting-Temporal-Localization-Part-3) | :black_small_square: :black_medium_small_square: :black_small_square: | [Plotting Temporal Localization Part 5: Plotting Cell Trajectories: Preparation](Plotting-Temporal-Localization-part-5) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Plotting Temporal Localization Part 3: Making Kymographs](Plotting-Temporal-Localization-Part-3) | [Plotting Temporal Localization Part 5: Plotting Cell Trajectories: Preparation](Plotting-Temporal-Localization-part-5) :arrow_right:|
+|-|---|

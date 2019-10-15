@@ -28,5 +28,5 @@ Throughout this tutorial, I will use BactMAP, ggplot2-functions and basic R code
 
 -----
 
-| :arrow_left: [Tutorials Overview](Tutorials) | :black_small_square: :black_medium_small_square: :black_small_square: | [Plotting Temporal Localization Part 1: Before Getting Started](Plotting-Temporal-Localization-part-1) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Tutorials Overview](Tutorials) | [Plotting Temporal Localization Part 1: Before Getting Started](Plotting-Temporal-Localization-part-1) :arrow_right:|
+|-|---|

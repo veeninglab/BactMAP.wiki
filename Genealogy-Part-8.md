@@ -3,12 +3,11 @@
 1. The [example dataset](example-datasets-in-bactmap) & more information on the [data structure](Phylogeny) of genealogy data.
 2. Importing genealogy data using [`extr_SuperSeggerClist`](extr_SuperSeggerCells-and-extr_SuperSeggerClist) or [`extr_Oufti`](extr_Oufti).
 3. Plotting trees using [`plotTreeBasic`](Time-Lapse-Analysis#plottreebasic).
-4. [The ggtree cookbook](https://yulab-smu.github.io/treedata-book/).
+4. [The ggtree book](https://yulab-smu.github.io/treedata-book/).
 5. [Using ggraph for network plots](https://www.data-imaginist.com/2017/announcing-ggraph/).
 6. Making interactive plots with [plotly](https://plot.ly).
-7. 
-
-
+7. [Hadley Wickham's ggplot2 book (reference below)](https://ggplot2-book.org/).
+8. More on working with [phylogenetic trees using `ape`](https://cran.r-project.org/web/packages/ape/ape.pdf) and [network data using `igraph`](https://igraph.org/r/doc/).
 
 ##  References
 
@@ -29,3 +28,11 @@ Stylianidou, S., Brennan, C., Nissen, S. B., Kuwada, N. J., & Wiggins,
 P. A. (2016). SuperSegger: robust image segmentation, analysis and
 lineage tracking of bacterial cells. Molecular Microbiology, 102(4),
 690-700
+
+
+
+------
+
+
+| :arrow_left: [Genealogy Part 7: Other Packages](Genealogy-Part-7) |:black_small_square:  :black_medium_small_square: :black_small_square: | [Genealogy Overview](Plotting-Genealogy) :arrow_right:|
+|-|---|--|

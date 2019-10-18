@@ -47,3 +47,7 @@ What you will learn about BactMAP on the way:
 This tutorial is, even more than the [previous](Tutorial-Plotting-Temporal-Localization) one, a mix between BactMAP functions and other functions in R. It is meant as an example of how you *could* do analysis using R after using standard BactMAP functions for plotting. Instead of doing the whole tutorial on your computer (which is possible), you can also decide to just read through it and use the parts which are useful for you.
 
 -----
+
+
+| :arrow_left: [Tutorials: Overview](Tutorial) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 1: Before Getting Started](Custom-Analysis-part-1) :arrow_right:|
+|-|---|--|

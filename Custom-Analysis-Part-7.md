@@ -107,5 +107,5 @@ plot(gridExtra::arrangeGrob(
 ------
 
 
-| :arrow_left: [Custom Analysis Part 6: Cluster Analysis](Custom-Analysis-Part-6) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 8: Resources](Custom-Analysis-part-8) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Custom Analysis Part 6: Cluster Analysis](Custom-Analysis-Part-6) | [Custom Analysis Part 8: Resources](Custom-Analysis-part-8) :arrow_right:|
+|-|---|

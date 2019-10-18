@@ -110,5 +110,5 @@ yplot_clade +
 ------
 
 
-| :arrow_left: [Genealogy Part 5: Fluorescence Data](Genealogy-Part-5) |:black_small_square:  :black_medium_small_square: :black_small_square: | [Genealogy Part 7: Using other packages](Genealogy-part-7) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Genealogy Part 5: Fluorescence Data](Genealogy-Part-5) |[Genealogy Part 7: Using other packages](Genealogy-part-7) :arrow_right:|
+|-|---|

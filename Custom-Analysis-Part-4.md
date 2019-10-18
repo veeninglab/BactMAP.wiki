@@ -66,5 +66,5 @@ cells_image$rawdata_turned <- cells_image$rawdata_turned[!cells_image$rawdata_tu
 ------
 
 
-| :arrow_left: [Custom Analysis Part 3: Filtering the Data](Custom-Analysis-Part-3) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 5: Preparation for Cluster Analysis](Custom-Analysis-part-5) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Custom Analysis Part 3: Filtering the Data](Custom-Analysis-Part-3) |  [Custom Analysis Part 5: Preparation for Cluster Analysis](Custom-Analysis-part-5) :arrow_right:|
+|-|---|

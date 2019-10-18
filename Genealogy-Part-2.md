@@ -135,5 +135,5 @@ rm(myTreeData)
 ------
 
 
-| :arrow_left: [Genealogy Part 1: Before Getting Started](Genealogy-Part-1) |:black_small_square:  :black_medium_small_square: :black_small_square: | [Genealogy Part 3: Data Structure](Genealogy-part-3) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Genealogy Part 1: Before Getting Started](Genealogy-Part-1) | [Genealogy Part 3: Data Structure](Genealogy-part-3) :arrow_right:|
+|-|---|

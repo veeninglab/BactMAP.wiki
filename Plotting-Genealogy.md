@@ -1,281 +1,20 @@
-Use BactMAP & ggtree to plot SuperSegger data
-================
+## Plotting Genealogy
 
-**In this short tutorial I’ll show how to use BactMAP to convert your**
-**[SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki) or**
-**[Oufti](https://www.oufti.org) genealogy data into tree plots. While all other**
-**parts of BactMAP contain fully automated plots, the tree plotting is a**
-**little different. While I plan to automate the plots further in the**
-**future, now this requires a little more coding on the user side. This**
-**tutorial aims to help you use the beautiful**
-**[ggtree](https://yulab-smu.github.io/treedata-book/) package and the**
-**[igraph](https://igraph.org/redirect.html) package for plotting the**
-**networks of cells, and use the**
-**[ggplot-functionalities](https://ggplot2.tidyverse.org/) to change the**
-**appearance of the plot the way you want.**
+In this short tutorial I’ll show how to use BactMAP to convert your
+[SuperSegger](https://github.com/wiggins-lab/SuperSegger/wiki) or
+[Oufti](https://www.oufti.org) genealogy data into tree plots. While all other
+parts of BactMAP contain fully automated plots, the tree plotting is a
+little different. While I plan to automate the plots further in the
+future, now this requires a little more coding on the user side. This
+tutorial aims to help you use the beautiful
+[ggtree](https://yulab-smu.github.io/treedata-book/) package and the
+[igraph](https://igraph.org/redirect.html) package for plotting the
+networks of cells, and use the
+[ggplot-functionalities](https://ggplot2.tidyverse.org/) to change the
+appearance of the plot the way you want.
 
-## 1\. Install BactMAP
 
-To install bactmap, use the package devtools to install the newest
-version directly from my github page.
 
-``` r
-#if you don't have devtools yet, run the following line:
-#install.packages("devtools")
-
-#otherwise, immediately run:
-devtools::install_github("veeninglab/bactmap")
-
-library(bactMAP)
-```
-
-## 2.1 Get the tutorial data
-
-If you want to run this tutorial using example data, you can load the
-[“ssbB”-datasets](treedata) which are saved [here](https://veeninglab.com/f/example_datasets.zip). 
-To get more information on the biological meaning of the dataset, check the
-[documentation](Example-Datasets-in-BactMAP).
-
-To load the datasets, download and unzip ["example_datasets.zip"](https://veeninglab.com/f/example_datasets.zip).
-Set your path to the folder where you saved your downloaded files (for instance, using `setwd("Path/to/your/folder")`).
-
-Now, open the following files:
-
-``` r
-load("ssbB_meanfluo.RDA")
-load("ssbB_phylos.RDA")
-load("ssbB_network.RDA")
-
-myTreeDF <- ssbB_meanfluo
-myTreeNetwork <- ssbB_network
-myTreePhylo <- ssbB_phylos
-```
-
-## 2.2 Import your own data from SuperSegger
-
-Of course you can also run this tutorial using your own data. If you
-used SuperSegger to analyze your timelapse movie, make sure you save
-your
-[`Clist`](https://github.com/wiggins-lab/SuperSegger/wiki/The-clist-data-file).
-BactMAP takes the `clist.data` out of the matlab file and converts it to
-a set of dataframes and network data:
-
-``` r
-#load your matlab "clist" from your directory
-mySupSegFile <- file.choose()
-
-#extract your supersegger data. 
-myTreeData <- extr_SuperSeggerClist(mySupSegFile)
-```
-
-Check the output of `myTreeData` here by running the following command:
-
-``` r
-summary(myTreeData)
-```
-
-The output of `extr_SuperSeggerClist()` is a list of dataframes and
-networks:
-
-  - **cellList**: this is a copy of the `clist`, unmodified by BactMAP
-
-  - **network**: this is the cell genealogy information saved as a
-    [`igraph`](https://igraph.org/redirect.html) network.
-
-  - **generation\_lists**: this is the phylogenetic tree (or
-    phylogenetic trees) saved as a [`phylo`](http://ape-package.ird.fr/)
-    object. The [`ggtree`](https://yulab-smu.github.io/treedata-book/)
-    package and other network packages recognize the data as a
-    phylogenetic tree.
-
-  - **generation\_dataframes**: this is the dataframe (or multiple, if
-    there are multiple trees) containing the phylogenetic information
-    plus some extra fields which are characteristics of each cell. If
-    you -for instance - measured mean fluorescence while running your
-    SuperSegger analysis, this will be saved here.
-
-In this tutorial, we will use the `generation_lists`, `network` and
-`generation_dataframes`. Now, let’s take the three datasets out of the
-list and name them, so it’s a bit easier to work with. To access members
-of a list, use the `$`-operator.
-
-``` r
-myTreeDF <- myTreeData$generation_dataframes
-myTreePhylo <- myTreeData$generation_lists
-myTreeNetwork <- myTreeData$network
-```
-
-If you like, you can save & close `myTreeData`:
-
-``` r
-#save
-save(myTreeData, file="myTreeData.Rda")
-#close
-rm(myTreeData)
-```
-
-## 2.3 Import your own data from Oufti
-
-You can also use data from Oufti to generate trees. After cell
-segmentation in Oufti, make sure you save your output either as a `.mat`
-or a `.csv` file. After that, import your data using
-[`extr_Oufti`](extr_Oufti) as shown below. Specify that you want to get
-genealogy information by setting the argument `phylo=TRUE`:
-
-``` r
-#load your matlab or csv oufti output from your directory
-myOuftiFile <- file.choose()
-
-#extract your oufti data
-myTreeData <- extr_Oufti(myOuftifile, phylo=TRUE)
-```
-
-You can check the output of `myTreeData` by using the following command:
-
-``` r
-summary(myTreeData)
-```
-
-You see that a lot of different datasets are included in the
-[`extr_Oufti`](extr_Oufti) output list. How many depends on the type of
-analysis you did. Check all the optional outputs [here](extr_Oufti).
-
-For this tutorial, we are interested in the dataset `timelapsedata`,
-which in turn is a list of different datasets. Out of these datasets, we
-will use `generation_lists`, `network` and `generation_dataframes`:
-
-  - **network**: this is the cell genealogy information saved as a
-    [`igraph`](https://igraph.org/redirect.html) network.
-
-  - **generation\_lists**: this is the phylogenetic tree (or
-    phylogenetic trees) saved as a [`phylo`](http://ape-package.ird.fr/)
-    object. The [`ggtree`](https://yulab-smu.github.io/treedata-book/)
-    package and other network packages recognize the data as a
-    phylogenetic tree.
-
-  - **generation\_dataframes**: this is the dataframe (or multiple, if
-    there are multiple trees) containing the phylogenetic information
-    plus some extra fields which are characteristics of each cell. If
-    you -for instance - measured mean fluorescence (`Signal0-2` in the
-    case of Oufti), it will be saved here.
-
-Now, let’s take the three datasets out of the list and name them, so
-it’s a bit easier to work with. To access members of a list, use the
-`$`-operator:
-
-``` r
-myTreeDF <- myTreeData$timelapsedata$generation_dataframes
-myTreePhylo <- myTreeData$timelapsedata$generation_lists
-myTreeNetwork <- myTreeData$timelapsedata$network
-```
-
-If you like, you can save & close `myTreeData`:
-
-``` r
-#save
-save(myTreeData, file="myTreeData.Rda")
-#close
-rm(myTreeData)
-```
-
-## 3\. Have a first look at your data
-
-Allright\! We have our three connected datasets `myTreeDF`,
-`myTreePhylo` and `myTreeNet`, either from the [example data](treedata),
-or your own data imported from
-[SuperSegger](extr_SuperSeggerCells-and-extr_SuperSeggerClist) or
-[Oufti](extr_Oufti). Let’s have a better look at each of them\!
-
-Here, `myTreeDF` is a data frame containing all the information needed
-to build a tree, plus some extra fields which are characteristics of
-each cell, for instance `meanfluo`. These characteristics where recodred
-by SuperSegger, the program I used to generate this dataset. To see the
-data frame; use `View()`:
-
-``` r
-head(myTreeDF)
-```
-
-    ##   node cell birth death edgelength fluorsum fluormean fluorsum_D
-    ## 1  105    1     1     1          0   142476  473.3422     142476
-    ## 2  106    2     1     1          0   117816  473.1566     117816
-    ## 3  107    3     1     8          7    76344  474.1863     129799
-    ## 4  108    4     1     1          0    95546  475.3532      95546
-    ## 5  109    5     1     5          4    81153  474.5789     116804
-    ## 6  110    6     1     8          7    78298  474.5333     152386
-    ##   fluormean_D parent child1 child2 root nodelabel
-    ## 1    473.3422    104     10     11    0         0
-    ## 2    473.1566    104     12     13    0         0
-    ## 3    466.9029    104     24     25    0         0
-    ## 4    475.3532    104     14     15    0         0
-    ## 5    469.0924    104     20     21    0         0
-    ## 6    463.1793    104     28     29    0         0
-
-What I saved as `myTreePhylo` is a [`phylo`](http://ape-package.ird.fr/)
-object. This object principally contains the same data as `myTreeDF`,
-but it is saved in such a way that the
-[`ggtree`](https://yulab-smu.github.io/treedata-book/) package and other
-network packages recognize the data as a phylogenetic tree. You can have
-a look at the data structure by using `View()` again:
-
-``` r
-summary(myTreePhylo)
-```
-
-    ## 
-    ## Phylogenetic tree: myTreePhylo 
-    ## 
-    ##   Number of tips: 103 
-    ##   Number of nodes: 95 
-    ##   Branch lengths:
-    ##     mean: 7.923858 
-    ##     variance: 34.69315 
-    ##     distribution summary:
-    ##    Min. 1st Qu.  Median 3rd Qu.    Max. 
-    ##       0       3       8      12      31 
-    ##   Root edge: 0 
-    ##   First ten tip labels: 26 
-    ##                         36
-    ##                         37
-    ##                         54
-    ##                         55
-    ##                         66
-    ##                         67
-    ##                         75
-    ##                         81
-    ##                         88
-    ##   First ten node labels: 0 
-    ##                          1
-    ##                          2
-    ##                          3
-    ##                          4
-    ##                          5
-    ##                          6
-    ##                          7
-    ##                          8
-    ##                          9
-
-Finally, `myTreeNetwork` is an
-[`iGRAPH`](https://igraph.org/redirect.html) network. This network again
-contains the connections between the daughter and mother cells, but then
-in a different format, more commonly used to plot network data (for
-instance social networks, or protein cascades). We’ll look into how we
-can use this [later in the tutorial](#5.1-Other-Network-Plots), but for
-now you can already have a quick look by plotting the network. For this, first
-install and load `igraph`:
-
-```r
-install.packages("igraph")
-library("igraph")
-```
-
-Now, you can plot the network:
-
-``` r
-plot(myTreeNetwork)
-```
-
-![](Plotting-Genealogy_files/figure-gfm/plot_network-1.png)<!-- -->
 
 ## 4\. Plot your data using plotTreeBasic & ggtree
 
@@ -293,9 +32,6 @@ scratch. If you are already skilled with
 [`ggplot2`](https://ggplot2.tidyverse.org) I’d recommend reading through
 the [`ggtree cookbook`](https://yulab-smu.github.io/treedata-book/) to
 see what options are available.*
-
-For now, we’re moving on to building trees\! I’ll show you four examples
-of how to build & pimp your plots:
 
 ### 4.1 Basic Tree
 
@@ -355,10 +91,10 @@ look:
 
 #add x-axis label using xlab()
 
-tree2 <- tree1 + 
-  theme(axis.text.x = element_text(), 
-        axis.ticks.x=element_line(), 
-        panel.grid.major.x = element_line(color="light grey", linetype="dotted")) + 
+tree2 <- tree1 +
+  theme(axis.text.x = element_text(),
+        axis.ticks.x=element_line(),
+        panel.grid.major.x = element_line(color="light grey", linetype="dotted")) +
   xlab("Time (frames)")
 
 #show plot
@@ -453,7 +189,7 @@ the ends of each branch using
 [`geom_tippoint()`](https://www.rdocumentation.org/packages/ggtree/versions/1.4.11/topics/geom_tippoint).
 
 ``` r
-treefluo3 <- treefluo2 + 
+treefluo3 <- treefluo2 +
   geom_tippoint(aes(color=fluormean_D))  #added tip points
 ```
 
@@ -491,17 +227,17 @@ big:
 #make the tree but now with other layout! angle=0 means that the whole circle will be filled with our plot.
 angletree <- plotTreeBasic(myTreePhylo, myTreeDF, layout="fan", open.angle=0)
 
-#basic tree, I change the theme so gridlines appear. 
-angletree1 <- angletree + 
-  theme_bw() + 
-  theme(axis.text.x=element_blank()) + 
+#basic tree, I change the theme so gridlines appear.
+angletree1 <- angletree +
+  theme_bw() +
+  theme(axis.text.x=element_blank()) +
   xlab("Time (frames)")
 
 #now I add both the colored points & the cell labels again.
-angletree2 <- angletree1 + 
+angletree2 <- angletree1 +
   geom_point(aes(x=x-branch.length, color=fluormean), size=8) +
-  geom_tippoint(aes(color=fluormean_D), size=5) + 
-  geom_label(aes(x=x-branch.length, label=label), color=NA, fill="white", alpha=0.5, size=1) + 
+  geom_tippoint(aes(color=fluormean_D), size=5) +
+  geom_label(aes(x=x-branch.length, label=label), color=NA, fill="white", alpha=0.5, size=1) +
   #I also make a seethrough background label so you can see the text over the colored dots
   geom_text(aes(x=x-branch.length, label=label), size=3) +
   scale_color_viridis_c(option="inferno")
@@ -568,18 +304,18 @@ Let’s highlight this “clade” by putting `showClade=TRUE` and
 `cellNumber=6` into `plotTreeBasic()`:
 
 ``` r
-yplot_clade <- plotTreeBasic(myTreePhylo, myTreeDF, 
-                              yscalechange=TRUE, ydata="fluormean_D", 
+yplot_clade <- plotTreeBasic(myTreePhylo, myTreeDF,
+                              yscalechange=TRUE, ydata="fluormean_D",
                               showClade=TRUE, cellNumber=6, lines=TRUE, colors=TRUE,
                               layout="slanted")
 
 
-yplot_clade + 
-  scale_linetype_manual(values=c("dotted", "solid")) + 
+yplot_clade +
+  scale_linetype_manual(values=c("dotted", "solid")) +
   scale_color_manual(values=c("grey", "black")) +
   geom_point(aes(fill=fluormean_D, color=group),shape=21,
              linetype="solid", size=3) +
-  scale_fill_viridis_c() 
+  scale_fill_viridis_c()
 ```
 
 ![](Plotting-Genealogy_files/figure-gfm/add_clade-1.png)<!-- -->
@@ -619,13 +355,13 @@ theme:
 ``` r
 library(ggraph)
 
-ggraph(myTreeNetwork, 'dendrogram') + 
+ggraph(myTreeNetwork, 'dendrogram') +
   geom_edge_diagonal() +
   geom_node_point() +
   xlab("") +
   ylab("") +
   theme_minimal() +
-  theme(axis.text = element_blank()) 
+  theme(axis.text = element_blank())
 ```
 
 ![](Plotting-Genealogy_files/figure-gfm/ggraph-1.png)<!-- -->
@@ -651,16 +387,16 @@ in which I want my cells to appear. Finally, I use the package
 [`plotly`](plot.ly) to animate the plot.
 
 ``` r
-yplot_clade <- plotTreeBasic(myTreePhylo, myTreeDF, 
-                              yscalechange=TRUE, ydata="fluormean_D", 
+yplot_clade <- plotTreeBasic(myTreePhylo, myTreeDF,
+                              yscalechange=TRUE, ydata="fluormean_D",
                               showClade=TRUE, cellNumber=6, lines=TRUE, colors=TRUE,
                               layout="slanted")
 
 yplot_clade$data$birthgroup <- as.character(cut(yplot_clade$data$death, 8, labels=1:8))
 yplot_clade$data$birthgroup[yplot_clade$data$group==0] <- "0"
 
-yplot_clade_animate <- yplot_clade + 
-  scale_linetype_manual(values=c("dotted", "solid")) + 
+yplot_clade_animate <- yplot_clade +
+  scale_linetype_manual(values=c("dotted", "solid")) +
   scale_color_manual(values=c("grey", "black")) +
   geom_point(data=yplot_clade$data[yplot_clade$data$group!=0,],aes(fill=fluormean_D, frame=birthgroup),shape=21,
              linetype="solid", size=3) +

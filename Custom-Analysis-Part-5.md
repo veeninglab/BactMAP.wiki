@@ -97,5 +97,5 @@ dataframe_bins$celldiv <- NULL
 ------
 
 
-| :arrow_left: [Custom Analysis Part 4: Average Localization](Custom-Analysis-Part-4) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 6: Cluster Analysis](Custom-Analysis-part-6) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Custom Analysis Part 4: Average Localization](Custom-Analysis-Part-4) | [Custom Analysis Part 6: Cluster Analysis](Custom-Analysis-part-6) :arrow_right:|
+|-|---|

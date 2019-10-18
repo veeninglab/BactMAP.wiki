@@ -50,5 +50,5 @@ Now I have a dataset which is a nice starting-point for analysis.
 ------
 
 
-| :arrow_left: [Custom Analysis Part 2: Data Import](Custom-Analysis-Part-2) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 4: Average Localization](Custom-Analysis-part-4) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Custom Analysis Part 2: Data Import](Custom-Analysis-Part-2) |  [Custom Analysis Part 4: Average Localization](Custom-Analysis-part-4) :arrow_right:|
+|-|---|

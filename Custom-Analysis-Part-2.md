@@ -45,5 +45,5 @@ Check the content of the mesh file using `summary(cells_custom)` and
 ------
 
 
-| :arrow_left: [Custom Analysis Part 1: Before Getting Started](Custom-Analysis-Part-1) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 3: Filtering the Data](Custom-Analysis-part-3) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Custom Analysis Part 1: Before Getting Started](Custom-Analysis-Part-1) | [Custom Analysis Part 3: Filtering the Data](Custom-Analysis-part-3) :arrow_right:|
+|-|---|

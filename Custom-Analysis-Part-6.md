@@ -61,5 +61,5 @@ cells_image_grouped <- merge(cells_image$rawdata_turned, cells_mean[,c("cell", "
 ------
 
 
-| :arrow_left: [Custom Analysis Part 5: Preparation for Clustering](Custom-Analysis-Part-5) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 7: Visualizing the Groups](Custom-Analysis-part-7) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Custom Analysis Part 5: Preparation for Clustering](Custom-Analysis-Part-5) | [Custom Analysis Part 7: Visualizing the Groups](Custom-Analysis-part-7) :arrow_right:|
+|-|---|

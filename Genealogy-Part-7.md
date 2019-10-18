@@ -102,5 +102,5 @@ on our GitHub page if you have specific requests or suggestions.
 ------
 
 
-| :arrow_left: [Genealogy Part 6: More Tree Manipulation](Genealogy-Part-6) |:black_small_square:  :black_medium_small_square: :black_small_square: | [Genealogy Part 8: Resources](Genealogy-part-8) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Genealogy Part 6: More Tree Manipulation](Genealogy-Part-6) | [Genealogy Part 8: Resources](Genealogy-part-8) :arrow_right:|
+|-|---|

@@ -77,5 +77,5 @@ Now, my final plot looks like this:
 ------
 
 
-| :arrow_left: [Genealogy Part 4: Basic Tree](Genealogy-Part-4) |:black_small_square:  :black_medium_small_square: :black_small_square: | [Genealogy Part 6: More Tree Manipulation](Genealogy-part-6) :arrow_right:|
-|-|---|--|
+| :arrow_left: [Genealogy Part 4: Basic Tree](Genealogy-Part-4) | [Genealogy Part 6: More Tree Manipulation](Genealogy-part-6) :arrow_right:|
+|-|---|

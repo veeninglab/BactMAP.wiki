@@ -31,11 +31,7 @@ BactMAP aims to put your data in such a format, that it is possible to do your o
 
 If you are running the same analysis multiple times, it can be helpful to automate the process. Download the example scripts below of typical workflows:
 
-<<<<<<< HEAD
 1. [Import from Oufti :arrow_right: Plot Overview with createPlotlist :arrow_right: Save all plots seperately](Example1.R)
-=======
-1. [Import from Oufti :arrow_right: Plot Overview with createPlotlist :arrow_right: Save all plots]()
->>>>>>> 07dc6a822985b29db35a93a65ff5f277f8507835
 2. [Open .Rda files from different conditions :arrow_right: Combine the files :arrow_right: Plot Distributions]()
 3. [Import timelapse from SuperSegger :arrow_right: Plot all Seperate Kymographs :arrow_right: Save Data]()
 

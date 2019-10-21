@@ -4,6 +4,7 @@
 ### Getting Started
 1. [Download & Install](Download-&-Install-BactMAP)
 2. [Tutorials](Tutorials)
+3. [General Workflow](General Workflow)
 ----------------------
 ### Data Import & Conversion
 1. [Import Data](Importing-data-using-BactMAP)

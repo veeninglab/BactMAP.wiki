@@ -35,4 +35,6 @@ If you are running the same analysis multiple times, it can be helpful to automa
 2. [Open .Rda files from different conditions :arrow_right: Combine the files :arrow_right: Plot Distributions]()
 3. [Import timelapse from SuperSegger :arrow_right: Plot all Seperate Kymographs :arrow_right: Save Data]()
 
+------------
+
 [Do you have a workflow in a typical order? We are working on a Shiny add-in so you can work through BactMAP without typing any commands. Let us know which functions you would like to see in such an app!](mailto:veeninglab@gmail.com?subject=BactMAP%Shiny%app%suggestions)

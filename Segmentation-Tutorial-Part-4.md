@@ -45,7 +45,7 @@ Now we have a dataset `allFrames`, with which we can continue working.
 > these have the extra identifier variable “condition”
 
 I encourage you to use **View()**, **summarytools::dfSummary()** and the
-other functions mentioned in [Part 3 of the Tutorial](#Segmentation-Tutorial-Part-3#the-mesh) to have a good
+other functions mentioned in [Part 3 of the Tutorial](#Segmentation-Tutorial-Part-3) to have a good
 look at the data.
 
 

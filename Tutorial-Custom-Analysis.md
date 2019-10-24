@@ -49,5 +49,5 @@ This tutorial is, even more than the [previous](Tutorial-Plotting-Temporal-Local
 -----
 
 
-| :arrow_left: [Tutorials: Overview](Tutorial) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 1: Before Getting Started](Custom-Analysis-part-1) :arrow_right:|
+| :arrow_left: [Tutorials: Overview](Tutorials) | :black_small_square:  :black_medium_small_square: :black_small_square: | [Custom Analysis Part 1: Before Getting Started](Custom-Analysis-part-1) :arrow_right:|
 |-|---|--|

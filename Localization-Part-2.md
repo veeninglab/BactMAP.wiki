@@ -12,8 +12,8 @@ Follow the full tutorial below or skip through to one or more of the sections be
 * [*Bacillus subtilis* using ObjectJ](#bacillus-subtilis-objectj)
 * [*Streptococcus pneumoniae* using Morphometrics](#streptococcus-pneumoniae-morphometrics)
 * [*Staphylococcus aureus* using SuperSegger](#staphylococcus-aureus-supersegger)
-2. [Import of spots detected using iSBatch](#Detected-spots)
-3. [Import of TIFF image stacks](#tiff-image-stack)
+2. [Import of spots detected using iSBatch](#import-of-Detected-spots)
+3. [Import of TIFF image stacks](#import-of-tiff-image-stack)
 
 ----------
 

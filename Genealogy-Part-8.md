@@ -11,23 +11,23 @@
 
 ##  References
 
-Wickham, Hadley. 2009. Ggplot2: Elegant Graphics for Data Analysis. 1st
-ed. Springer.
+[Wickham, Hadley. 2009. Ggplot2: Elegant Graphics for Data Analysis. 1st
+ed. Springer.](https://ggplot2-book.org)
 
-Yu, Guangchuang, David K. Smith, Huachen Zhu, Yi Guan, and Tommy
+[Yu, Guangchuang, David K. Smith, Huachen Zhu, Yi Guan, and Tommy
 Tsan-Yuk Lam. 2017. “Ggtree: An R Package for Visualization and
 Annotation of Phylogenetic Trees with Their Covariates and Other
-Associated Data.” Methods in Ecology and Evolution 8 (1):28–36.
-<https://doi.org/10.1111/2041-210X.12628>.
+Associated Data.” Methods in Ecology and Evolution 8 (1):28–36.]
+(https://doi.org/10.1111/2041-210X.12628)
 
-Cass, J. A., Stylianidou, S., Kuwada, N. J., Traxler, B. and Wiggins, P.
+[Cass, J. A., Stylianidou, S., Kuwada, N. J., Traxler, B. and Wiggins, P.
 A. (2017), Probing bacterial cell biology using image cytometry.
-Molecular Microbiology. <doi:10.1111/mmi.13591>
+Molecular Microbiology.](https://doi.org/10.1111/mmi.13591)
 
-Stylianidou, S., Brennan, C., Nissen, S. B., Kuwada, N. J., & Wiggins,
+[Stylianidou, S., Brennan, C., Nissen, S. B., Kuwada, N. J., & Wiggins,
 P. A. (2016). SuperSegger: robust image segmentation, analysis and
 lineage tracking of bacterial cells. Molecular Microbiology, 102(4),
-690-700
+690-700](https://www.ncbi.nlm.nih.gov/pubmed/27569113)
 
 
 

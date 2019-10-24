@@ -56,7 +56,7 @@ myMesh <- extr_Oufti("Fig5A-C/20stl.mat", mag="100x_DVMolgen")$mesh
 
 I tracked the fluorescent spots & filaments using the Peak Fitter &
 Particle Tracker of the [Single Molecule Biophysics ImageJ
-Plugin](https://github.com/SingleMolecule/iSBatch/releases/download/0.3.5-beta/single_molecule_biophysicis.jar)
+Plugin](https://sourceforge.net/projects/isbatch/files/0.3.5-beta/)
 from [`ISBatch`](http://singlemolecule.github.io/iSBatch/).
 
 To import the tracks, use the function [`extr_ISBatch()`](extr_ISBatch).

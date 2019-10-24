@@ -1,6 +1,6 @@
 ## Before getting Started
 
-1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Install-BactMAP).
+1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Download-&-Install-BactMAP).
 2. Get the tutorial files on your computer. Download the tutorial datasets [here](https://veeninglab.com/f/comparing-segmentation.zip). Unzip and
 save the files on your computer.
 

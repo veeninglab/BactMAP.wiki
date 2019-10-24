@@ -21,7 +21,7 @@ plane.
 ## Usage
 
 ``` r
-spotsInBox(spotfile, MESH, Xs = "x", Ys = "y", Xm = "X", Ym = "Y")
+spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y")
 ```
 
 ## Arguments

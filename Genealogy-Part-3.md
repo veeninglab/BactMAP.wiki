@@ -80,7 +80,7 @@ Finally, `myTreeNetwork` is an
 contains the connections between the daughter and mother cells, but then
 in a different format, more commonly used to plot network data (for
 instance social networks, or protein cascades). We’ll look into how we
-can use this [later in the tutorial](), but for
+can use this [later in the tutorial](Genealogy-Part-7), but for
 now you can already have a quick look by plotting the network. For this, first
 install and load `igraph`:
 

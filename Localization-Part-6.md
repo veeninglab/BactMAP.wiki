@@ -3,7 +3,7 @@
 ## Resources
 
 Now you’ve seen how you can create and adapt the plots from the
-*Bacillus* dataset, do the same for the Pneumococcus and *S. aureus*
+*Bacillus* dataset, do the same for the *S. pneumoniae* and *S. aureus*
 set or take one of your own datasets.
 
 To learn more about the functions used in this tutorial, check the

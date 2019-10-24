@@ -94,7 +94,7 @@ ggplot(onePerCell, aes(x=condition)) + geom_bar()
 ![](comparing-segmentations_files/figure-gfm/amounts-1.png)<!-- -->
 
 Apart from cell length and number, we can also look at other cell
-dimensions, as width or area. I will show these [in the end of the tutorial]().
+dimensions, as width or area. I will show these [in the end of the tutorial](Segmentation-Tutorial-Part-8).
 
 
 ------------

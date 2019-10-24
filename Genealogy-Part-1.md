@@ -1,8 +1,8 @@
 ## Before you get started
 
-1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Install-BactMAP).
+1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Download-&-Install-BactMAP).
 2. If you want to run this tutorial using example data, you can load the
-[“ssbB”-datasets](treedata) which are saved [here](https://veeninglab.com/f/example_datasets.zip).
+[“ssbB”-datasets](Example-datasets-in-bactmap) which are saved [here](https://veeninglab.com/f/example_datasets.zip).
 To get more information on the biological meaning of the dataset, check the
 [documentation](Example-Datasets-in-BactMAP).
 *[If you want to do this tutorial using your own data, check BactMAP’s

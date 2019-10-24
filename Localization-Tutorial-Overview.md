@@ -11,12 +11,12 @@ In this tutorial, we will recreate figure 3 from our [preprint](https://www.bior
 
 ## Contents
 
-1. [Before getting started](Localization-1)
-2. [Data Import](Localization-2)
-3. [Checking the Segmentation](Localization-3)
-4. [Using createPlotList()](Localization-4)
-5. [Editing Plots](Localization-5)
-6. [Resources](Localization-6)
+1. [Before getting started](Localization-Part-1)
+2. [Data Import](Localization-Part-2)
+3. [Checking the Segmentation](Localization-Part-3)
+4. [Using createPlotList()](Localization-Part-4)
+5. [Editing Plots](Localization-Part-5)
+6. [Resources](Localization-Part-6)
 
 ---------------
 

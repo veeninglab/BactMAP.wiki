@@ -41,7 +41,7 @@ used by our lab members below.
 
 > If you use the *S. aureus* dataset instead in this tutorial, check the
 > sources of each dataset in the
-> [documentation](Comparing-Segmentations-1) so you know which function
+> [documentation](Comparing-Segmentations-of-Staphylococcus-aureus) so you know which function
 > to use for which subset. If you are using your own datasets, make sure
 > to go through the [`extr_functions`](Importing-data-using-BactMAP) to
 > see how you can import your data.
@@ -88,7 +88,7 @@ clemOuf <- extr_Oufti("FigS2/Seg_Clement/PHASE_Clement.mat", mag="100x_FRAP")
 
 #### MicrobeJ
 
-Lance used [`MicrobeJ`](www.microbej.com) for segmentation and saved the
+Lance used [`MicrobeJ`](https://microbej.com) for segmentation and saved the
 contours of the cells as a *.csv*-file. Make sure you have an updated
 version of MicrobeJ (>5.13) if you want to do this yourself. We use
 [`extr_MicrobeJ()`](extr_MicrobeJ) to get Lance’s data into R.

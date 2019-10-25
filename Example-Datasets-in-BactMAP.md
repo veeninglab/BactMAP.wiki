@@ -1,6 +1,6 @@
 *For beginning users to be able to play around with the plotting
 functions of BactMAP, I saved three example datasets in in a folder
-you can download [here](https://veeninglab.com/f/example_datasets.zip). 
+you can download [here](https://veeninglab.com/f/example_datasets.zip).
 These sets are the [`ssbB-set`](#the-ssbb-set)(kindly donated
 by my colleague [Arnau](http://orcid.org/0000-0002-0829-511X)), the
 [`dnaX/ftsZ-set`](#the-dnaxftsz-set) and the [‘Van-FL
@@ -93,13 +93,13 @@ summary(ssbB_meanfluo)
     ##  Mean   :0   Mean   : 50.74  
     ##  3rd Qu.:0   3rd Qu.: 78.00  
     ##  Max.   :0   Max.   :127.00  
-    ## 
+    ##
 
 ## ssbB\_phylos
 
 ### Usage
 
-``` 
+```
 load("ssbB_phylos.rda")
 ```
 
@@ -157,22 +157,22 @@ Nature communications 8.1 (2017): 854.
 library(igraph)
 ```
 
-    ## 
+    ##
     ## Attaching package: 'igraph'
 
     ## The following objects are masked from 'package:stats':
-    ## 
+    ##
     ##     decompose, spectrum
 
     ## The following object is masked from 'package:base':
-    ## 
+    ##
     ##     union
 
 ``` r
 summary(ssbB_network)
 ```
 
-    ## IGRAPH 431b225 DN-- 198 197 -- 
+    ## IGRAPH 431b225 DN-- 198 197 --
     ## + attr: name (v/c), birth (e/n), death (e/n), edgelength (e/n),
     ## | fluorsum (e/n), fluormean (e/n), fluorsum_D (e/n), fluormean_D
     ## | (e/n), child1 (e/n), child2 (e/n)
@@ -235,8 +235,8 @@ columns:
 | `Y_rot`      | the y-coordinate of the cell outline point (in pixels) when the cell length axis is horizontal, with mid-cell at (0,0) |
 | `max_um`     | the maximum cell length in micron                                                                                      |
 | `maxwum`     | the maximum cell width in micron                                                                                       |
-| `Xrotum`     | the x-coordinate of the cell outline point (in micron) when the cell length axis is horizontal, with mid-cell at (0,0) |
-| `Yrotum`     | the y-coordinate of the cell outline point (in micron) when the cell lenth axis is horizontal, with mid-cell at (0,0)  |
+| `Xrot_micron`     | the x-coordinate of the cell outline point (in micron) when the cell length axis is horizontal, with mid-cell at (0,0) |
+| `Yrot_micron`     | the y-coordinate of the cell outline point (in micron) when the cell lenth axis is horizontal, with mid-cell at (0,0)  |
 
 ### Source
 
@@ -286,7 +286,7 @@ summary(DnaX_mesh)
     ##  Mean   : 0.002581   Mean   :1.8861   Mean   :0.8872  
     ##  3rd Qu.: 5.931830   3rd Qu.:2.1631   3rd Qu.:0.9344  
     ##  Max.   : 8.699684   Max.   :2.9664   Max.   :1.0057  
-    ##      Xrotum               Yrotum          
+    ##      Xrot_micron               Yrot_micron          
     ##  Min.   :-1.3035770   Min.   :-0.5615646  
     ##  1st Qu.:-0.4372048   1st Qu.:-0.3803680  
     ##  Median : 0.0006377   Median :-0.0021091  

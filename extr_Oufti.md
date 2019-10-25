@@ -22,17 +22,17 @@ A list containing:
 The complete cellList as it is displayed in oufti's output.
 
 **$mesh**
-A dataframe containing the following columns: X, Y, cell, frame, num, max.width, length, steplength, max.length, area, Xmid, Ymid, X_rot, Y_rot, angle, Xrotum, Yrotum, max_um, maxwum. See standard mesh output for more information.
+A dataframe containing the following columns: X, Y, cell, frame, num, max.width, length, steplength, max.length, area, Xmid, Ymid, X_rot, Y_rot, angle, Xrot_micron, Yrot_micron, max_um, maxwum. See standard mesh output for more information.
 
 **$pixel2um**
 the pixel to micron conversion factor used
 
 _When spot data is included:_
 
-**$spotframe**	
+**$spotframe**
 A dataframe containing the following columns: l, d, x, y, position, adj_Rsquared, CI_xy, frame, cell. See www.oufti.org for more information on the spot data output.
 
-**$spots_relative**	
+**$spots_relative**
 A dataframe containing from the mesh data: max.width, max.length, area, cell, frame. from the spot data: l, d, x, y. Added: spot, totalspot, Lmid, Dum, max_um, maxwum, pole1, pole2.
 
 _When input is CSV or TXT file containing object data:_
@@ -47,7 +47,7 @@ _When "phylo" is set to TRUE:_
 
 **$timelapsedata**
 a list of:
- 
+
 * **generation_dataframes:** a dataframe with cells with common ancestor,
 * **generation_lists**: phylo objects which can be used for tree plotting,
 * **spot_relative_list**: list of spot localization dataframes of cells with common ancestor, and

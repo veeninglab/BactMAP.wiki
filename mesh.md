@@ -44,9 +44,9 @@ variables are added:
 
 When indicated when using one of the *extr*-functions, the cell lengths, coordinates and widths are calculated in micron. The following 4 variables are added:
 
-  - **Xrotum** the X-coordinate of the turned cell in micron
+  - **Xrot_micron** the X-coordinate of the turned cell in micron
 
-  - **Yrotum** the Y-coordinate of the turned cell in micron
+  - **Yrot_micron** the Y-coordinate of the turned cell in micron
 
   - **max\_um** the cell length in micron
 

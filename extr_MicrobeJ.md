@@ -16,17 +16,13 @@ extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellL
 
 * **mag**: the pixel conversion factor to be used (see [addPixels2um](https://github.com/vrrenske/BactMAP/wiki/addPixels2um))
 
-* **sepspot	**
-default is ",". when the to-be-imported .csv/txt is seperated by another value, change here.
+* **sepspot**: default is ",". when the to-be-imported .csv/txt is seperated by another value, change here.
 
-* **sepmesh	**
-default is ",". when the to-be-imported .csv/txt is seperated by another value, change here.
+* **sepmesh**: default is ",". when the to-be-imported .csv/txt is seperated by another value, change here.
 
-* **sepobj	**
-default is ",". when the to-be-imported .csv/txt is seperated by another value, change here.
+* **sepobj**: default is ",". when the to-be-imported .csv/txt is seperated by another value, change here.
 
-* **cellList	**
-when cellList==TRUE, the dataframe 'cellList' (see **Values **below) will be in the output list.
+* **cellList**: when cellList==TRUE, the dataframe 'cellList' (see **Values **below) will be in the output list.
 
 ## Details
 Input either dataloc, spotloc or both to receive a list of dataframes containing the microbeJ data.

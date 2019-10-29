@@ -53,8 +53,6 @@ a list of:
 * **spot_relative_list**: list of spot localization dataframes of cells with common ancestor, and
 * **meshdata**: a list of cell outline data of cells with common ancestor
 
-## Author(s)
-Renske van Raaphorst
 
 ## References
 www.oufti.org

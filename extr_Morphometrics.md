@@ -60,7 +60,7 @@ BMC Biol. 2017;15(1):17. Published 2017 Feb 21.
 library(bactMAP)
 
 Example_MM <-  file.choose()
-Example_output <- extr_Morphometrics(Example_MM)
+Example_output <- extr_Morphometrics(Example_MM)$mesh
 
 #check output:
 summary(Example_output)

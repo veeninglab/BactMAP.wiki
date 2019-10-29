@@ -27,7 +27,7 @@ extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellL
 ## Details
 Input either dataloc, spotloc or both to receive a list of dataframes containing the microbeJ data.
 
-Use [`getPixels2um()` and `addPixels2um()`](Pixel2um) to check which conversion factors are loaded and to add new ones.
+Use [`getPixels2um()` and `addPixels2um()`](Pixels2um) to check which conversion factors are loaded and to add new ones.
 
 ## Value
 List of items containing:

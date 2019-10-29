@@ -50,13 +50,11 @@ extr_Meshes(dataloc, sep = ",", turn = TRUE, mag, cellList=FALSE)
 
   - **mesh** the mesh data compatible with BactMAP
 
-## Author(s)
-
-Renske van Raaphorst
 
 ## See Also
 
 [pixels2um](Pixels2um)
+[Mesh Dataframe Structure](Mesh)
 
 ## Examples
 
@@ -65,3 +63,5 @@ meshdata <- file.choose()
 
 mesh_BM <- extr_Meshes(meshdata, sep=",", mag="100x_FRAP", turn=FALSE)
 ```
+--------------------
+Back to [Overview of Import Functions](Importing-Data-Using-BactMAP)

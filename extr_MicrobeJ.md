@@ -5,7 +5,9 @@
 Upload the output of MicrobeJ into R. Upto now the code supports fluorescent localization data & cell outlines, both saved as seperate .CSV or .TXT files in the MicrobeJ GUI by first pressing <right click> -> expand all on one of the Results columns and then pressing <right click> -> export for both the cell contour dataset and the fluorescent localization dataset.
 
 ## Usage
-`extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellList=FALSE)`
+```r 
+extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellList=FALSE)
+```
 
 ## Arguments
 * **dataloc**: path of the exported microbeJ comma-seperated file (.csv or .txt) containing the outlines of the bacterial cells.

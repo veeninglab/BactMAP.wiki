@@ -7,7 +7,7 @@ The ‘CONTOURS’-output from Morphometrics is uploaded and converted to a
 
 ## Usage
 
-`extr_Morphometrics(morphpath, mag, turncells = TRUE)`
+`extr_Morphometrics(morphpath, mag, turncells = TRUE, cellList = FALSE)`
 
 ## Arguments
 
@@ -19,10 +19,12 @@ the path to the ‘CONTOURS’- output of Morphometrics (for instance
 coordinates and cell length/width will be converted to micron
 
 **turncells**  
-if set to TRUE (default), X and Y coordinates will be turned so that
+if set to `TRUE` (default), X and Y coordinates will be turned so that
 mid-cell is at \[0,0\], while the length axis of the cell’s bounding box
 is parallel to the x axis.
 
+**cellList**
+when `TRUE`, the Value **cellList** is returned along with the other output.
 ## Value
 
 **cellList**  

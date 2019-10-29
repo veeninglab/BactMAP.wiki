@@ -24,7 +24,7 @@ Any other parameters will be saved in the output dataframe cellList.
 ## Usage
 
 ``` r
-extr_Meshes(dataloc, sep = ",", turn = TRUE, mag)
+extr_Meshes(dataloc, sep = ",", turn = TRUE, mag, cellList=FALSE)
 ```
 
 ## Arguments
@@ -41,6 +41,8 @@ extr_Meshes(dataloc, sep = ",", turn = TRUE, mag)
 
   - **mag** The magnification convertion factor (see addPixels2um). When
     given, the output will be also given in microns.
+
+  - **cellList** When TRUE, the cellList (see **Value** below) will be part of the output.
 
 ## Value
 

@@ -25,9 +25,6 @@ extr.ISBatch(dataloc, seperator=",", cellList=FALSE)
     When trajectories are recorded, it also contains the
     squared-displacement, trajectory ID and trajectory length.
 
-## Author(s)
-
-Renske van Raaphorst
 
 ## References
 

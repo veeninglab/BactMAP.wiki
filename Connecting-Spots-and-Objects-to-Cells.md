@@ -13,11 +13,11 @@ is laying inside a cell or not.*
 
 ## Description
 
-Takes a dataframe containing [mesh](mesh) x/y coordinates and a dataframe
-containing [spots](spots) or [object](object) x/y coordinates and returns the relative
+Takes a dataframe containing [mesh](mesh) _x/y_ coordinates and a dataframe
+containing [spots](spots) or [objects](object) _x/y_ coordinates and returns the relative
 localization of the spots/objects inside the meshes, and the relative
 coordinates of the meshes from the mid-point of each mesh, where the
-longest axis of the cell is horizontal in the x/y
+longest axis of the cell is horizontal in the _x/y_
 plane.
 
 ## Usage

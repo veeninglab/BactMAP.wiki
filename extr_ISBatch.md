@@ -3,7 +3,7 @@
 ## Usage
 
 ``` r
-extr.ISBatch(dataloc)
+extr.ISBatch(dataloc, seperator=",", cellList=FALSE)
 ```
 
 ## Arguments
@@ -13,6 +13,8 @@ extr.ISBatch(dataloc)
 
   - **seperator** When .CSV is not comma-separated but by something
     else, indicate this here.
+
+  - **cellList** When `cellList=TRUE`, **cellList** (see below) will be part of the returned values.
 
 ## Value
 

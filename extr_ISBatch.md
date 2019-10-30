@@ -51,3 +51,7 @@ dataloc <- file.choose()
 ##Convert to dataframe
 spotframe <- extr.ISBatch(dataloc)
 ```
+
+--------------------
+
+Back to [Overview of Import Functions](Importing-Data-Using-BactMAP)

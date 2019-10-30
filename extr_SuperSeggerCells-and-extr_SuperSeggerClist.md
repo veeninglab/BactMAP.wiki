@@ -35,6 +35,7 @@ dataframe containing cell coordinates and dimensions - for more information see 
 **pixel2um**	
 the magnification conversion factor used
 
+-----------------
 
 # Extr_SuperSeggerClist
 
@@ -42,7 +43,9 @@ the magnification conversion factor used
 *extr_SuperSeggerClist* converts the Clist from SuperSegger into a list of dataframes, most importantly containing information on cell genealogy.
 
 ## Usage
-`extr_SuperSeggerClist(matfile, trim.Orphans=TRUE)`
+```r
+extr_SuperSeggerClist(matfile, trim.Orphans=TRUE, cellList=FALSE)
+```
 
 ## Arguments
 
@@ -51,6 +54,9 @@ the magnification conversion factor used
 
 **trim.Orphans**
 When set to TRUE (default), cells without ancestor or children will be discarded from the analysis.
+
+**cellList**
+When set to TRUE (default=FALSE), the **cellList** (see at 'Values' below) will be part of the output.
 
 ## Values
 

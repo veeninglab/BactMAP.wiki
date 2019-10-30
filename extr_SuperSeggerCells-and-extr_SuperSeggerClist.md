@@ -6,7 +6,9 @@ The SuperSegger output is generally the *Clist*, a 2- or 3-dimensional matrix co
 *extr_SuperSeggerCells* takes the mask created by SuperSegger of each cell (and if available, timepoint) and saves this as a *mesh* dataframe.
 
 ## Usage 
-`extr_SuperSeggerCells(loc, frames, mag)`
+```r
+extr_SuperSeggerCells(loc, frames, mag)
+```
 
 ## Arguments
 **loc**	
@@ -22,7 +24,10 @@ magnification conversion factor name (which is part of [Pixels2um](https://githu
 default is `FALSE`. set to `TRUE` if you are analyzing a timelapse movie
 
 **startframe**
-default is `0`. set to `1` if your `xy`-locations start with `1`. 
+default is `0`. set to `1` if your `xy`-locations start with `1`.
+
+**cellList**
+When set to TRUE (default=FALSE), the **cellList** (see at 'Values' below) will be part of the output. 
 
 ## Value
 

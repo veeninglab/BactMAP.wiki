@@ -1,9 +1,11 @@
 
 *When you want to connect your object outlines detected using MicrobeJ
 to cell outlines detected using Morphometrics, or turn your spot x/y
-coordinates into relative coordinates, you can use `spotsInBox` and
-`objectInBox`. These functions determine for each spot/object whether it
+coordinates into relative coordinates, you can use [`spotsInBox`](#spotsinbox) and
+[`objectInBox`](#objectinbox). These functions determine for each spot/object whether it
 is laying inside a cell or not.*
+
+-------------
 
 # SpotsInBox
 
@@ -83,6 +85,7 @@ mesh <- DnaX_mesh
 ##get relative spot and mesh locations
 outlist <- spotsInBox(spots, mesh, Xm="x", Ym="y")
 ```
+------------
 
 # ObjectInBox
 

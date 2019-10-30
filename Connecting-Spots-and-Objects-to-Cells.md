@@ -21,7 +21,7 @@ plane.
 ## Usage
 
 ``` r
-spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y")
+spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y", meshInOutput=FALSE)
 ```
 
 ## Arguments
@@ -34,6 +34,7 @@ spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y")
 | `Ys`       | column in dataframe spotfile containing the y-coordinates of the spots or object points. Default = `"y"`.                                                                             |
 | `Xm`       | column in dataframe MESH containing the x-coordinates of the mesh outline points. Default = `"X"`.                                                                                    |
 | `Ym`       | column in dataframe MESH containing the y-coordinates of the mesh outline points. Default = `"Y"`.                                                                                    |
+| `meshInOutput` | Default `FALSE`. In most cases, the `mesh` used in the input of this function is the same as the output. However, in some cases, new columns are added (like `Xrot` or `max.length`). When these are not there in your input mesh, it can be useful to set `meshInOutput` to `TRUE` to keep the modified mesh as well as the relative spot dataframe `spots_relative`.
 
 ## Value
 
@@ -49,7 +50,7 @@ frames:
 | `$cell`      | identifies the cell the spot/object point belongs to                      |
 | `$frame`     | frame number of original image stack                                      |
 | `$max.width` | maximum cell width                                                        |
-| `$length`    | length of the cell                                                        |
+| `$max.length`| length of the cell                                                        |
 | `$l`         | relative location of the spot/object point to the length axis of the cell |
 | `$d`         | relative location of the spot/object point to the width axis of the cell  |
 
@@ -62,7 +63,7 @@ frames:
 | `$cell`      | identifies the cell                                                                                                    |
 | `$frame`     | frame number of the original image stack                                                                               |
 | `$max.width` | maximum cell width                                                                                                     |
-| `$length`    | length of the cell                                                                                                     |
+| `$max.length`    | length of the cell                                                                                                     |
 | `$X_rot`     | x-coordinate of the mesh point when the cell is turned with the length axis horizontally, midpoint at coordinate (0,0) |
 | `$Y_rot`     | y-coordinate of the mesh point when the cell is turned with the length axis horizontally, midpoint at coordinate (0,0) |
 

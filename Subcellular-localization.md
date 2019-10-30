@@ -38,7 +38,10 @@ createPlotList <- function(spotdata,
                             AllPlot=T,
                             Xm="X",
                             Ym="Y",
-                            viridis=FALSE)
+                            viridis=FALSE,
+                            showPlot=TRUE,
+                            getData=FALSE,
+                            getSummary=TRUE)
 ```
 
 ### Arguments
@@ -53,6 +56,9 @@ createPlotList <- function(spotdata,
 | `AllPlot`      | When `TRUE`, the output x/y plots will have sideplots with histograms of the spot localization. When `FALSE`, only the x/y plots will be plotted.                                                                                                                                                       |
 | `Xm` and `Ym`  | By default, the column names of the x/y coordinates in the MESH data frames are `"X"` and `"Y"`. When this is not the case, one can tell the function by using `Xm` and `Ym`. Enter a character string with the name of the x-coordinate column for Xm, and the name of the y-coordinate column for Ym. |
 | `viridis`      | when `viridis==TRUE`, the colorpalette needs to be one of the [viridis color palettes](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html) (“A”, “B”, “C”, “D”, “E”, “magma”, “cividis”, “viridis”, “plasma” or “inferno”).                                                |
+|`showPlot`| when `showPlot==TRUE`, a menu will be shown after the function is finished, which enables the user to view the plot output of the function.|
+|`getData`| when `getData==TRUE`, the output list will include the input dataframes `spotdata `and (if given) `meshdata`, which include the quantile classification and the relative localization of the spots (see below). |
+|`getSummary`|when `getSummary==TRUE`, the output list will include the data_summary (see below).|
 
 ### Value
 

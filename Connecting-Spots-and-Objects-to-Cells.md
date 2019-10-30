@@ -107,8 +107,8 @@ objectInBox(objectdata, meshdata, mag = "No_PixelCorrection")
 | Argument     | Description                                                                                                                                |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | `objectdata` | Object dataframe with at least the variables: `"ob_x"` & `"ob_y"`(object outline coordinates), `"frame"` and `"obID"` (object identifier). |
-| `meshdata`   | [Mesh](mesh) dataframe.                                                                                                                    |
-| `mag`        | Magnification converter (see pixels2um).                                                                                                   |
+| `meshdata`   | [mesh](mesh) dataframe.                                                                                                                    |
+| `mag`        | Magnification converter (see [pixels2um](pixels2um)).                                                                                                   |
 
 ## Value
 

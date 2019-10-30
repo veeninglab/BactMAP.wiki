@@ -49,9 +49,6 @@ A list containing the following dataframes:
     y & frame) and if given, the extra columns (trajectory,
     trajectory\_length & displacement\_sq)
 
-## Author(s)
-
-Renske van Raaphorst
 
 ## Examples
 

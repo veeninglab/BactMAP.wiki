@@ -32,9 +32,6 @@ library(bactMAP)
 
 ---------------------------------------
 
-|Previous: [Home](Home)|  |Next: [Tutorials](Tutorials)|
-|----|----|---|
-
 
 
 

@@ -20,13 +20,13 @@ checkVersionCompatible(oldDataFrame, returnDataFrame=TRUE)
 
 The function standardly fixes possible compatibility problems (between version 0.1.0.0 and 0.1.0.1) and returns the fixed dataframe (or the same dataframe if no problems are found). If you just want to check for issues, set returnDataFrame to `FALSE`. Note that, in theory, old dataframes shouldn't cause compatibility problems. If you encounter them, you can solve them with this function, but contact us as well so we can fix it.
 
-##Value
+## Value
 
 If `returnDataFrame` is set to `TRUE`, a dataframe with the correct variable names is returned.
 
 
 
-Examples
+## Examples
 
 ```r
 #using TurnedCell4 dataframe from the example dataset (https://veeninglab.com/f/example_datasets.zip)

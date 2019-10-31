@@ -20,8 +20,11 @@ This Wiki contains a manual, function documentation and examples on how to use B
 2. **Installation of `ggtree`:** Now, ggtree is automatically installed upon installation of BactMAP.
 
 3. **Leaner functions:** Import functions & plotting functions are now set to return only the most commonly used datasets, unless asked for more, to keep more working memory free. In practice, this means that: 
-           *  import functions only give back the dataframe cellList when asked for by setting cellList=TRUE in the function. 
-           * Other functions where returning of redundant data is turned off are: `combineDataframes`, `createPlotList` and `spotsInBox`. 
-           * Check each individual function documentation for more information.
+
+*  import functions only give back the dataframe cellList when asked for by setting cellList=TRUE in the function. 
+
+* Other functions where returning of redundant data is turned off are: `combineDataframes`, `createPlotList` and `spotsInBox`. 
+
+* Check each individual function documentation for more information.
 
 4. **Updated tutorials & example code**: Browse through the Side Bar for updated tutorials, installation instructions & example workflows.

@@ -10,17 +10,20 @@ the tiff image and customize the plot output.
 ### The output of `extr_`-functions after importing segmentation data
 
 Each output of our five segmentation imports is a
-[list](http://www.r-tutor.com/r-introduction/list) including (at least)
+[list](http://www.r-tutor.com/r-introduction/list) including 
 the following items:
 
-1.  [`cellList`](cellList): a dataframe which is the most direct
-    translation of the original input file/files. This is different per
-    segmentation program.
-2.  [`mesh`](mesh): a dataframe with x/y coordinates of each cell & cell
+
+1.  [`mesh`](mesh): a dataframe with x/y coordinates of each cell & cell
     dimensions *(optional: rotated cell coordinates & dimensions in
     micron)*
-3.  [pixel2um](pixels2um) : conversion factor pixel to micron used, for
+2.  [pixel2um](pixels2um) : conversion factor pixel to micron used, for
     reference
+
+3.  (optional) [`cellList`](cellList): a dataframe which is the most direct
+    translation of the original input file/files. This is different per
+    segmentation program. This output is only included in your list if you put `cellList=TRUE` 
+    in your function argument.
 
 > When extracting spot, object, genealogy or other data using an
 > `extr`-function, you get other output\! Check out the sections on Data Structure

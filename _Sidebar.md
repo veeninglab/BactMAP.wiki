@@ -22,6 +22,7 @@
 1. [Color Palettes](Color-Palettes)
 2. [Pixel-Micron Conversion](Pixels2um)
 3. [Working with Large Data Sets](Working-with-large-data-sets)
+4. [Version Compatibility](Check-Datasets-for-Version-Compatibility)
 ------------------
 ### Data Structure
 1. [Mesh](mesh)

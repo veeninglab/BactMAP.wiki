@@ -20,7 +20,11 @@ Then, install BactMAP:
 remotes::install_github('veeninglab/bactMAP')
 ```
 
-BactMAP uses other R packages to plot and arrange data. While **ggplot2**, **plyr**, **utils**, **methods**, **stats** and **ggtree** will automatically be installed upon installation of BactMAP, other packages will be prompted for installation when you need them. 
+`remotes` will install BactMAP from github, but it will also check your installed packages for updates. Choose whether you want to update your packages when it asks for it. 
+
+> Sometimes, in the long list of updates, something goes wrong with the R libraries, causing the installation of BactMAP to fail. If this happens, close your R session and open a new one. Then, run the command above again. If you keep running into trouble, you might have a corrupted R library. Check [here](https://stackoverflow.com/questions/26570912/error-in-installation-a-r-package) how to solve this, and/or [contact us](mailto::veeninglab@gmail.com) for help.
+
+BactMAP uses other R packages to plot and arrange data. While **ggplot2**, **plyr**, **utils**, **methods**, **stats**, **rlang** and **ggtree** will automatically be installed upon installation of BactMAP, other packages will be prompted for installation when you need them. 
 
 ## Load BactMAP
 

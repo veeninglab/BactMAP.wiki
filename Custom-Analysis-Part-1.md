@@ -1,6 +1,6 @@
 ## Before you get started
 
-1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Install-BactMAP).
+1. Start R & load BactMAP. Find installation & loading instructions for BactMAP [here](Download-&-Install-BactMAP).
 2. Get the datasets needed for the tutorial [through this link](https://veeninglab.com/f/time-lapse-analysis.zip). This is **the same** data collection as used in the previous tutorial, [Plotting Temporal Localization](Tutorial-Plotting-Temporal-Localization). If you haven't already, download the zip file and extract & save it on your computer.
 *[If you want to do this tutorial using your own data, check BactMAP’s
 import functions here.](Importing-data-using-BactMAP)*

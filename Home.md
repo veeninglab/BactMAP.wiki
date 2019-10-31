@@ -17,11 +17,11 @@ This Wiki contains a manual, function documentation and examples on how to use B
 
 1. **Variable name update:**` Xrotum` & `Yrotum` are now named` Xrot_micron` & `Yrot_micron`. Functions using these variables have been updated and should recognize both the old and the new variable names. In case something doesn't work with old datasets, please contact us via [email](mailto::veeninglab@gmail.com) or post an issue on this page. We also added a new function `checkVersionCompatible` to check your data and solve possible compatibility problems.
 
-2. **Installation of `ggtree`:** Now, ggtree is automatically installed upon installation of BactMAP.
+2. **Installation of `ggtree`:** Now, `ggtree` is automatically installed upon installation of BactMAP. If you still encounter installation problems, check possible solutions [here](https://github.com/veeninglab/BactMAP/issues/5) and [here (Mac)](https://github.com/veeninglab/BactMAP/issues/6).
 
 3. **Leaner functions:** Import functions & plotting functions are now set to return only the most commonly used datasets, unless asked for more, to keep more working memory free. In practice, this means that: 
 
-*  import functions only give back the dataframe cellList when asked for by setting cellList=TRUE in the function. 
+*  import functions only give back the dataframe `cellList` when asked for by setting `cellList=TRUE` in the function. 
 
 * Other functions where returning of redundant data is turned off are: `combineDataframes`, `createPlotList` and `spotsInBox`. 
 

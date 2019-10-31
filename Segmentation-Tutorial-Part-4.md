@@ -36,13 +36,15 @@ allFrames <- combineDataframes(listofdataframes = list(clemOuf$mesh,
 
 Now we have a dataset `allFrames`, with which we can continue working.
 
-> The output contains: \* finalframe: this is the combined dataframe. it
+> The output contains: \* `finalframe`: this is the combined dataframe. it
 > contains all *common variables* of the input dataframes, plus an
 > additional column identifying the “condition” we put in. \*
-> originaldata: because some variables are not common between all
+> 
+> If you set the command `output="originaldata"` in your function, get another dataset
+> back called `originaldata`. Because some variables are not common between all
 > dataframes *and* because in some cases it is easier to work with,
-> *originaldata* is a list containing the original dataframes, but also
-> these have the extra identifier variable “condition”
+> `originaldata` is a list containing the original dataframes, including
+> the extra identifier variable “condition” and/or "channel".
 
 I encourage you to use **View()**, **summarytools::dfSummary()** and the
 other functions mentioned in [Part 3 of the Tutorial](#Segmentation-Tutorial-Part-3) to have a good

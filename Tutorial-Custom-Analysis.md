@@ -5,7 +5,7 @@
 
 This tutorial is a follow-up of the tutorial on [Temporal Localization](Tutorial-Plotting-Temporal-Localization).
 
-In the 20s-interval movies of DnaX and FtsZ we analyzed for our (preprint)[https://www.biorxiv.org/content/10.1101/728782v1] and in the [tutorial on temporal localization](Tutorial-Plotting-Temporal-Localization), we observed that DnaX (the clamp loader of the DNA replication machinery) and FtsZ colocalize during much of the cell cyle, but FtsZ is appearing at the new septa at the quarter-positions of the cell earlier than DnaX. After
+In the 20s-interval movies of DnaX and FtsZ we analyzed for our [preprint](https://www.biorxiv.org/content/10.1101/728782v1) and in the [tutorial on temporal localization](Tutorial-Plotting-Temporal-Localization), we observed that DnaX (the clamp loader of the DNA replication machinery) and FtsZ colocalize during much of the cell cyle, but FtsZ is appearing at the new septa at the quarter-positions of the cell earlier than DnaX. After
 the start of Z-ring formation, DnaX dissociates from mid-cell and
 replication is initiated at the new septa.
 

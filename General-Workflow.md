@@ -1,7 +1,7 @@
 
 In general, a typical BactMAP workflow follows three steps:
 
-**Data Import** :arrow_right: **Combining Data** :arrow_right: **Plotting**
+**Data Import** - **Combining Data** - **Plotting**
 
 Optionally, this will be followed by a last step, **custom analysis**.
 

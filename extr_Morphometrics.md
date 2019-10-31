@@ -7,7 +7,7 @@ The ‘CONTOURS’-output from Morphometrics is uploaded and converted to a
 
 ## Usage
 
-`extr_Morphometrics(morphpath, mag, turncells = TRUE)`
+`extr_Morphometrics(morphpath, mag, turncells = TRUE, cellList = FALSE)`
 
 ## Arguments
 
@@ -19,10 +19,12 @@ the path to the ‘CONTOURS’- output of Morphometrics (for instance
 coordinates and cell length/width will be converted to micron
 
 **turncells**  
-if set to TRUE (default), X and Y coordinates will be turned so that
+if set to `TRUE` (default), X and Y coordinates will be turned so that
 mid-cell is at \[0,0\], while the length axis of the cell’s bounding box
 is parallel to the x axis.
 
+**cellList**
+when `TRUE`, the Value **cellList** is returned along with the other output.
 ## Value
 
 **cellList**  
@@ -58,7 +60,7 @@ BMC Biol. 2017;15(1):17. Published 2017 Feb 21.
 library(bactMAP)
 
 Example_MM <-  file.choose()
-Example_output <- extr_Morphometrics(Example_MM)
+Example_output <- extr_Morphometrics(Example_MM)$mesh
 
 #check output:
 summary(Example_output)
@@ -66,3 +68,6 @@ summary(Example_output)
 #plot cells
 plotRaw(Example_output, frameN=1)
 ```
+--------------
+
+Back to the [Overview of Import Functions](Importing-Data-Using-BactMAP)

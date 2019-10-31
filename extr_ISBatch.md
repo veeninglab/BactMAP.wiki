@@ -3,7 +3,7 @@
 ## Usage
 
 ``` r
-extr.ISBatch(dataloc)
+extr.ISBatch(dataloc, seperator=",", cellList=FALSE)
 ```
 
 ## Arguments
@@ -14,6 +14,8 @@ extr.ISBatch(dataloc)
   - **seperator** When .CSV is not comma-separated but by something
     else, indicate this here.
 
+  - **cellList** When `cellList=TRUE`, **cellList** (see below) will be part of the returned values.
+
 ## Value
 
   - **cellList** copy of original data as dataframe
@@ -23,9 +25,6 @@ extr.ISBatch(dataloc)
     When trajectories are recorded, it also contains the
     squared-displacement, trajectory ID and trajectory length.
 
-## Author(s)
-
-Renske van Raaphorst
 
 ## References
 
@@ -49,3 +48,7 @@ dataloc <- file.choose()
 ##Convert to dataframe
 spotframe <- extr.ISBatch(dataloc)
 ```
+
+--------------------
+
+Back to [Overview of Import Functions](Importing-Data-Using-BactMAP)

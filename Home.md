@@ -1,6 +1,6 @@
-Welcome to the *BactMAP* wiki.
+## Welcome to the *BactMAP* wiki.
 
-This is version 0.1.0.0 of BactMAP. For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
+This is version 0.1.0.1 of BactMAP - check out what's new [below](#whats-new). For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
 
 This package is made to make it easier for microbiologists to combine and analyse segmentation & fluorescence data derived from custom softwares like Oufti, Morphometrics, MicrobeJ or Supersegger. There are standard functions for importing several popular programs, but also options for importing CSVs with a specific structure. If your favorite segmentation or spot detection program is missing, let me know by opening an issue/request on [this page](https://github.com/veeninglab/bactmap/issues).
 
@@ -9,3 +9,22 @@ BactMAP uses ggplot to make visual summaries of the segmentation & fluorescence 
 This Wiki contains a manual, function documentation and examples on how to use BactMAP. Navigate through the side bar to get started. 
 
 ![](https://raw.githubusercontent.com/veeninglab/BactMAP/master/vignettes/overview4.jpg)
+
+## What's new?
+
+### Version 0.1.0.1
+
+
+1. **Variable name update:**` Xrotum` & `Yrotum` are now named` Xrot_micron` & `Yrot_micron`. Functions using these variables have been updated and should recognize both the old and the new variable names. In case something doesn't work with old datasets, please contact us via [email](mailto::veeninglab@gmail.com) or post an issue on this page. We also added a new function `checkVersionCompatible` to check your data and solve possible compatibility problems.
+
+2. **Installation of `ggtree`:** Now, `ggtree` is automatically installed upon installation of BactMAP. If you still encounter installation problems, check possible solutions [here](https://github.com/veeninglab/BactMAP/issues/5) and [here (Mac)](https://github.com/veeninglab/BactMAP/issues/6).
+
+3. **Leaner functions:** Import functions & plotting functions are now set to return only the most commonly used datasets, unless asked for more, to keep more working memory free. In practice, this means that: 
+
+*  import functions only give back the dataframe `cellList` when asked for by setting `cellList=TRUE` in the function. 
+
+* Other functions where returning of redundant data is turned off are: `combineDataframes`, `createPlotList` and `spotsInBox`. 
+
+* Check each individual function documentation for more information.
+
+4. **Updated tutorials & example code**: Browse through the Side Bar for updated tutorials, installation instructions & example workflows.

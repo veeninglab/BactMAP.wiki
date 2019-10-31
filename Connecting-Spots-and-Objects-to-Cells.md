@@ -1,9 +1,11 @@
 
 *When you want to connect your object outlines detected using MicrobeJ
 to cell outlines detected using Morphometrics, or turn your spot x/y
-coordinates into relative coordinates, you can use `spotsInBox` and
-`objectInBox`. These functions determine for each spot/object whether it
+coordinates into relative coordinates, you can use [`spotsInBox`](#spotsinbox) and
+[`objectInBox`](#objectinbox). These functions determine for each spot/object whether it
 is laying inside a cell or not.*
+
+-------------
 
 # SpotsInBox
 
@@ -11,17 +13,17 @@ is laying inside a cell or not.*
 
 ## Description
 
-Takes a dataframe containing Mesh x/y coordinates and a dataframe
-containing Spots/Object x/y coordinates and returns the relative
-localization of the Spots/Objects inside the meshes, and the relative
+Takes a dataframe containing [mesh](mesh) _x/y_ coordinates and a dataframe
+containing [spots](spots) or [objects](object) _x/y_ coordinates and returns the relative
+localization of the spots/objects inside the meshes, and the relative
 coordinates of the meshes from the mid-point of each mesh, where the
-longest axis of the cell is horizontal in the x/y
+longest axis of the cell is horizontal in the _x/y_
 plane.
 
 ## Usage
 
 ``` r
-spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y")
+spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y", meshInOutput=FALSE)
 ```
 
 ## Arguments
@@ -34,6 +36,7 @@ spotsInBox(spotdata, meshdata, Xs = "x", Ys = "y", Xm = "X", Ym = "Y")
 | `Ys`       | column in dataframe spotfile containing the y-coordinates of the spots or object points. Default = `"y"`.                                                                             |
 | `Xm`       | column in dataframe MESH containing the x-coordinates of the mesh outline points. Default = `"X"`.                                                                                    |
 | `Ym`       | column in dataframe MESH containing the y-coordinates of the mesh outline points. Default = `"Y"`.                                                                                    |
+| `meshInOutput` | Default `FALSE`. In most cases, the `mesh` used in the input of this function is the same as the output. However, in some cases, new columns are added (like `Xrot` or `max.length`). When these are not there in your input mesh, it can be useful to set `meshInOutput` to `TRUE` to keep the modified mesh as well as the relative spot dataframe `spots_relative`.
 
 ## Value
 
@@ -49,7 +52,7 @@ frames:
 | `$cell`      | identifies the cell the spot/object point belongs to                      |
 | `$frame`     | frame number of original image stack                                      |
 | `$max.width` | maximum cell width                                                        |
-| `$length`    | length of the cell                                                        |
+| `$max.length`| length of the cell                                                        |
 | `$l`         | relative location of the spot/object point to the length axis of the cell |
 | `$d`         | relative location of the spot/object point to the width axis of the cell  |
 
@@ -62,7 +65,7 @@ frames:
 | `$cell`      | identifies the cell                                                                                                    |
 | `$frame`     | frame number of the original image stack                                                                               |
 | `$max.width` | maximum cell width                                                                                                     |
-| `$length`    | length of the cell                                                                                                     |
+| `$max.length`    | length of the cell                                                                                                     |
 | `$X_rot`     | x-coordinate of the mesh point when the cell is turned with the length axis horizontally, midpoint at coordinate (0,0) |
 | `$Y_rot`     | y-coordinate of the mesh point when the cell is turned with the length axis horizontally, midpoint at coordinate (0,0) |
 
@@ -82,6 +85,7 @@ mesh <- DnaX_mesh
 ##get relative spot and mesh locations
 outlist <- spotsInBox(spots, mesh, Xm="x", Ym="y")
 ```
+------------
 
 # ObjectInBox
 
@@ -106,8 +110,8 @@ objectInBox(objectdata, meshdata, mag = "No_PixelCorrection")
 | Argument     | Description                                                                                                                                |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | `objectdata` | Object dataframe with at least the variables: `"ob_x"` & `"ob_y"`(object outline coordinates), `"frame"` and `"obID"` (object identifier). |
-| `meshdata`   | [Mesh](mesh) dataframe.                                                                                                                    |
-| `mag`        | Magnification converter (see pixels2um).                                                                                                   |
+| `meshdata`   | [mesh](mesh) dataframe.                                                                                                                    |
+| `mag`        | Magnification converter (see [pixels2um](pixels2um)).                                                                                                   |
 
 ## Value
 

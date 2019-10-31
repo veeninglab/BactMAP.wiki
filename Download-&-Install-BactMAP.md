@@ -20,7 +20,11 @@ Then, install BactMAP:
 remotes::install_github('veeninglab/bactMAP')
 ```
 
-BactMAP uses other R packages to plot and arrange data. While **ggplot2**, **plyr**, **utils**, **methods**, **stats** and **ggtree** will automatically be installed upon installation of BactMAP, other packages will be prompted for installation when you need them. 
+`remotes` will install BactMAP from github, but it will also check your installed packages for updates. Choose whether you want to update your packages when it asks for it. 
+
+> If you run into errors when installing packages, you might have conflicting files in your R package library. Check [this post](https://github.com/veeninglab/bactmap/issues/5) for possible solutions and/or to leave comments/suggestions. When you are using a Mac and you get an error mentioning `xcrun`, check [this post](https://github.com/veeninglab/bactmap/issues/6) for instructions on solving this problem.
+
+BactMAP uses other R packages to plot and arrange data. While **ggplot2**, **plyr**, **utils**, **methods**, **stats**, **rlang** and **ggtree** will automatically be installed upon installation of BactMAP, other packages will be prompted for installation when you need them. 
 
 ## Load BactMAP
 
@@ -31,9 +35,6 @@ library(bactMAP)
 ```
 
 ---------------------------------------
-
-|Previous: [Home](Home)| | | | | | | | | | | | | | | | | | | |Next: [Tutorials](Tutorials)|
-|-------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
 
 
 

@@ -2,7 +2,7 @@ _Function to upload Oufti meshes and spot localizations directly from .Mat, .TXT
 
 ## Usage
 ```r
-extr_Oufti(matfile, mag="No_PixelCorrection", phylo=FALSE)
+extr_Oufti(matfile, mag="No_PixelCorrection", phylo=FALSE, cellList=FALSE)
 ```
 ## Arguments
 
@@ -15,11 +15,14 @@ The pixel-micron conversion factor. See bactMAP::getPixels2um() for more informa
 **phylo**
 When TRUE, a list of child-parent nodes & phylo objects containing cell genealogy will be made. Default is set to FALSE
 
+**cellList**
+When TRUE, the cellList (see below) will be part of the output list.
+
 ## Value
 A list containing:
 
 **$cellList**
-The complete cellList as it is displayed in oufti's output.
+(Optional) The complete cellList as it is displayed in oufti's output.
 
 **$mesh**
 A dataframe containing the following columns: X, Y, cell, frame, num, max.width, length, steplength, max.length, area, Xmid, Ymid, X_rot, Y_rot, angle, Xrot_micron, Yrot_micron, max_um, maxwum. See standard mesh output for more information.
@@ -53,8 +56,6 @@ a list of:
 * **spot_relative_list**: list of spot localization dataframes of cells with common ancestor, and
 * **meshdata**: a list of cell outline data of cells with common ancestor
 
-## Author(s)
-Renske van Raaphorst
 
 ## References
 www.oufti.org

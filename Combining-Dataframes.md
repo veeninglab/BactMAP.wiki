@@ -8,13 +8,13 @@ The function adds a column “condition” and/or “channel” to each
 dataframe in the given *listofdataframes*, after which it concatenates
 all dataframes. If not all columns in the dataframes match, it discards
 the columns which don’t match. The function returns the concatenated
-dataframe “finalframe” and the original list of dataframes with the
+dataframe “finalframe” and/or the original list of dataframes with the
 “condition” and/or “channel” column added to each dataframe.
 
 ## Usage
 
 ``` r
-combineDataframes(listofdataframes, listofconditions, listofchannels)
+combineDataframes(listofdataframes, listofconditions, listofchannels, output="finalframe")
 ```
 
 ## Arguments
@@ -28,6 +28,9 @@ combineDataframes(listofdataframes, listofconditions, listofchannels)
 
   - **listofchannels** list of channels corresponding to each dataframe.
     Needs to have the same order and length as listofdataframes.
+
+  - **output** either `"all"`, `"originaldata"` or (default) `"finalframe"`;
+indicating what is returned in the output list (see **Value** below).
 
 ## Value
 

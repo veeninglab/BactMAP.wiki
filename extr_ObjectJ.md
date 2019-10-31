@@ -16,7 +16,8 @@ extr_ObjectJ( dataloc,
               mag = "No_PixelCorrection",
               boundingBoxX = c("X1", "X2", "X3", "X4", "X5", "X6", "X7", "X8", "X9", "X10", "X11"),
               boundingBoxY = c("Y1", "Y2", "Y3", "Y4", "Y5", "Y6", "Y7", "Y8", "Y9", "Y10", "Y11"),
-              turn_meshes = TRUE)
+              turn_meshes = TRUE,
+              cellList = FALSE)
 ```
 
 ## Arguments
@@ -37,6 +38,8 @@ extr_ObjectJ( dataloc,
   - **turn\_meshes** Default TRUE. When TRUE, the bounding boxes are all
     turned so the mid-point is at \[0,0\] while the length axis of the
     cell is parallel to the X-axis.
+
+  - **cellList** Default FALSE. When TRUE, one of the outputs in the output list is the cellList (see **Values** below).
 
 ## Details
 
@@ -96,3 +99,7 @@ Frontiers in microbiology 6 (2015): 586.
   #plot chain length distribution
   ggplot(ObjectJ_output$chainframe, aes(x=ChainAxis)) + geom_histogram()
 ```
+
+---------------------------------
+
+Back to [Overview of Data Import Functions](Importing-Data-Using-BactMAP)

@@ -26,7 +26,7 @@ Other columns will be saved in the output “cellList” (see below).
 ## Usage
 
 ``` r
-extr_Spots(dataloc, seperator = ",")
+extr_Spots(dataloc, seperator = ",", cellList=FALSE)
 ```
 
 ## Arguments
@@ -36,6 +36,8 @@ extr_Spots(dataloc, seperator = ",")
 
   - **seperator** Indicates the column seperator of the .txt or .csv.
     Default = “,”
+
+  - **cellList** When `cellList=TRUE`, the output will contain the dataframe **cellList** (see below).
 
 ## Value
 
@@ -47,9 +49,6 @@ A list containing the following dataframes:
     y & frame) and if given, the extra columns (trajectory,
     trajectory\_length & displacement\_sq)
 
-## Author(s)
-
-Renske van Raaphorst
 
 ## Examples
 
@@ -58,3 +57,7 @@ spotpath <- file.choose()
 
 spot_output <- extr_Spots(spotpath, seperator="/t")$spotframe
 ```
+
+---------
+
+Back to [Overview of Import Functions](Importing-Data-Using-BactMAP)

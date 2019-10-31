@@ -34,7 +34,7 @@ microbiology, 102(4), 690-700.](https://www.ncbi.nlm.nih.gov/pubmed/27569113)
 M. (2015). iSBatch: a batch-processing platform for data analysis and
 exploration of live-cell single-molecule microscopy images and other
 hierarchical datasets. Molecular
-BioSystems, 11(10), 2699-2708.]https://www.ncbi.nlm.nih.gov/pubmed/26198886)
+BioSystems, 11(10), 2699-2708.](https://www.ncbi.nlm.nih.gov/pubmed/26198886)
 
 ------
 

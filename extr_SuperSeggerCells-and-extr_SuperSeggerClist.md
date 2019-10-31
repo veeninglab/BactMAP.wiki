@@ -6,7 +6,9 @@ The SuperSegger output is generally the *Clist*, a 2- or 3-dimensional matrix co
 *extr_SuperSeggerCells* takes the mask created by SuperSegger of each cell (and if available, timepoint) and saves this as a *mesh* dataframe.
 
 ## Usage 
-`extr_SuperSeggerCells(loc, frames, mag)`
+```r
+extr_SuperSeggerCells(loc, frames, mag)
+```
 
 ## Arguments
 **loc**	
@@ -22,7 +24,10 @@ magnification conversion factor name (which is part of [Pixels2um](https://githu
 default is `FALSE`. set to `TRUE` if you are analyzing a timelapse movie
 
 **startframe**
-default is `0`. set to `1` if your `xy`-locations start with `1`. 
+default is `0`. set to `1` if your `xy`-locations start with `1`.
+
+**cellList**
+When set to TRUE (default=FALSE), the **cellList** (see at 'Values' below) will be part of the output. 
 
 ## Value
 
@@ -35,6 +40,7 @@ dataframe containing cell coordinates and dimensions - for more information see 
 **pixel2um**	
 the magnification conversion factor used
 
+-----------------
 
 # Extr_SuperSeggerClist
 
@@ -42,7 +48,9 @@ the magnification conversion factor used
 *extr_SuperSeggerClist* converts the Clist from SuperSegger into a list of dataframes, most importantly containing information on cell genealogy.
 
 ## Usage
-`extr_SuperSeggerClist(matfile, trim.Orphans=TRUE)`
+```r
+extr_SuperSeggerClist(matfile, trim.Orphans=TRUE, cellList=FALSE)
+```
 
 ## Arguments
 
@@ -51,6 +59,9 @@ the magnification conversion factor used
 
 **trim.Orphans**
 When set to TRUE (default), cells without ancestor or children will be discarded from the analysis.
+
+**cellList**
+When set to TRUE (default=FALSE), the **cellList** (see at 'Values' below) will be part of the output.
 
 ## Values
 

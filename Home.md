@@ -1,6 +1,6 @@
 ## Welcome to the *BactMAP* wiki.
 
-This is version 0.1.0.1 of BactMAP. Check out what's new [below](#whats-new) For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
+This is version 0.1.0.1 of BactMAP - check out what's new [below](#whats-new). For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
 
 This package is made to make it easier for microbiologists to combine and analyse segmentation & fluorescence data derived from custom softwares like Oufti, Morphometrics, MicrobeJ or Supersegger. There are standard functions for importing several popular programs, but also options for importing CSVs with a specific structure. If your favorite segmentation or spot detection program is missing, let me know by opening an issue/request on [this page](https://github.com/veeninglab/bactmap/issues).
 
@@ -24,4 +24,4 @@ This Wiki contains a manual, function documentation and examples on how to use B
            * Other functions where returning of redundant data is turned off are: `combineDataframes`, `createPlotList` and `spotsInBox`. 
            * Check each individual function documentation for more information.
 
-4. **Updated tutorials & example code**: Check the BactMAP [wiki](https://github.com/veeninglab/BactMAP/wiki) for updated tutorials, installation instructions & example workflows.
+4. **Updated tutorials & example code**: Browse through the Side Bar for updated tutorials, installation instructions & example workflows.

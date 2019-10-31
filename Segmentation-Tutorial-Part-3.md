@@ -37,7 +37,6 @@ summary(clemOuf)
 ```
 
     ##          Length Class      Mode
-    ## cellList 14     data.frame list
     ## pixel2um  1     -none-     numeric
     ## mesh     20     data.frame list
 

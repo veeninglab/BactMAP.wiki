@@ -1,5 +1,12 @@
 ## Welcome to the *BactMAP* wiki.
 
+>!! 31.03.2020 One user found an error in BactMAP today now causing trouble with plotting heatmaps of spots in cells. I resolved this problem and saved this in the development version of BactMAP. The following days I will check it and implement an update. In the meantime: please download BactMAP from the development page using:
+>
+>```r
+>    remotes::install_github("vrrenske/bactmap")
+>```
+>
+
 This is version 0.1.0.1 of BactMAP - check out what's new [below](#whats-new). For the development version, go to [vrrenske/BactMAP](https://github.com/vrrenske/bactmap).
 
 This package is made to make it easier for microbiologists to combine and analyse segmentation & fluorescence data derived from custom softwares like Oufti, Morphometrics, MicrobeJ or Supersegger. There are standard functions for importing several popular programs, but also options for importing CSVs with a specific structure. If your favorite segmentation or spot detection program is missing, let me know by opening an issue/request on [this page](https://github.com/veeninglab/bactmap/issues).

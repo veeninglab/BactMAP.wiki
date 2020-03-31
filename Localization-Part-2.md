@@ -92,8 +92,16 @@ SuperSegger saves the cell masks in multiple files: one file per cell, grouped b
 [`extr_SuperSeggerCells()`](extr_SuperSeggerCells-and-extr_SuperSeggerClist#extr_superseggercells)'s first argument is not the location of one file,
 but of the folder containing the SuperSegger output folder(s) starting with *"xy"*. In our case, that folder is called *"s_aureus"*. The second argument, "frames", asks how many folders starting with *"xy"* should be extracted, and finally, the magnification converter "mag" is the third argument.
 
+The *S. aureus* pictures were taken on a microscope of which the magnification converter is not saved in BactMAP. 1 pixel corresponds to 0.06 micron in these images. I use the function `addPixels2um()` to add this conversion to BactMAP:
+
+```r
+addPixels2um("Staph", 0.06)
+```
+
+Now I can use this in my `extr_` function:
+
 ``` r
-mesh_Staph <- extr_SuperSeggerCells("s_aureus", frames=7, mag="100x_FRAP")
+mesh_Staph <- extr_SuperSeggerCells("s_aureus", frames=7, mag="Staph")
 ```
 
 ## Import of detected spots

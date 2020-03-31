@@ -1,7 +1,4 @@
-!! **March 31, 2020**!!
-There is an error occurring in the function which connects spot data to mesh data, which makes that the functions below do not work when you use spot/mesh data from two different programs. I will update this page as soon as this is resolved.
 
--------
 
 ## Plotting the localization
 

@@ -36,6 +36,20 @@ library(bactMAP)
 
 ---------------------------------------
 
+## Update BactMAP after updating R
+
+The newest version of R, R4.0.0, requires re-installation of many packages, also BactMAP, on your computer. If you start with a new, empty package library, you can just do this using the normal installation procedure above. However, this might take a while and you will have to re-install all the previously installed dependent packages as well. 
+
+As an alternative, you can take your old packages with you and update them:
+
+1. update R to R4.0.0
+2. copy your old packages from your old package library folder (folder looks something like ~\R\win-library\3.xx in windows) to your new package library (~\R\win-library\4.0). If you don't know where your R packages are, you can use the command `.libPaths()` in R to find them.
+3. run:
+```r
+update.packages(checkBuilt=TRUE, ask=FALSE)
+```
+
+
 
 
 

@@ -4,6 +4,15 @@
 ## Description
 Upload the output of MicrobeJ into R. Upto now the code supports fluorescent localization data & cell outlines, both saved as seperate .CSV or .TXT files in the MicrobeJ GUI by first pressing <right click> -> expand all on one of the Results columns and then pressing <right click> -> export for both the cell contour dataset and the fluorescent localization dataset.
 
+## Warning
+This function only works properly with certain features enabled in the MicrobeJ setup!
+
+* For **cell outlines**, make sure to select `shape descriptors/contour` in your `Bacteria detection` tab in MicrobeJ. If you detect **chains** or **clumps** then also select `shape descriptors/contour` in the options within.
+* Similarly, if you want to select **objects** (maxima/filaments), also select `shape descriptors/contour` there.
+
+
+
+
 ## Usage
 ```r 
 extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellList=FALSE)

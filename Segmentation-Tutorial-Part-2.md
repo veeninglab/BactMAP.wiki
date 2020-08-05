@@ -89,7 +89,8 @@ clemOuf <- extr_Oufti("FigS2/Seg_Clement/PHASE_Clement.mat", mag="100x_FRAP")
 #### MicrobeJ
 
 Lance used [`MicrobeJ`](https://microbej.com) for segmentation and saved the
-contours of the cells as a *.csv*-file. Make sure you have an updated
+contours of the cells as a *.csv*-file. Check the [`extr_MicrobeJ()`](extr_MicrobeJ) documentation for instructions on how to obain the contour csv from MicrobeJ.
+Make sure you have an updated
 version of MicrobeJ (>5.13) if you want to do this yourself. We use
 [`extr_MicrobeJ()`](extr_MicrobeJ) to get Lance’s data into R.
 

@@ -9,19 +9,36 @@ This function only works properly with certain features enabled in the MicrobeJ 
 
 * For **cell outlines**, make sure to select `shape descriptors/contour` in your `Bacteria detection` tab in MicrobeJ. If you detect **chains** or **clumps** then also select `shape descriptors/contour` in the options within.
 * Similarly, if you want to select **objects** (maxima/filaments), also select `shape descriptors/contour` there.
+  
+To **export** the datasets as CSV's, make sure you select the **contour** tabs if you want to have information on the cell outlines or object outlines:
 
+![](microbej1.jpg)
 
+Note that the contour files do not automatically contain the information on fluorescence intensity inside the cell. If you want to add this, or any other cell-specific features, you can add those using the option for adding columns on top of the results table. Below is an example for a column I called "intensity":
+
+![](microbej2.jpg)
 
 
 ## Usage
 ```r 
-extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellList=FALSE)
+extr_MicrobeJ(dataloc,
+              spotloc,
+              objectloc,
+              mag = "No_PixelCorrection",
+              sepspot = ",",
+              sepmesh = ",",
+              sepob = ",",
+              cellList = FALSE,
+              keeprealvalues = FALSE,
+              magcor = c("dataloc", "spotloc", "objectloc"))
 ```
 
 ## Arguments
-* **dataloc**: path of the exported microbeJ comma-seperated file (.csv or .txt) containing the outlines of the bacterial cells.
+* **dataloc**: path of the exported microbeJ comma-seperated file (.csv or .txt) containing the outlines of the bacterial cells (the **contour** tab).
 
-* **spotloc**: path of the exported microbeJ comma-seperated file (.csv or .txt) containing the sub-directory with fluorescent spot coordinates
+* **spotloc**: path of the exported microbeJ comma-seperated file (.csv or .txt) containing the sub-directory with fluorescent spot coordinates 
+
+* **objectloc**: path of the exported *object contours*. 
 
 * **mag**: the pixel conversion factor to be used (see [addPixels2um](https://github.com/vrrenske/BactMAP/wiki/addPixels2um))
 
@@ -33,8 +50,12 @@ extr.MicrobeJ(dataloc, spotloc, mag, sepspot=",", sepmesh=",", sepobj=",", cellL
 
 * **cellList**: when cellList==TRUE, the dataframe 'cellList' (see **Values **below) will be in the output list.
 
+* **keeprealvalues**: BactMAP detects whether it is likely that the maxima and contour coordinates are in different units (pixels and micron, for instance). If BactMAP detects this, it corrects it automatically and gives out a warning. You can override this behavior by setting keeprealvalues = TRUE.
+
+* **magcor**: In case you disabled the automatic magnification detection by setting **keeprealvalues = TRUE**, you can use **magcor** instead. Here, you can specify which datasets need to be corrected from pixels to micron. Default is set to all of them in a vector ( c("dataloc", "spotloc", "objectloc")). If you only want to correct the cell contours, set magcor to "dataloc", if you want to correct maxima and contours, set magcor to c("dataloc", "spotloc"). BactMAP will only correct the datasets specified and leave the rest. 
+
 ## Details
-Input either dataloc, spotloc or both to receive a list of dataframes containing the microbeJ data.
+Input either dataloc, spotloc, objectloc or all to receive a list of dataframes containing the microbeJ data.
 
 Use [`getPixels2um()` and `addPixels2um()`](Pixels2um) to check which conversion factors are loaded and to add new ones.
 

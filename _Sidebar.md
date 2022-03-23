@@ -41,4 +41,4 @@
 ----------------------
 ### Contact us
 1. [Report an issue](Report-an-issue)
-2. [email](mailto:veeninglab@gmail.com?subject=BactMAP-new-issue)
+2. [email](mailto:renske.vanraaphorst@uclouvain.be?subject=BactMAP-new-issue)

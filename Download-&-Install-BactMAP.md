@@ -8,19 +8,19 @@ Prior knowledge of R is not necessary to use BactMAP, but it certainly helps spe
 
 R packages can be downloaded and installed from command line in Rstudio. When packages are approved by [CRAN](https://cran.r-project.org/), the **C**omprehensive **R** **A**rchive **N**etwork, you can do this using `install.packages()`. Because BactMAP is still in development, it is not submitted to CRAN yet. To download BactMAP from gitHub, you need the R package `remotes` to obtain the function `install_github()`. 
 
-In your Rstudio console, first type the following to install `remotes`: 
+In your Rstudio console, first type the following to install `devtools`: 
 
 ```r
-install.packages('remotes')
+install.packages('devtools')
 ```
 
 Then, install BactMAP:
 
 ```r
-remotes::install_github('veeninglab/bactMAP')
+devtools::install_github('veeninglab/bactMAP')
 ```
 
-`remotes` will install BactMAP from github, but it will also check your installed packages for updates. Choose whether you want to update your packages when it asks for it. 
+`devtools` will install BactMAP from github, but it will also check your installed packages for updates. Choose whether you want to update your packages when it asks for it. 
 
 > If you run into errors when installing packages, you might have conflicting files in your R package library. Check [this post](https://github.com/veeninglab/bactmap/issues/5) for possible solutions and/or to leave comments/suggestions. When you are using a Mac and you get an error mentioning `xcrun`, check [this post](https://github.com/veeninglab/bactmap/issues/6) for instructions on solving this problem.
 

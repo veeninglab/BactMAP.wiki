@@ -1,7 +1,7 @@
 
 ![](cell10.jpg) ![](cell11.jpg) ![](cell12.jpg) ![](cell13.jpg) ![](cell14.jpg) ![](cell15.jpg) ![](cell16.jpg) ![](cell17.jpg)
 
-**The tutorials below recreate the figures from [our preprint](https://www.biorxiv.org/content/10.1101/728782v1):**
+**The tutorials below recreate the figures from [our publication on bactMAP](https://onlinelibrary.wiley.com/doi/epdf/10.1111/mmi.14417):**
 
 1. [Plotting Localization](https://github.com/veeninglab/BactMAP/wiki/Localization-Tutorial-Overview)
 2. [Comparing Segmentation Results](Comparing-Segmentations)

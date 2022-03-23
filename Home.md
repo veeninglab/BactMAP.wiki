@@ -35,3 +35,8 @@ This Wiki contains a manual, function documentation and examples on how to use B
 
 4. **Updated tutorials & example code**: Browse through the Side Bar for updated tutorials, installation instructions & example workflows.
 
+------
+
+### Cite
+
+van Raaphorst, R., Kjos, M., & Veening, J. W. (2020). BactMAP: An R package for integrating, analyzing and visualizing bacterial microscopy data. Molecular microbiology, 113(1), 297-308.

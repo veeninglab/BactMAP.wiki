@@ -6,7 +6,7 @@ Prior knowledge of R is not necessary to use BactMAP, but it certainly helps spe
 
 ## Install BactMAP
 
-R packages can be downloaded and installed from command line in Rstudio. When packages are approved by [CRAN](https://cran.r-project.org/), the **C**omprehensive **R** **A**rchive **N**etwork, you can do this using `install.packages()`. Because BactMAP is still in development, it is not submitted to CRAN yet. To download BactMAP from gitHub, you need the R package `remotes` to obtain the function `install_github()`. 
+R packages can be downloaded and installed from command line in Rstudio. When packages are approved by [CRAN](https://cran.r-project.org/), the **C**omprehensive **R** **A**rchive **N**etwork, you can do this using `install.packages()`. Because BactMAP is still in development, it is not submitted to CRAN yet. To download BactMAP from gitHub, you need the R package `devtools` to obtain the function `install_github()`. 
 
 In your Rstudio console, first type the following to install `devtools`: 
 

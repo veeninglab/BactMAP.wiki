@@ -7,18 +7,20 @@ To get more information on the biological meaning of the dataset, check the
 [documentation](Example-Datasets-in-BactMAP).
 *[If you want to do this tutorial using your own data, check BactMAP’s
 import functions here.](Importing-data-using-BactMAP)*
-3. Set the working directory of your R session to the extracted folder "Time-Lapse-Analysis". Specify the path using the command `setwd()`, for example:
+3. Set the working directory of your R session to the folder "data" inside the extracted folder "example_datasets". Specify the path using the command `setwd()`, for example:
 
 ``` r
-setwd("C:/the/path/to/Time-Lapse-Analysis")
+setwd("C:/the/path/to/example_datasets/data")
 ```
 
-4. Now, open the following files:
+4. Now, load the ggtree package (used for the tree plots) and open the following files:
 
 ``` r
-load("ssbB_meanfluo.RDA")
-load("ssbB_phylos.RDA")
-load("ssbB_network.RDA")
+library(ggtree)
+
+load("ssbB_meanfluo.rda")
+load("ssbB_phylos.rda")
+load("ssbB_network.rda")
 
 myTreeDF <- ssbB_meanfluo
 myTreeNetwork <- ssbB_network

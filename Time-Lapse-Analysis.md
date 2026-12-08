@@ -55,7 +55,7 @@ plotCellsTime(TurnedCell4, updown=F, viridisoption="inferno", minf=1, maxf=10)
 
 ``` r
 #or to create an animation:
-plotCellsTime(bactMAP::TurnedCell4, movie=T)
+plotCellsTime(TurnedCell4, movie=T)
 ```
 
 ![](animation.gif)
@@ -217,12 +217,12 @@ Yu.](https://yulab-smu.github.io/treedata-book/)
 
 ``` r
 #this code requires other packages:
-#library(ggtree)
-#library(ggplot2)
+library(ggtree)
+library(ggplot2)
 
 #load example data from bactMAP examples (https://veeninglab.com/f/example_datasets.zip)
-load("ssbB_phylos.Rda")
-load("ssbB_meanfluo.Rda")
+load("ssbB_phylos.rda")
+load("ssbB_meanfluo.rda")
 
 myTreeData <- ssbB_phylos
 myFluoData <- ssbB_meanfluo

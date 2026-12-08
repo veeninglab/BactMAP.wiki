@@ -25,3 +25,7 @@ Finally, [plotTracks()](subcellular-localization#plottracks) is a function to pl
 ### Time lapse analysis
 
 For time-lapses, there is the possibility to 1. plot the cell genealogy combined with the internal fluorescence using [plotTreeBasic()](time-lapse-analysis#plottreebasic), 2. group the cells by their growth speed using [percDivision()](time-lapse-analysis#percdivision) and make single-cell movies using [plotCellsTime()](time-lapse-analysis#plotcellstime).
+
+### ggplot2 layers
+
+Since version 0.2, the plots of `createPlotList()`, `plotOverlay()`, `bactKymo()` and `plotCellsTime()` can also be made piece by piece with ggplot2 layers (`stat_cell_projection()`, `stat_mean_outline()`, `stat_demograph()`, `stat_kymograph()`, ...), which you can combine, facet and theme like any other ggplot. See [Plotting with ggplot2 layers](Plotting-with-ggplot2-layers).

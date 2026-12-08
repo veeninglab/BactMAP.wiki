@@ -6,17 +6,12 @@ We are currently working on implementing optional parallelization into our funct
 
 ### Memory limits
 
-The memory limits depend on your computer and the settings in R. In Windows and Linux, can see how much working memory your R is allowed to use using the following command:
+The memory limits depend on your computer. Since R 4.2, R on Windows can use all the memory of your computer
+(the function `memory.limit()` no longer exists), so there is no limit to change in R itself.
 
-```r
-memory.limit()
-```
-
-You can use the same command to change the memory limit (in Mb):
-
-```r
-memory.limit(size=2500)
-```
+To use less memory, keep the output of the import functions as a `bactmap` object: it stores the values of each
+cell (length, width, area, ...) once per cell instead of on every point of the cell outline, which for the DnaX
+example takes three times less memory than the old list of data frames.
 
 ### Clogged memory
 

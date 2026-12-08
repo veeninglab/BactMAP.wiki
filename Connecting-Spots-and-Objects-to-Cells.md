@@ -126,11 +126,14 @@ An `object_relative` dataframe (see [`objects`](objects)).
 load("VanFL_meshWT.rda")
 load("VanFL_objWT.rda")
 
-WTmesh <- vanFL_meshWT
+WTmesh <- VanFL_meshWT
 
-WTobjects <- vanFL_objWT
+WTobjects <- VanFL_objWT
 
-#these objects are already connected to cells. but no harm in re-doing:
+#these objects are already connected to cells (they are the output of objectInBox()):
+head(WTobjects[, c("frame", "cell", "obID", "ob_out_x", "ob_out_y")])
 
-WTbox <- objectInBox(WTobjects, WTmesh, mag="100x_DVMolgen")
+#objectInBox() needs the original object outlines (ob_x, ob_y), which are not
+#kept in the saved example. For your own objects, as imported with an extr_ function:
+#WTbox <- objectInBox(myObjects, myMesh, mag="100x_DVMolgen")
 ```

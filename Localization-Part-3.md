@@ -47,9 +47,9 @@ plotRaw(tiffdata=stack_Staph,
 
 ![](Localization_files/figure-gfm/plot_raws_5-1.png)<!-- -->
 
-Here you see that the image is black, which is in the range of
-0-\~0.025. Changing the `valuerange` to 0-0.025 will change the color distribution
-so we can see the cells better. At the same time, let's change `xrange` and `yrange` so we can zoom in:
+Here you see that most of the image (the background) is dark purple: its
+values are about 0.15-0.25, while a few bright pixels go up to 1. Changing the `valuerange` to 0.1-0.6 will change the color distribution
+so we can see the cells and the spots inside them better. At the same time, let's change `xrange` and `yrange` so we can zoom in:
 
 ``` r
 plotRaw(tiffdata=stack_Staph,
@@ -57,7 +57,7 @@ plotRaw(tiffdata=stack_Staph,
         spotdata=spots_Staph$spotframe,
         xrange=c(1000,1200),
         yrange=c(500,800),
-        valuerange=c(0, 0.025))
+        valuerange=c(0.1, 0.6))
 ```
 
 ![](Localization_files/figure-gfm/staphraw-1.png)<!-- -->

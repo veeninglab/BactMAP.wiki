@@ -29,16 +29,27 @@ package devtools.
     #otherwise, immediately run:
     devtools::install_github("vrrenske/bactmap")
     library(bactMAP)
+    library(ggplot2)
 
 ## Data Upload
 
-First, I’ll upload the peak file from the example folder in bactMAP &
+The two example files of this tutorial are no longer installed with bactMAP. Download them from an
+older version of the bactMAP repository:
+
+``` r
+smc_url <- "https://github.com/veeninglab/BactMAP/raw/97032eb706ac33ea4824e004f43804f137aac532/inst/extdata/"
+SMC_peaks <- file.path(tempdir(), "SMC_peaks.txt")
+SMC_morph <- file.path(tempdir(), "SMC_mesh.mat")
+download.file(paste0(smc_url, "SMC_peaks.txt"), SMC_peaks, mode = "wb")
+download.file(paste0(smc_url, "SMC_mesh.mat"), SMC_morph, mode = "wb") #26 MB
+```
+
+First, I’ll upload the peak file &
 turn it into a usable spot dataframe *spotframe*. In the output I get is
 also the dataframe *cellList* with all the other information isBatch
 saved.
 
 ``` r
-SMC_peaks <- system.file("extdata", "SMC_peaks.txt", package = "bactMAP")
 SMC_extrP <- extr_ISBatch(SMC_peaks)
 summary(SMC_extrP)
 ```
@@ -55,7 +66,6 @@ frame, while *mesh* is the transformed
 
 ``` r
 #requires(R.matlab)
-SMC_morph <- system.file("extdata", "SMC_mesh.MAT", package="bactMAP")
 SMC_mesh <- extr_Morphometrics(SMC_morph)
 summary(SMC_mesh)
 ```
@@ -91,33 +101,24 @@ and it’s mid-point at
 *Note: when your spot localization and mesh segmentation data are coming from the same file and the relative spot or object locations are not known yet, bactMAP automatically uses this function when extracting the data. When the relative localization data is already included in the source data, bactMAP takes this data instead.*
 
 ``` r
-#requires(shotGroups)
-
-SMC_relative <- spotsInBox(SMC_extrP$spotframe, SMC_mesh$mesh)
+#meshInOutput = TRUE: also return the turned cell outlines (SMC_relative$mesh)
+SMC_relative <- spotsInBox(SMC_extrP$spotframe, SMC_mesh$mesh, meshInOutput = TRUE)
 #check content
 head(SMC_relative$spots_relative)
 ```
 
-    ##   cellframe        x        y pip         l          d max.width
-    ## 1      10.1   28.650 1564.917   1 -4.317377  2.0696303  15.62667
-    ## 2      10.1   28.650 1564.917   1 -4.317377  2.0696303  15.62667
-    ## 3     100.1  150.361 1457.640   1 12.046983 -3.6765720  15.90128
-    ## 4    1003.1  998.760 1879.876   1  9.963469  5.2084555  16.45357
-    ## 5    1005.1 1002.762  588.088   1  6.635676  1.2212769  14.88223
-    ## 6    1006.1 1010.563   75.606   1  0.259034  0.7620872  14.95047
-    ##   max.length cell frame spot totalspot
-    ## 1   20.71958   10     1    1         2
-    ## 2   20.71958   10     1    2         2
-    ## 3   29.79569  100     1    1         1
-    ## 4   21.37774 1003     1    1         1
-    ## 5   22.02933 1005     1    1         1
-    ## 6   20.49093 1006     1    1         1
+    ##        x        y pip          l         d max.width max.length cell frame
+    ## 1 16.439  570.398   1  0.6112116 -0.233349  16.64809   24.06472    2     1
+    ## 2 16.497  565.677   1  2.3979585  4.136862  16.64809   24.06472    2     1
+    ## 3 10.756 1938.520   1 12.1064737 -2.069985  15.42938   36.07646    3     1
+    ## 4 28.650 1564.917   1 -4.3173773  2.069630  15.62667   20.71958   10     1
+    ## 5 26.220  530.348   1  7.0843738  4.667974  15.59640   26.71787   13     1
+    ## 6 22.479 1248.905   1 -1.2918506 -5.395603  14.75427   19.79685   14     1
 
 Here you can see that the columns “l” and “d” are added to the dataset.
 This are the relative coordinates of the spots in the cell over the
-length (l) and width (d) axis. Apart from that, the cell dimensions are
-added, just as cell number, a spot identifier (spot) and the total
-amount of spots in the given cell (totalspot).
+length (l) and width (d) axis. Apart from that, the cell dimensions
+(max.length, max.width) and the cell number are added.
 
 ## Using createPlotList() to create a visual summary
 
@@ -131,11 +132,11 @@ length. I use the output of *spotsInBox* for this. The plotting function
 will check if the spot coordinates are already relative to the cell; if
 not, it will do *spotsInBox* internally. Generally, I like to do it
 seperately because if I then want to do plotting multiple times/ways, it
-saves me time\! However, if you only want to use *createPlotlist()*, you
+saves me time\! However, if you only want to use *createPlotList()*, you
 can skip the *spotsInBox* step without problems.
 
 ``` r
-SMCplots <- createPlotlist(spotdata = SMC_relative$spots_relative, 
+SMCplots <- createPlotList(spotdata = SMC_relative$spots_relative, 
                            meshdata = SMC_relative$mesh, 
                            mag="100x_FRAP")
 ```
@@ -207,7 +208,7 @@ setting the number of *groups*, you can control in how many groups the
 qplots and histograms will be devided.
 
 ``` r
-SMCplots <- createPlotlist(spotdata = SMC_relative$spots_relative, 
+SMCplots <- createPlotList(spotdata = SMC_relative$spots_relative, 
                            meshdata = SMC_relative$mesh, 
                            groups=3, 
                            mag="100x_FRAP", 
@@ -243,7 +244,8 @@ PlotFlip <- SMCplots$lengthplot + coord_flip()
 ##overlay plot with same data, but now as dotplot
 PlotOverlay <- SMCplots$lengthplot + geom_point(aes(x=num, y=Lmid), size=1, color="#9e0051")
 
-grid.arrange(PlotTitleChange, PlotNoText, PlotFlip, PlotOverlay)
+#combine the four plots in one figure (patchwork is installed with bactMAP)
+patchwork::wrap_plots(PlotTitleChange, PlotNoText, PlotFlip, PlotOverlay)
 ```
 
 <img src="https://github.com/vrrenske/bactMAPdata/blob/master/figure-gfm/otherggs-1.png" />

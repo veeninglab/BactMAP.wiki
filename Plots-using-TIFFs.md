@@ -92,11 +92,11 @@ TIF_image <- file.choose()
 
 TIF_df <- bactMAP::extr_OriginalStack(TIF_image)
 
-#plot image
-plotRaw(TIF_image)
+#plot image (give the data frames, not the file name)
+plotRaw(TIF_df)
 
-#zoom in and add title
-plotRaw(TIF_image, xrange=(c(200,500)), yrange=c(400,600)) + ggplot2::ggtitle("This is a TIF image")
+#zoom in and add title (xrange and yrange are pixels, so pick a range inside your image)
+plotRaw(TIF_df, xrange=c(50,150), yrange=c(50,150)) + ggplot2::ggtitle("This is a TIF image")
 ```
 
 # bactKymo()
@@ -213,11 +213,11 @@ One or multiple demographs/kymographs (see the details in arguments).
 
 ## Examples
 
-Find more examples in the [TimeLapse Tutorial](Time-Lapse-of-DnaX-and-FtsZ). In the [example dataset folder](https://veeninglab.com/f/example_datasets.zip) you can find the file "TurnedCell4.Rda" which is used below:
+Find more examples in the [TimeLapse Tutorial](Time-Lapse-of-DnaX-and-FtsZ). In the [example dataset folder](https://veeninglab.com/f/example_datasets.zip) you can find the file "TurnedCell4.rda" which is used below:
 
 ``` r
 #to plot a timelapse demograph of 1 cell using the example set TurnedCell4 :
-load("TurnedCell4.Rda")
+load("TurnedCell4.rda")
 
 kymo_cell4 <- bactKymo(TurnedCell4, timeD=TRUE, sizeAV=TRUE)
 

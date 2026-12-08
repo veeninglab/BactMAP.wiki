@@ -30,8 +30,8 @@ returned by the function.
 ### Usage
 
 ``` r
-createPlotList <- function(spotdata,
-                            meshdata
+createPlotList(spotdata,
+                            meshdata,
                             groups=4,
                             colorpalette="GreenYellow",
                             mag="No_PixelCorrection",
@@ -214,11 +214,10 @@ plotObjects(objects, meshes, groups=4, transparency=0.1)
 ![](Subcellular-localization_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
 
 ``` r
-#change colors/layout; this example requires the packages "ggdark" and "ggplot2"
+#change colors/layout; this example requires the package "ggplot2"
 
-library(ggdark)
 library(ggplot2)
-plotObjects(objects, meshes, groups=4, transparency=0.1, cellcolor="grey40", objectcolor="magenta") + ggdark::dark_theme_minimal()
+plotObjects(objects, meshes, groups=4, transparency=0.1, cellcolor="grey40", objectcolor="magenta") + theme_dark()
 ```
 
 ![](Subcellular-localization_files/figure-gfm/unnamed-chunk-4-2.png)<!-- -->

@@ -26,7 +26,8 @@ To for instance create the same plot as in the previous section, but using the p
 ``` r
 plots_Bacillus <- createPlotList(spotdata=spots_Bacillus$spotframe,
                                  meshdata=mesh_Bacillus$mesh,
-                                 colorpalette="ColdBlue"
+                                 mag="100x_FRAP",
+                                 colorpalette="ColdBlue",
                                  groups=5
 )
 ```
@@ -36,7 +37,8 @@ If you want to use a `viridis` palette, also set the variable `viridis` to `TRUE
 ``` r
 plots_Bacillus <- createPlotList(spotdata=spots_Bacillus$spotframe,
                                  meshdata=mesh_Bacillus$mesh,
-                                 colorpalette="magma"
+                                 mag="100x_FRAP",
+                                 colorpalette="magma",
                                  groups=5,
                                  viridis=TRUE
 )

@@ -1,12 +1,13 @@
 
-### Hierarchical clustering with TSclust
+### Hierarchical clustering
 
 Now I will start the hierarchical clustering. I wrote a small function to run this automatically:
 
 ``` r
 cluster_summary <- function(timedataframe, clustertype="COR"){
-  #create dissimilarity matrix using TSclust.
-  dif_COR <- TSclust::diss(as.matrix(timedataframe), clustertype)
+  #create a dissimilarity matrix based on the correlation between the cell profiles (rows):
+  #sqrt(2 * (1 - correlation)), the "COR" dissimilarity of TSclust::diss()
+  dif_COR <- as.dist(sqrt(2 * (1 - cor(t(as.matrix(timedataframe))))))
   #a bit of shuffeling (from dataframe to matrix and back to be able to plot a rasterplot)
   forplot <- as.data.frame(as.matrix(dif_COR))
   forplot$x <- rownames(forplot)
@@ -20,11 +21,12 @@ cluster_summary <- function(timedataframe, clustertype="COR"){
 }
 ```
 
-This function uses TSclust to create a dissimilarity matrix. This can
+This function creates a dissimilarity matrix. This can
 be then used to create a hierarchical clustering. There are different
-methods for creating the matrix, check [`TSclust's extensive
-documentation`](https://cran.r-project.org/web/packages/TSclust/TSclust.pdf)
-for more information. I start by using the correlation method.
+methods for creating the matrix: this tutorial first used the package TSclust, which has
+[many of them](https://cran.r-project.org/web/packages/TSclust/TSclust.pdf).
+TSclust is no longer on CRAN, so the function above computes the correlation method
+(`"COR"` in TSclust) itself.
 
 ``` r
 valueclust <- cluster_summary(dataframe_bins, "COR")

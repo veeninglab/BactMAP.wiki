@@ -37,6 +37,7 @@ variable so you can access all plots easily after running the function:
 ``` r
 plots_Bacillus <- createPlotList(spotdata=spots_Bacillus$spotframe,
                                  meshdata=mesh_Bacillus$mesh,
+                                 mag="100x_FRAP",
                                  groups=5
 )
 ```

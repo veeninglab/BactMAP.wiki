@@ -45,11 +45,11 @@ indicating what is returned in the output list (see **Value** below).
 ## Examples
 
 ``` r
-GFPdata_WT <- extr.Oufti(file.choose())
-RFPdata_WT <- extr.Oufti(file.choose())
+GFPdata_WT <- extr_Oufti(file.choose())
+RFPdata_WT <- extr_Oufti(file.choose())
 
-RFPdata_mut  <- extr.Oufti(file.choose())
-GFPdata_mut  <- extr.Oufti(file.choose())
+RFPdata_mut  <- extr_Oufti(file.choose())
+GFPdata_mut  <- extr_Oufti(file.choose())
 
 combined <- combineDataframes(list(GFPdata_WT, RFPdata_WT, RFPdata_mut, GFPdata_mut),
                               listofconditions = list("WT", "WT", "mut", "mut"),

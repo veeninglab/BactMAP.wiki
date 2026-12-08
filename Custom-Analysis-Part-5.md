@@ -8,7 +8,8 @@ I didn’t find it easy to find suitable cluster analysis methods for
 time-based data. Finally, I decided to reduce the dimensions of my data
 (keeping the time dimension) and use the R package
 [`TSClust`](https://cran.r-project.org/web/packages/TSclust/TSclust.pdf),
-which is dedicated to time-series clustering.
+which is dedicated to time-series clustering (TSclust is no longer on CRAN; the next
+part shows how to compute its correlation dissimilarity without it).
 
 In the following sections, I made a few small scripts to get the data in the shape I want. This might be a little overwhelming.  I am showing this mostly to
 give an idea of what you *could* do after you used the standard BactMAP commands. Please note that all this code is certainly not necessary to understand BactMAP so you can skip through it.
@@ -52,8 +53,8 @@ intensity `x` for each cell per image frame. The next step is to
 this using the percentage of division, but I don’t want to loose too
 much resolution by binning it to only 10 bins. Therefore I amplify my
 datapoints and bin it in 100 groups afterwards. Then I pre-shape the
-dataframe in long format, which is the necessary format for clustering
-by TSClust.
+dataframe in wide format (one row per cell), which is the format needed for
+the clustering.
 
 ``` r
 #order cells by cell number and frame
@@ -85,9 +86,9 @@ list_bins <- lapply(list_bins, function(y) aggregate(y$values,
 dataframe_bins <- do.call('rbind', list_bins)
 colnames(dataframe_bins)[3] <- "values"
 
-#make into long format (needed by TSclust)
+#make into wide format (one row per cell for the clustering)
 dataframe_bins <- tidyr::spread(dataframe_bins, key=percentage, value=values)
-#rownames into celldiv (needed by TSclust)
+#rownames into celldiv
 rownames(dataframe_bins) <- dataframe_bins$celldiv
 #remove celldiv column
 dataframe_bins$celldiv <- NULL

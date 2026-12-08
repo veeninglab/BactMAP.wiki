@@ -118,7 +118,7 @@ Nature communications 8.1 (2017): 854.
 ### Example
 
 ``` r
-summary(bactMAP::ssbB_phylos)
+summary(ssbB_phylos)
 ```
 
     ##             Length Class  Mode     
@@ -468,9 +468,11 @@ objects, the cells as meshes using [`Oufti`](https://www.oufti.org).
 
 ``` r
 #objects
+load("VanFL_objWT.rda")
 VanFL_objWT
 
 #mesh
+load("VanFL_meshWT.rda")
 VanFL_meshWT
 ```
 
@@ -550,9 +552,11 @@ bactMAP::plotRaw(meshdata=VanFL_meshWT)
 
 ``` r
 #objects
+load("VanFL_objDM.rda")
 VanFL_objDM
 
 #mesh
+load("VanFL_meshDM.rda")
 VanFL_meshDM
 ```
 

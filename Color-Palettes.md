@@ -50,7 +50,7 @@ palettes.
 ### Usage
 
 ``` r
-addPalette(palList = list("colorhex1", "colorhex2", "colorhex3")), palName = "YourPalette")
+addPalette(palList = list("colorhex1", "colorhex2", "colorhex3"), palName = "YourPalette")
 
 showCurrentPalettes()
 ```

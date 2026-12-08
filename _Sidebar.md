@@ -17,6 +17,7 @@
 2. [Using TIFFs](Plots-using-TIFFs)
 3. [Localization](Subcellular-localization)
 4. [Timelapse](Time-Lapse-Analysis)
+5. [ggplot2 Layers](Plotting-with-ggplot2-layers)
 -----------------
 ### Utilities
 1. [Color Palettes](Color-Palettes)

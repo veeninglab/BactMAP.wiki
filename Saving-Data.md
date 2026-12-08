@@ -27,10 +27,18 @@ To save R dataframes as CSV, use *write_csv* from the package `readr`:
 
 ```r
 #only run if you didn't install readr yet:
-install.packages("readr")
+#install.packages("readr")
 
 #and save:
-write_csv(myDataFrame, "myDataFrame.csv")
+readr::write_csv(myDataFrame, "myDataFrame.csv")
+```
+
+The import functions for cell outlines (`extr_Oufti()`, `extr_MicrobeJ()`, `extr_SuperSeggerCells()`, ...) return a
+`bactmap` object. Save it as one `.rds` file, or as a folder of Parquet files (needs the package `arrow`), and read it back with:
+
+```r
+write_bactmap(myBactmap, "myBactmap.rds")
+myBactmap <- read_bactmap("myBactmap.rds")
 ```
 
 

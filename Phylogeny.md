@@ -8,10 +8,11 @@ trees, this set is called the *phylogeny*-set. It includes:
 `Phylo` is a phylo object (see the [`ape`](http://ape-package.ird.fr/)
 package for more information) containing the information on which cell
 relates to which, and how long the lifetime of each cell is. An example
-package given in bactMAP is `ssbB_phylos`:
+dataset is `ssbB_phylos` (load it with `load("ssbB_phylos.rda")` from the
+[example datasets](Example-Datasets-in-BactMAP)):
 
 ``` r
-summary(bactMAP::ssbB_phylos)
+summary(ssbB_phylos)
 ```
 
     ##             Length Class  Mode     
@@ -48,7 +49,7 @@ library(igraph)
     ##     union
 
 ``` r
-plot(bactMAP::ssbB_network)
+plot(ssbB_network)
 ```
 
 ![](phylogeny_files/figure-gfm/pressure-1.png)<!-- -->
@@ -62,10 +63,10 @@ genealogy identifiers (`node`, `parent`, `nodelabel`, `edgelength`).
 This makes it possible to plot the data attributes on top of genealogy
 trees using
 [`ggtree`](https://bioconductor.org/packages/devel/bioc/vignettes/ggtree/inst/doc/ggtree.html).
-An example dataset retrieved using SuperSegger is saved inside bactMAP:
+An example dataset retrieved using SuperSegger is in the [example datasets](Example-Datasets-in-BactMAP) (`load("ssbB_meanfluo.rda")`):
 
 ``` r
-summary(bactMAP::ssbB_meanfluo)
+summary(ssbB_meanfluo)
 ```
 
     ##       node             cell           birth           death     

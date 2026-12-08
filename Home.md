@@ -18,6 +18,18 @@ This Wiki contains a manual, function documentation and examples on how to use B
 
 ## What's new?
 
+### Version 0.2 (development)
+
+1. **Works with current R and packages:** BactMAP needs R 4.1 or newer and works with ggplot2 4. Many dependencies were removed (plyr, reshape2, sp, raster, rgeos, shotGroups, ...); optional packages such as ggtree are only asked for when you need them. See the [installation page](Download-&-Install-BactMAP).
+
+2. **New data object:** the import functions for cell outlines return a `bactmap` object, which holds the cells, outlines, spots and objects as linked tables and takes less memory. Old code keeps working: `out$mesh`, `out$spots_relative` etc. still give the old data frames. Save it with `write_bactmap()` (see [Saving Data](Saving-Data)).
+
+3. **ggplot2 layers:** the plots of `createPlotList()`, `plotOverlay()`, `bactKymo()` and `plotCellsTime()` can be made piece by piece with ggplot2 layers. See [Plotting with ggplot2 layers](Plotting-with-ggplot2-layers).
+
+4. **Faster and tested:** turning cells and connecting spots to cells are several times faster, the importers were tested on real Oufti, MicrobeTracker, ObjectJ, Morphometrics, SuperSegger and Ilastik data, and many bugs were fixed. The full list is in the [NEWS file](https://github.com/veeninglab/BactMAP/blob/master/NEWS.md).
+
+5. **Tutorials updated:** all code on this wiki was run with the new version on the [example datasets](Example-Datasets-in-BactMAP) and corrected where needed.
+
 ### Version 0.1.0.1
 
 

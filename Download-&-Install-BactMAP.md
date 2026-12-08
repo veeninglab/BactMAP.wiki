@@ -24,7 +24,7 @@ devtools::install_github('veeninglab/bactMAP')
 
 > If you run into errors when installing packages, you might have conflicting files in your R package library. Check [this post](https://github.com/veeninglab/bactmap/issues/5) for possible solutions and/or to leave comments/suggestions. When you are using a Mac and you get an error mentioning `xcrun`, check [this post](https://github.com/veeninglab/bactmap/issues/6) for instructions on solving this problem.
 
-BactMAP uses other R packages to plot and arrange data. While **ggplot2**, **plyr**, **utils**, **methods**, **stats**, **rlang** and **ggtree** will automatically be installed upon installation of BactMAP, other packages will be prompted for installation when you need them. 
+BactMAP needs R 4.1 or newer. It uses other R packages to plot and arrange data. While **ggplot2**, **dplyr**, **tidyr**, **tibble**, **patchwork**, **cli** and **rlang** will automatically be installed upon installation of BactMAP, other packages (for instance **R.matlab** for Matlab files, **terra** for SuperSegger and Ilastik masks, **ggtree** for `plotTreeBasic()`) will be asked for when you need them. 
 
 ## Load BactMAP
 

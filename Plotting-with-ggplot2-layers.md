@@ -1,4 +1,4 @@
-*New in version 0.2: the plots of `createPlotList()`, `plotOverlay()`, `bactKymo()` and `plotCellsTime()` as ggplot2 layers.*
+*New in version 0.2: the plots of `createPlotList()`, `plotOverlay()`, `bactKymo()` and `plotCellsTime()` as ggplot2 layers.* **Version 0.2 is not released yet.** It is on the branch [`update/dependencies-and-tests` of vrrenske/bactmap](https://github.com/vrrenske/bactmap/tree/update/dependencies-and-tests). Install it with `remotes::install_github("vrrenske/bactmap@update/dependencies-and-tests")`.
 
 The plot functions of BactMAP make a whole set of plots in one go. That is quick, but if you want to change one
 of them (other groups, facets, colours, an extra layer) you have to take the plot apart. The ggplot2 layers below

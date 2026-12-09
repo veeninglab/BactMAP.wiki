@@ -22,6 +22,14 @@ devtools::install_github('veeninglab/bactMAP')
 
 `devtools` will install BactMAP from github, but it will also check your installed packages for updates. Choose whether you want to update your packages when it asks for it. 
 
+### Development version 0.2
+
+The tutorials on this wiki were updated for version 0.2, which is not released yet. It is on the branch [`update/dependencies-and-tests` of vrrenske/bactmap](https://github.com/vrrenske/bactmap/tree/update/dependencies-and-tests). Install it with:
+
+```r
+remotes::install_github("vrrenske/bactmap@update/dependencies-and-tests")
+```
+
 > If you run into errors when installing packages, you might have conflicting files in your R package library. Check [this post](https://github.com/veeninglab/bactmap/issues/5) for possible solutions and/or to leave comments/suggestions. When you are using a Mac and you get an error mentioning `xcrun`, check [this post](https://github.com/veeninglab/bactmap/issues/6) for instructions on solving this problem.
 
 BactMAP needs R 4.1 or newer. It uses other R packages to plot and arrange data. While **ggplot2**, **dplyr**, **tidyr**, **tibble**, **patchwork**, **cli** and **rlang** will automatically be installed upon installation of BactMAP, other packages (for instance **R.matlab** for Matlab files, **terra** for SuperSegger and Ilastik masks, **ggtree** for `plotTreeBasic()`) will be asked for when you need them. 

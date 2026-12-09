@@ -34,7 +34,7 @@ readr::write_csv(myDataFrame, "myDataFrame.csv")
 ```
 
 The import functions for cell outlines (`extr_Oufti()`, `extr_MicrobeJ()`, `extr_SuperSeggerCells()`, ...) return a
-`bactmap` object. Save it as one `.rds` file, or as a folder of Parquet files (needs the package `arrow`), and read it back with:
+`bactmap` object (since version 0.2, on the [`update/dependencies-and-tests` branch](https://github.com/vrrenske/bactmap/tree/update/dependencies-and-tests)). Save it as one `.rds` file, or as a folder of Parquet files (needs the package `arrow`), and read it back with:
 
 ```r
 write_bactmap(myBactmap, "myBactmap.rds")

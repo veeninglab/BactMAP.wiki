@@ -7,7 +7,7 @@
 > One user found an error in BactMAP today now causing trouble with plotting heatmaps of spots in cells. I resolved this problem and saved this in the *development version* of BactMAP. The following days I will check it and implement an update. In the meantime: please download BactMAP from the development page using:
 >
 >```r
->remotes::install_github("vrrenske/bactmap")
+>remotes::install_github("vrrenske/bactmap@update/dependencies-and-tests")
 >```
 
 2. Get the datasets needed for the tutorial [through this link](https://veeninglab.com/f/localization.zip). Download the zip file and extract & save it on your computer. *[If you want to do this tutorial using your own data, check BactMAP’s

@@ -20,6 +20,8 @@ This Wiki contains a manual, function documentation and examples on how to use B
 
 ### Version 0.2 (development)
 
+> **Version 0.2 is not released yet.** It is on the branch [`update/dependencies-and-tests` of vrrenske/bactmap](https://github.com/vrrenske/bactmap/tree/update/dependencies-and-tests). Install it with `remotes::install_github("vrrenske/bactmap@update/dependencies-and-tests")`.
+
 1. **Works with current R and packages:** BactMAP needs R 4.1 or newer and works with ggplot2 4. Many dependencies were removed (plyr, reshape2, sp, raster, rgeos, shotGroups, ...); optional packages such as ggtree are only asked for when you need them. See the [installation page](Download-&-Install-BactMAP).
 
 2. **New data object:** the import functions for cell outlines return a `bactmap` object, which holds the cells, outlines, spots and objects as linked tables and takes less memory. Old code keeps working: `out$mesh`, `out$spots_relative` etc. still give the old data frames. Save it with `write_bactmap()` (see [Saving Data](Saving-Data)).

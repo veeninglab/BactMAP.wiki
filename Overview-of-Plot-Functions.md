@@ -28,4 +28,4 @@ For time-lapses, there is the possibility to 1. plot the cell genealogy combined
 
 ### ggplot2 layers
 
-Since version 0.2, the plots of `createPlotList()`, `plotOverlay()`, `bactKymo()` and `plotCellsTime()` can also be made piece by piece with ggplot2 layers (`stat_cell_projection()`, `stat_mean_outline()`, `stat_demograph()`, `stat_kymograph()`, ...), which you can combine, facet and theme like any other ggplot. See [Plotting with ggplot2 layers](Plotting-with-ggplot2-layers).
+Since version 0.2, the plots of `createPlotList()`, `plotOverlay()`, `bactKymo()` and `plotCellsTime()` can also be made piece by piece with ggplot2 layers (`stat_cell_projection()`, `stat_mean_outline()`, `stat_demograph()`, `stat_kymograph()`, ...), which you can combine, facet and theme like any other ggplot. See [Plotting with ggplot2 layers](Plotting-with-ggplot2-layers). Version 0.2 is not released yet: get it from the [`update/dependencies-and-tests` branch](https://github.com/vrrenske/bactmap/tree/update/dependencies-and-tests).

@@ -27,7 +27,7 @@ package devtools.
     #install.packages("devtools")
     
     #otherwise, immediately run:
-    devtools::install_github("vrrenske/bactmap")
+    devtools::install_github("vrrenske/bactmap@update/dependencies-and-tests")
     library(bactMAP)
     library(ggplot2)
 

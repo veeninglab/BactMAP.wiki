@@ -18,6 +18,7 @@
 3. [Localization](Subcellular-localization)
 4. [Timelapse](Time-Lapse-Analysis)
 5. [ggplot2 Layers](Plotting-with-ggplot2-layers)
+6. [Overview of ggplot2 Layers](Overview-of-ggplot2-Layers)
 -----------------
 ### Utilities
 1. [Color Palettes](Color-Palettes)

@@ -4,7 +4,7 @@ output: github_document
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
-knitr::opts_knit$set(root.dir="C:\\Users\\rvanraap\\ownCloud\\F spotprocessR\\Tutorials\\bactMAPdata\\time-lapse-analysis")
+knitr::opts_knit$set(root.dir = Sys.getenv("BACTMAP_DATA", "time-lapse-analysis")) # the folder with the data of this tutorial
 
 library(bactMAP)
 ```

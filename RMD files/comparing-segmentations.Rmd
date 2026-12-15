@@ -4,7 +4,7 @@ output: github_document
 
 ```{r setup, echo=F, include=F}
 
-knitr::opts_knit$set(root.dir="C:/Users/rvanraap/ownCloud/F spotprocessR/Tutorials/bactMAPdata/comparing-segmentation")
+knitr::opts_knit$set(root.dir = Sys.getenv("BACTMAP_DATA", "comparing-segmentation")) # the folder with the data of this tutorial
 
 library(bactMAP)
 ```

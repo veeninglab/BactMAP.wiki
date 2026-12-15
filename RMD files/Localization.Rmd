@@ -8,7 +8,7 @@ output: github_document
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
-knitr::opts_knit$set(root.dir = "C:/Users/rvanraap/ownCloud/F spotprocessR/Tutorials/bactMAPdata/figure_3")
+knitr::opts_knit$set(root.dir = Sys.getenv("BACTMAP_DATA", "figure_3")) # the folder with the data of this tutorial
 library(bactMAP)
 library(ggplot2)
 

@@ -37,7 +37,8 @@ The spot and outline examples use the [example datasets](Example-Datasets-in-Bac
 to the folder "data" in the extracted folder "example_datasets".
 
 ```{r data-dir, include = FALSE}
-knitr::opts_knit$set(root.dir = "C:/Users/P255755/OneDrive - University of Groningen/Documents/bactmap/example_datasets/data")
+# the folder "data" of the example datasets (set BACTMAP_EXAMPLE_DATA to where it is)
+knitr::opts_knit$set(root.dir = Sys.getenv("BACTMAP_EXAMPLE_DATA", "example_datasets/data"))
 ```
 
 ```{r data}
